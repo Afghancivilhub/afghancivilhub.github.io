@@ -1,0 +1,532 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبه فاضلاب ساختمان، ظرفیت تانک سپتیک، حجم ذخیره لجن و سیستم تخلیه فاضلاب.">
+  <title>تشریحات سیستم فاضلاب و سپتیک | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 1.9;
+    }
+    .guide-section {
+      background: #fff;
+      padding: 22px;
+      margin: 20px 0;
+      border-radius: 12px;
+      box-shadow: 0 2px 9px rgba(0,0,0,.07);
+    }
+    .guide-section h2 {
+      color: #102D50;
+      border-bottom: 2px solid #078DAD;
+      padding-bottom: 8px;
+    }
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #F2F5F8;
+      padding: 14px;
+      margin: 12px 0;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 1.08rem;
+      overflow-x: auto;
+    }
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #d8e0e8;
+      padding: 10px;
+      text-align: center;
+    }
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+    .guide-diagram {
+      text-align: center;
+      margin: 18px auto;
+      max-width: 700px;
+    }
+    .guide-diagram svg {
+      width: 100%;
+      height: auto;
+    }
+    .guide-note {
+      background: #fff6df;
+      border-right: 4px solid #D5A33B;
+      padding: 13px;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin: 15px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <h1>دانشنامه انجنیری ساختمانی افغانستان</h1>
+    <p>مرکز آموزش و تشریحات محاسباتی</p>
+  </div>
+</header>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+
+  <h1>۲۸. تشریحات محاسبهٔ سیستم فاضلاب و تانک سپتیک</h1>
+
+  <p>
+    سیستم فاضلاب ساختمان برای جمع‌آوری و انتقال آب‌های
+    استفاده‌شده از تشناب، حمام، آشپزخانه و سایر نقاط مصرف
+    طراحی می‌شود. در مناطقی که شبکهٔ عمومی فاضلاب وجود
+    ندارد، تانک سپتیک می‌تواند بخشی از سیستم تصفیهٔ ابتدایی
+    فاضلاب را تشکیل دهد.
+  </p>
+
+  <div class="guide-section">
+    <h2>۱. اجزای اصلی سیستم</h2>
+
+    <p>
+      سیستم معمول فاضلاب خصوصی می‌تواند شامل پایپ‌های داخلی،
+      پایپ اصلی خروجی، منهول یا حوضچهٔ بازدید، تانک سپتیک،
+      بخش تصفیهٔ بعدی و سیستم جذب یا تخلیهٔ مجاز باشد.
+    </p>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 700 330" role="img" aria-label="نمودار مفهومی سیستم فاضلاب و تانک سپتیک">
+        <rect x="25" y="40" width="115" height="75" rx="8"
+              fill="#e8f2e8" stroke="#39834b" stroke-width="2"/>
+        <text x="82" y="70" text-anchor="middle" font-size="15" fill="#102D50">ساختمان</text>
+        <text x="82" y="92" text-anchor="middle" font-size="12" fill="#102D50">نقاط فاضلاب</text>
+
+        <path d="M140 78 H205" stroke="#078DAD" stroke-width="5" fill="none"/>
+        <path d="M195 69 L207 78 L195 87" stroke="#078DAD" stroke-width="3" fill="none"/>
+
+        <rect x="210" y="40" width="105" height="75" rx="8"
+              fill="#fff1d2" stroke="#D5A33B" stroke-width="2"/>
+        <text x="262" y="70" text-anchor="middle" font-size="15" fill="#102D50">منهول</text>
+        <text x="262" y="92" text-anchor="middle" font-size="12" fill="#102D50">بازدید</text>
+
+        <path d="M315 78 H370" stroke="#078DAD" stroke-width="5" fill="none"/>
+        <path d="M360 69 L372 78 L360 87" stroke="#078DAD" stroke-width="3" fill="none"/>
+
+        <rect x="375" y="35" width="170" height="100" rx="9"
+              fill="#dceef7" stroke="#078DAD" stroke-width="3"/>
+        <line x1="460" y1="38" x2="460" y2="132"
+              stroke="#078DAD" stroke-width="2"/>
+        <text x="418" y="75" text-anchor="middle" font-size="14" fill="#102D50">محفظهٔ اول</text>
+        <text x="500" y="75" text-anchor="middle" font-size="14" fill="#102D50">محفظهٔ دوم</text>
+        <text x="460" y="112" text-anchor="middle" font-size="12" fill="#102D50">تانک سپتیک</text>
+
+        <path d="M545 78 H600" stroke="#078DAD" stroke-width="5" fill="none"/>
+        <path d="M590 69 L602 78 L590 87" stroke="#078DAD" stroke-width="3" fill="none"/>
+
+        <rect x="605" y="40" width="80" height="75" rx="8"
+              fill="#e8f2e8" stroke="#39834b" stroke-width="2"/>
+        <text x="645" y="68" text-anchor="middle" font-size="13" fill="#102D50">تصفیهٔ</text>
+        <text x="645" y="88" text-anchor="middle" font-size="13" fill="#102D50">بعدی</text>
+
+        <text x="350" y="205" text-anchor="middle" font-size="14" fill="#555">
+          مسیر مفهومی انتقال فاضلاب
+        </text>
+        <text x="350" y="235" text-anchor="middle" font-size="12" fill="#555">
+          نوع سیستم خروجی مطابق شرایط خاک، سطح آب زیرزمینی و مقررات محل تعیین می‌شود.
+        </text>
+      </svg>
+    </div>
+
+    <div class="guide-note">
+      تانک سپتیک به تنهایی تمام آلاینده‌های فاضلاب را از بین
+      نمی‌برد. خروجی آن باید به سیستم تصفیه یا دفع مجاز
+      متناسب با شرایط محل انتقال یابد.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۲. برآورد مقدار فاضلاب روزانه</h2>
+
+    <p>
+      مقدار فاضلاب روزانه معمولاً از تعداد استفاده‌کنندگان
+      و مقدار فاضلاب تولیدشده توسط هر نفر محاسبه می‌شود.
+      در محاسبات ابتدایی، مقدار فاضلاب می‌تواند به صورت
+      فیصدی از مصرف آب در نظر گرفته شود.
+    </p>
+
+    <div class="formula">
+      Qw = P × q × r
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامت</th>
+        <th>تشریح</th>
+        <th>واحد</th>
+      </tr>
+      <tr>
+        <td>Qw</td>
+        <td>مقدار فاضلاب روزانه</td>
+        <td>لیتر در روز</td>
+      </tr>
+      <tr>
+        <td>P</td>
+        <td>تعداد استفاده‌کنندگان</td>
+        <td>نفر</td>
+      </tr>
+      <tr>
+        <td>q</td>
+        <td>مصرف آب هر نفر در روز</td>
+        <td>لیتر در نفر در روز</td>
+      </tr>
+      <tr>
+        <td>r</td>
+        <td>نسبت تبدیل مصرف آب به فاضلاب</td>
+        <td>بدون واحد</td>
+      </tr>
+    </table>
+
+    <h3>مثال عددی</h3>
+
+    <p>
+      فرض کنید تعداد استفاده‌کنندگان ۲۰ نفر، مصرف روزانهٔ
+      هر نفر ۱۵۰ لیتر و نسبت تولید فاضلاب ۰٫۸ باشد.
+    </p>
+
+    <div class="formula">
+      Qw = 20 × 150 × 0.8
+    </div>
+    <div class="formula">
+      Qw = 2400 L/day
+    </div>
+
+    <p>
+      مقدار فاضلاب روزانه در این مثال ۲۴۰۰ لیتر یا
+      ۲٫۴ متر مکعب است.
+    </p>
+
+    <div class="guide-note">
+      نسبت ۰٫۸ در این مثال یک فرض آموزشی است. مقدار واقعی
+      باید بر اساس نوع ساختمان، مصرف آب، مقررات صحی و
+      شرایط پروژه تعیین گردد.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۳. محاسبهٔ حجم مایع مورد نیاز تانک سپتیک</h2>
+
+    <p>
+      برای محاسبهٔ ابتدایی حجم بخش مایع تانک، مقدار فاضلاب
+      روزانه در مدت نگهداری مورد نظر ضرب می‌شود.
+    </p>
+
+    <div class="formula">
+      Vliquid = Qw × T
+    </div>
+
+    <p>
+      در این رابطه T مدت نگهداری فاضلاب بر حسب روز است.
+      اگر Qw بر حسب متر مکعب در روز باشد، حجم نیز بر حسب
+      متر مکعب به دست می‌آید.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر فاضلاب روزانه ۲٫۴ متر مکعب و مدت نگهداری فرضی
+      ۲ روز باشد:
+    </p>
+
+    <div class="formula">
+      Vliquid = 2.4 × 2 = 4.8 m³
+    </div>
+
+    <p>
+      حجم محاسباتی بخش مایع ۴٫۸ متر مکعب است.
+    </p>
+  </div>
+
+  <div class="guide-section">
+    <h2>۴. حجم ذخیرهٔ لجن و کف</h2>
+
+    <p>
+      در جریان استفاده از تانک سپتیک، مواد جامد در کف
+      تانک ته‌نشین شده و مواد سبک‌تر در سطح جمع می‌شوند.
+      برای این مواد باید حجم جداگانه در نظر گرفته شود.
+    </p>
+
+    <div class="formula">
+      Vtotal = Vliquid + Vsludge + Vscum
+    </div>
+
+    <p>
+      در این رابطه:
+    </p>
+
+    <ul>
+      <li>Vliquid: حجم بخش مایع تانک.</li>
+      <li>Vsludge: حجم ذخیرهٔ لجن.</li>
+      <li>Vscum: حجم ذخیرهٔ مواد شناور سطحی.</li>
+    </ul>
+
+    <p>
+      مقدار ذخیرهٔ لجن و کف باید بر اساس مدت میان پاک‌کاری،
+      تعداد استفاده‌کنندگان و معیار طراحی تعیین شود.
+    </p>
+
+    <div class="guide-note">
+      ذخیرهٔ لجن و کف نباید به صورت یک فیصدی دلخواه و بدون
+      مرجع تخنیکی تعیین گردد. این مقدار در طراحی نهایی
+      باید مطابق مقررات قابل تطبیق محاسبه شود.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۵. تشریح مقطع تانک سپتیک</h2>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 700 370" role="img" aria-label="مقطع مفهومی تانک سپتیک">
+        <rect x="95" y="70" width="500" height="225"
+              fill="#f2f5f8" stroke="#102D50" stroke-width="4"/>
+        <rect x="100" y="145" width="490" height="145"
+              fill="#b9ddeb" opacity=".85"/>
+        <rect x="100" y="245" width="490" height="45"
+              fill="#9a795b" opacity=".9"/>
+        <path d="M100 145 Q180 135 260 145 T420 145 T590 145"
+              stroke="#078DAD" stroke-width="3" fill="none"/>
+        <rect x="340" y="72" width="12" height="220"
+              fill="#102D50"/>
+        <rect x="320" y="50" width="55" height="20"
+              fill="#102D50"/>
+        <line x1="95" y1="110" x2="145" y2="110"
+              stroke="#078DAD" stroke-width="7"/>
+        <line x1="545" y1="110" x2="595" y2="110"
+              stroke="#078DAD" stroke-width="7"/>
+        <path d="M145 110 V165 H170" stroke="#078DAD"
+              stroke-width="5" fill="none"/>
+        <path d="M545 110 V165 H570" stroke="#078DAD"
+              stroke-width="5" fill="none"/>
+        <text x="210" y="105" font-size="15" fill="#102D50">ورودی</text>
+        <text x="490" y="105" font-size="15" fill="#102D50">خروجی</text>
+        <text x="210" y="205" font-size="16" fill="#102D50">بخش مایع</text>
+        <text x="210" y="275" font-size="15" fill="#ffffff">لجن ته‌نشین‌شده</text>
+        <text x="445" y="135" font-size="13" fill="#102D50">مواد شناور</text>
+        <text x="350" y="330" text-anchor="middle"
+              font-size="13" fill="#555">مقطع آموزشی تانک دو محفظه‌ای؛ جزئیات واقعی متفاوت است.</text>
+      </svg>
+    </div>
+
+    <p>
+      تانک باید دارای پوشش مناسب، دریچه‌های بازدید،
+      تهویه و لوله‌های ورودی و خروجی با جزئیات درست باشد.
+      تقسیم داخلی تانک و محل عبور جریان باید مطابق طرح
+      تخنیکی تعیین شود.
+    </p>
+  </div>
+
+  <div class="guide-section">
+    <h2>۶. محاسبهٔ ابعاد ابتدایی تانک</h2>
+
+    <p>
+      پس از تعیین حجم مورد نیاز، می‌توان ابعاد ابتدایی
+      داخلی تانک را انتخاب کرد.
+    </p>
+
+    <div class="formula">
+      V = L × B × H
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامت</th>
+        <th>تشریح</th>
+        <th>واحد</th>
+      </tr>
+      <tr>
+        <td>L</td>
+        <td>طول داخلی تانک</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>B</td>
+        <td>عرض داخلی تانک</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>H</td>
+        <td>عمق مؤثر مایع</td>
+        <td>متر</td>
+      </tr>
+    </table>
+
+    <h3>مثال آموزشی</h3>
+
+    <p>
+      اگر حجم مورد نیاز بخش مایع ۴٫۸ متر مکعب باشد،
+      می‌توان برای نمونه ابعاد داخلی زیر را در نظر گرفت:
+    </p>
+
+    <ul>
+      <li>طول داخلی = ۲٫۴ متر</li>
+      <li>عرض داخلی = ۱٫۲ متر</li>
+      <li>عمق مؤثر مایع = ۱٫۷ متر</li>
+    </ul>
+
+    <div class="formula">
+      V = 2.4 × 1.2 × 1.7 = 4.896 m³
+    </div>
+
+    <p>
+      حجم بخش مایع تقریباً ۴٫۹ متر مکعب است.
+    </p>
+
+    <div class="guide-note">
+      این ابعاد تنها مثال هندسی است و به معنی تأیید طراحی
+      تانک نمی‌باشد. فضای خالی بالای مایع، ذخیرهٔ لجن،
+      ضخامت دیوارها، تقسیم محفظه‌ها و محدودیت‌های ساختمانی
+      باید جداگانه بررسی شوند.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۷. نکات مهم سیستم پایپ‌کشی فاضلاب</h2>
+
+    <ul>
+      <li>
+        قطر پایپ‌ها باید مطابق مقدار جریان و نوع وسایل
+        بهداشتی تعیین شود.
+      </li>
+      <li>
+        شیب پایپ افقی باید مطابق قطر پایپ و معیار قابل
+        تطبیق انتخاب شود.
+      </li>
+      <li>
+        منهول یا حوضچهٔ بازدید در نقاط تغییر جهت و محل‌های
+        لازم برای پاک‌کاری پیش‌بینی گردد.
+      </li>
+      <li>
+        سیستم تهویهٔ فاضلاب باید به شکل مناسب طراحی شود.
+      </li>
+      <li>
+        اتصال آب باران به سیستم فاضلاب صحی تنها در صورت
+        اجازهٔ مقررات و طرح پروژه انجام شود.
+      </li>
+      <li>
+        پایپ‌ها باید از مواد مقاوم در برابر خوردگی و
+        شرایط محیطی ساخته شده باشند.
+      </li>
+      <li>
+        مسیر پایپ باید به گونه‌ای باشد که امکان بازدید
+        و پاک‌کاری آن وجود داشته باشد.
+      </li>
+    </ul>
+  </div>
+
+  <div class="guide-section">
+    <h2>۸. محل نصب و دفع خروجی تانک</h2>
+
+    <p>
+      انتخاب محل تانک و سیستم دفع خروجی به نوع خاک،
+      سطح آب زیرزمینی، فاصله از چاه آب، ساختمان‌ها،
+      منابع آب و شرایط محیطی وابسته است.
+    </p>
+
+    <p>
+      استفاده از چاه جذبی یا میدان جذب بدون آزمایش نفوذپذیری
+      خاک و بررسی سطح آب زیرزمینی می‌تواند سبب آلودگی
+      آب‌های زیرزمینی و محیط زیست شود.
+    </p>
+
+    <div class="guide-note">
+      در محل‌هایی که خاک مناسب نیست، سطح آب زیرزمینی بلند
+      است یا خطر آلودگی منابع آب وجود دارد، باید از راه‌حل
+      تصفیه و دفع دیگری که مورد تأیید مراجع مربوط باشد
+      استفاده شود.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۹. معیارها و مراجع تخنیکی</h2>
+
+    <ul>
+      <li>
+        International Plumbing Code (IPC)، در صورت تعیین در پروژه.
+      </li>
+      <li>
+        مقررات صحی و محیط زیستی قابل تطبیق در محل پروژه.
+      </li>
+      <li>
+        معیارهای طراحی سیستم‌های فاضلاب خصوصی و تانک سپتیک
+        که در مشخصات پروژه تعیین شده باشند.
+      </li>
+      <li>
+        نتایج آزمایش خاک و بررسی سطح آب زیرزمینی.
+      </li>
+      <li>
+        نقشه‌های تأییدشدهٔ معماری، ساختمانی و میخانیکی.
+      </li>
+    </ul>
+  </div>
+
+  <div class="guide-section">
+    <h2>۱۰. ایمنی و محدودیت‌های محاسبه</h2>
+
+    <ul>
+      <li>
+        ورود افراد به داخل تانک سپتیک بسیار خطرناک است؛
+        گازهای سمی و کمبود اکسیجن می‌تواند سبب مرگ شود.
+      </li>
+      <li>
+        تانک باید دارای پوشش محکم و قابل قفل باشد تا
+        از سقوط اشخاص و حیوانات جلوگیری شود.
+      </li>
+      <li>
+        پاک‌کاری تانک باید توسط افراد آموزش‌دیده و با
+        تجهیزات ایمنی مناسب انجام شود.
+      </li>
+      <li>
+        فاضلاب خام و لجن سپتیک نباید بدون تصفیه و مجوز
+        در محیط رها شوند.
+      </li>
+    </ul>
+
+    <p>
+      محاسبات این صفحه برای آموزش و برآورد ابتدایی است.
+      طراحی نهایی باید شامل بررسی هیدرولیکی، ظرفیت واقعی،
+      تهویه، مقاومت سازه‌ای، شرایط خاک و مقررات صحی و
+      محیط زیستی باشد.
+    </p>
+  </div>
+
+  <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>دانشنامه انجنیری ساختمانی افغانستان | AfghanCivil</p>
+    <p>دانش فنی، تجربه عملی، ساخت‌وساز معیاری</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>آموزش محاسبهٔ شیب | AfghanCivil</title>
+
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 35px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-header {
+      background: #102D50;
+      color: white;
+      padding: 28px;
+      border-radius: 12px;
+      margin-bottom: 25px;
+    }
+
+    .guide-header h1 {
+      color: white;
+      margin-top: 0;
+    }
+
+    .guide-section {
+      background: white;
+      padding: 24px;
+      margin-bottom: 22px;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      border-bottom: 2px solid #078DAD;
+      padding-bottom: 8px;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #eef6fa;
+      border-right: 4px solid #078DAD;
+      padding: 15px;
+      margin: 18px 0;
+      border-radius: 8px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #102D50;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #d8e0e7;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-table tr:nth-child(even) {
+      background: #f3f6f8;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+
+    .guide-example {
+      background: #f0f7f4;
+      border-right: 4px solid #27845b;
+      padding: 16px;
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+
+    .guide-diagram {
+      background: #f7f9fb;
+      padding: 15px;
+      margin: 20px auto;
+      text-align: center;
+      border-radius: 10px;
+      max-width: 650px;
+    }
+
+    .guide-diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #078DAD;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+
+    .guide-back:hover {
+      background: #102D50;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 10px;
+      }
+
+      .guide-section {
+        padding: 15px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <header class="guide-header">
+    <h1>آموزش محاسبهٔ شیب</h1>
+    <p>
+      تشریح مفهوم شیب، فرمول‌های محاسبه و کاربرد آن در پروژه‌های
+      ساختمانی و زیربنایی.
+    </p>
+    <p>دانشنامه انجنیری ساختمانی افغانستان | AfghanCivil</p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. مفهوم شیب</h2>
+
+    <p>
+      شیب نشان‌دهندهٔ میزان تغییر ارتفاع یک سطح در مقایسه با
+      فاصلهٔ افقی آن است. در پروژه‌های ساختمانی و زیربنایی،
+      شیب برای انتقال آب، تنظیم ارتفاع سرک، ساخت رمپ، کانال،
+      بام و مسیرهای فاضلاب اهمیت دارد.
+    </p>
+
+    <p>
+      هرگاه یک نقطه نسبت به نقطهٔ دیگر بلندتر یا پایین‌تر باشد،
+      میان آن‌ها اختلاف ارتفاع وجود دارد. نسبت این اختلاف ارتفاع
+      به فاصلهٔ افقی، مقدار شیب را مشخص می‌کند.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. فرمول محاسبهٔ شیب به فیصد</h2>
+
+    <div class="formula">
+      S(%) = (H ÷ L) × 100
+    </div>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>علامه</th>
+          <th>تشریح</th>
+          <th>واحد</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>S</td>
+          <td>شیب</td>
+          <td>فیصد (%)</td>
+        </tr>
+        <tr>
+          <td>H</td>
+          <td>اختلاف ارتفاع عمودی</td>
+          <td>متر (m)</td>
+        </tr>
+        <tr>
+          <td>L</td>
+          <td>فاصلهٔ افقی</td>
+          <td>متر (m)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="guide-diagram">
+      <h3>شکل هندسی شیب</h3>
+
+      <svg viewBox="0 0 560 330" role="img"
+           aria-label="مثلث شیب با اختلاف ارتفاع و فاصله افقی">
+
+        <polygon points="100,250 440,250 440,80"
+                 fill="#e4f0fa" stroke="#078DAD" stroke-width="3"/>
+
+        <line x1="100" y1="250" x2="440" y2="80"
+              stroke="#D5A33B" stroke-width="5"/>
+
+        <line x1="440" y1="80" x2="440" y2="250"
+              stroke="#102D50" stroke-width="2"/>
+
+        <line x1="100" y1="250" x2="440" y2="250"
+              stroke="#102D50" stroke-width="2"/>
+
+        <text x="265" y="285" text-anchor="middle"
+              font-size="18" fill="#102D50">فاصله افقی (L)</text>
+
+        <text x="460" y="165" font-size="17"
+              fill="#102D50">H</text>
+
+        <text x="250" y="125" font-size="18"
+              fill="#102D50">سطح شیب‌دار</text>
+
+        <path d="M410 250 L410 220 L440 220"
+              fill="none" stroke="#102D50" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <div class="guide-note">
+      در این فرمول، L فاصلهٔ افقی است، نه طول واقعی سطح شیب‌دار.
+      برای محاسبهٔ فیصد شیب، استفاده از فاصلهٔ افقی اهمیت دارد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. مثال عملی محاسبهٔ شیب</h2>
+
+    <p>
+      فرض کنید سطح یک مسیر در فاصلهٔ افقی ۲۰ متر، به اندازهٔ
+      ۱ متر ارتفاع تغییر کند.
+    </p>
+
+    <div class="guide-example">
+      <strong>معلومات:</strong>
+      <ul>
+        <li>اختلاف ارتفاع: ۱ متر</li>
+        <li>فاصلهٔ افقی: ۲۰ متر</li>
+      </ul>
+
+      <strong>حل:</strong>
+
+      <div class="formula">
+        S = (1 ÷ 20) × 100
+      </div>
+
+      <div class="formula">
+        S = 5%
+      </div>
+
+      بنابراین شیب مسیر برابر با ۵ فیصد است.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبهٔ اختلاف ارتفاع از روی شیب</h2>
+
+    <p>
+      اگر مقدار شیب و فاصلهٔ افقی معلوم باشد، اختلاف ارتفاع
+      را می‌توان از رابطهٔ زیر محاسبه کرد:
+    </p>
+
+    <div class="formula">
+      H = (S × L) ÷ 100
+    </div>
+
+    <div class="guide-example">
+      <strong>مثال:</strong>
+      شیب یک مسیر ۳ فیصد و فاصلهٔ افقی آن ۴۰ متر باشد:
+
+      <div class="formula">
+        H = (3 × 40) ÷ 100
+      </div>
+
+      <div class="formula">
+        H = 1.2 m
+      </div>
+
+      اختلاف ارتفاع مسیر ۱٫۲ متر خواهد بود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. تبدیل شیب به نسبت</h2>
+
+    <p>
+      شیب را می‌توان به شکل نسبت نیز نمایش داد. برای این کار،
+      اختلاف ارتفاع و فاصلهٔ افقی را به نسبت ساده تبدیل می‌کنیم.
+    </p>
+
+    <div class="formula">
+      Ratio = H : L
+    </div>
+
+    <p>
+      برای مثال، اگر در ۲۰ متر فاصلهٔ افقی، اختلاف ارتفاع ۱ متر
+      باشد، نسبت شیب چنین است:
+    </p>
+
+    <div class="formula">
+      1 : 20
+    </div>
+
+    <p>
+      این نسبت به معنای یک واحد تغییر ارتفاع در برابر بیست واحد
+      فاصلهٔ افقی است.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبهٔ زاویهٔ شیب به درجه</h2>
+
+    <p>
+      گاهی لازم است مقدار شیب به جای فیصد، به درجه بیان شود.
+      برای این کار از رابطهٔ مثلثاتی تانژانت استفاده می‌شود:
+    </p>
+
+    <div class="formula">
+      θ = tan⁻¹(H ÷ L)
+    </div>
+
+    <p>
+      θ زاویهٔ شیب نسبت به خط افقی است. در ماشین‌حساب‌های
+      انجنیری، تابع معکوس تانژانت (atan) برای محاسبهٔ آن استفاده می‌شود.
+    </p>
+
+    <div class="guide-example">
+      <strong>مثال:</strong>
+      اگر اختلاف ارتفاع ۱ متر و فاصلهٔ افقی ۲۰ متر باشد:
+
+      <div class="formula">
+        θ = tan⁻¹(1 ÷ 20)
+      </div>
+
+      <div class="formula">
+        θ ≈ 2.86°
+      </div>
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. جدول نمونهٔ شیب و زاویه</h2>
+
+    <p>
+      جدول زیر چند مقدار نمونه را برای درک رابطهٔ میان فیصد شیب
+      و زاویه نشان می‌دهد:
+    </p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>شیب</th>
+          <th>نسبت تقریبی</th>
+          <th>زاویهٔ تقریبی</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>۱٪</td><td>۱ : ۱۰۰</td><td>۰٫۵۷°</td></tr>
+        <tr><td>۲٪</td><td>۱ : ۵۰</td><td>۱٫۱۵°</td></tr>
+        <tr><td>۳٪</td><td>۱ : ۳۳٫۳۳</td><td>۱٫۷۲°</td></tr>
+        <tr><td>۵٪</td><td>۱ : ۲۰</td><td>۲٫۸۶°</td></tr>
+        <tr><td>۱۰٪</td><td>۱ : ۱۰</td><td>۵٫۷۱°</td></tr>
+        <tr><td>۲۰٪</td><td>۱ : ۵</td><td>۱۱٫۳۱°</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. کاربرد شیب در پروژه‌های ساختمانی</h2>
+
+    <h3>الف: سرک‌سازی</h3>
+    <p>
+      برای انتقال آب باران و تنظیم ارتفاع مسیر، شیب طولی و عرضی
+      سرک مطابق نقشه و مشخصات تخنیکی تعیین می‌شود.
+    </p>
+
+    <h3>ب: کانال‌سازی</h3>
+    <p>
+      شیب کف کانال برای انتقال آب با جریان ثقلی اهمیت دارد.
+      مقدار مناسب آن به نوع کانال، سرعت جریان و مشخصات هیدرولیکی
+      وابسته است.
+    </p>
+
+    <h3>ج: بام ساختمان</h3>
+    <p>
+      شیب بام برای هدایت آب باران به سوی آب‌روها و جلوگیری از
+      جمع‌شدن آب روی بام در نظر گرفته می‌شود.
+    </p>
+
+    <h3>د: رمپ</h3>
+    <p>
+      شیب رمپ باید مطابق کاربرد آن، شرایط دسترسی، مصونیت استفاده‌کنندگان
+      و مقررات قابل تطبیق تعیین گردد.
+    </p>
+
+    <h3>هـ: سیستم فاضلاب</h3>
+    <p>
+      شیب پایپ‌های فاضلاب برای جریان ثقلی اهمیت دارد. قطر پایپ،
+      مقدار جریان و شرایط هیدرولیکی در تعیین شیب مناسب نقش دارند.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. نکات مهم هنگام محاسبه</h2>
+
+    <ul>
+      <li>
+        اختلاف ارتفاع و فاصلهٔ افقی باید با واحد یکسان باشند.
+      </li>
+      <li>
+        فاصلهٔ افقی را با طول واقعی سطح شیب‌دار اشتباه نگیرید.
+      </li>
+      <li>
+        شیب مثبت و منفی را با توجه به جهت حرکت و مرجع ارتفاع مشخص کنید.
+      </li>
+      <li>
+        برای محاسبهٔ زاویه، ماشین‌حساب باید در حالت درجه (Degree) باشد.
+      </li>
+      <li>
+        مقدار شیب اجرایی را از نقشه‌ها و مشخصات تخنیکی پروژه بگیرید.
+      </li>
+      <li>
+        در مسیرهای طولانی، تغییرات ارتفاع در نقاط مختلف بررسی شود.
+      </li>
+    </ul>
+
+    <div class="guide-note">
+      شیب مناسب برای سرک، کانال، بام یا رمپ یک مقدار ثابت عمومی نیست.
+      انتخاب آن باید بر اساس طرح انجنیری، شرایط ساحه و معیارهای پروژه باشد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. اسناد و معیارهای تخنیکی</h2>
+
+    <p>
+      در تعیین شیب سرک‌ها، کانال‌ها، سیستم‌های فاضلاب و رمپ‌ها،
+      نقشه‌های تأییدشده، مشخصات تخنیکی پروژه و مقررات قابل تطبیق
+      باید مرجع اصلی باشند.
+    </p>
+
+    <p>
+      فرمول‌های این صفحه اصول عمومی هندسی را بیان می‌کنند؛
+      اما به‌تنهایی معیار طراحی یا تأیید شیب اجرایی نیستند.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۱. محدودیت محاسبه</h2>
+
+    <p>
+      محاسبهٔ سادهٔ شیب فقط رابطهٔ هندسی میان اختلاف ارتفاع
+      و فاصلهٔ افقی را نشان می‌دهد. این محاسبه به‌تنهایی ظرفیت
+      انتقال آب، مصونیت رمپ، پایداری سرک یا عملکرد کانال را
+      بررسی نمی‌کند.
+    </p>
+
+    <p>
+      برای طراحی و اجرای نهایی، بررسی انجنیری و مطابقت با نقشه‌ها
+      و مشخصات تخنیکی پروژه ضروری است.
+    </p>
+
+    <a class="guide-back" href="../tools.html">
+      بازگشت به ابزارهای محاسباتی
+    </a>
+  </section>
+
+</main>
+
+</body>
+</html>

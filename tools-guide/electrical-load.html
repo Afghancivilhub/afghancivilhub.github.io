@@ -1,0 +1,764 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبه بار برق ساختمان، جریان امپیر، ظرفیت جنراتور و هزینه برق جنراتوری در دانشنامه انجنیری ساختمانی افغانستان.">
+  <title>آموزش محاسبه بار برق ساختمان | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      margin: 25px 0;
+      padding: 22px;
+      background: #fff;
+      border: 1px solid #e1e6eb;
+      border-radius: 12px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      padding: 15px;
+      margin: 15px 0;
+      background: #F2F5F8;
+      border-right: 4px solid #078DAD;
+      border-radius: 7px;
+      font-size: 18px;
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce2e8;
+      padding: 9px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-table tr:nth-child(even) {
+      background: #F2F5F8;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 18px 0;
+      border-radius: 7px;
+    }
+
+    .guide-diagram {
+      width: 100%;
+      max-width: 650px;
+      margin: 20px auto;
+      display: block;
+    }
+
+    .guide-diagram text {
+      font-family: sans-serif;
+    }
+
+    .guide-container input {
+      display: block;
+      width: 100%;
+      max-width: 350px;
+      padding: 11px;
+      margin: 8px 0 15px;
+      border: 1px solid #b9c5d0;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    .guide-container button {
+      cursor: pointer;
+      padding: 11px 22px;
+      border: none;
+      border-radius: 6px;
+    }
+
+    .guide-result {
+      margin-top: 15px;
+      padding: 14px;
+      background: #eaf5f8;
+      border-right: 4px solid #078DAD;
+      border-radius: 6px;
+      font-weight: bold;
+      min-height: 25px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      margin: 20px 0;
+      padding: 10px 18px;
+      background: #102D50;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .guide-back:hover {
+      background: #078DAD;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 10px;
+      }
+
+      .guide-section {
+        padding: 14px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">
+    بازگشت به ابزارهای محاسباتی
+  </a>
+
+  <header class="guide-section">
+    <h1>آموزش محاسبه بار برق ساختمان</h1>
+
+    <p>
+      محاسبه بار برق یکی از مراحل مهم در طراحی تأسیسات برقی ساختمان است.
+      پیش از انتخاب کیبل، بریکر، تابلو توزیع و جنراتور باید توان وسایل
+      برقی، جریان مورد نیاز و احتمال کار هم‌زمان آن‌ها بررسی شود.
+    </p>
+
+    <p>
+      در این درس، روش محاسبه توان، جریان برق تک‌فاز و سه‌فاز،
+      توان ظاهری، ظرفیت ابتدایی جنراتور و هزینهٔ اشتراک برق جنراتوری
+      تشریح می‌شود.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. تفاوت توان، جریان و انرژی برق</h2>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>کمیت</th>
+          <th>واحد</th>
+          <th>توضیح</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>توان</td>
+          <td>وات (W)</td>
+          <td>مقدار توان مصرفی وسیلهٔ برقی</td>
+        </tr>
+        <tr>
+          <td>جریان</td>
+          <td>امپیر (A)</td>
+          <td>مقدار جریان عبوری از سیم</td>
+        </tr>
+        <tr>
+          <td>ولتاژ</td>
+          <td>ولت (V)</td>
+          <td>اختلاف پتانسیل برق</td>
+        </tr>
+        <tr>
+          <td>انرژی</td>
+          <td>کیلووات‌ساعت (kWh)</td>
+          <td>مقدار انرژی مصرف‌شده در مدت زمان</td>
+        </tr>
+        <tr>
+          <td>توان ظاهری</td>
+          <td>کیلوولت‌امپیر (kVA)</td>
+          <td>مبنای مهم انتخاب ظرفیت جنراتور و ترانسفارمر</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="guide-note">
+      امپیر، وات و کیلووات‌ساعت سه مفهوم متفاوت‌اند.
+      ظرفیت اشتراک جنراتوری بر اساس امپیر را نباید با انرژی مصرف‌شده
+      بر حسب کیلووات‌ساعت اشتباه گرفت.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبه مجموع توان وسایل برقی</h2>
+
+    <p>
+      برای تعیین بار ابتدایی ساختمان، توان درج‌شده روی هر وسیله
+      برقی را یادداشت کرده و در تعداد همان وسایل ضرب می‌کنیم.
+      سپس مجموع توان‌ها را محاسبه می‌نماییم.
+    </p>
+
+    <div class="formula">
+      Ptotal = P1 + P2 + P3 + ... + Pn
+    </div>
+
+    <p>
+      اگر چند وسیله از یک نوع وجود داشته باشد:
+    </p>
+
+    <div class="formula">
+      P = تعداد وسایل × توان هر وسیله
+    </div>
+
+    <h3>مثال: محاسبه بار یک خانه</h3>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>وسیله</th>
+          <th>تعداد</th>
+          <th>توان هر وسیله</th>
+          <th>مجموع توان</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>چراغ LED</td>
+          <td>۲۰</td>
+          <td>۱۲ وات</td>
+          <td>۲۴۰ وات</td>
+        </tr>
+        <tr>
+          <td>پنکه</td>
+          <td>۴</td>
+          <td>۷۵ وات</td>
+          <td>۳۰۰ وات</td>
+        </tr>
+        <tr>
+          <td>تلویزیون</td>
+          <td>۲</td>
+          <td>۱۰۰ وات</td>
+          <td>۲۰۰ وات</td>
+        </tr>
+        <tr>
+          <td>یخچال</td>
+          <td>۱</td>
+          <td>۲۵۰ وات</td>
+          <td>۲۵۰ وات</td>
+        </tr>
+        <tr>
+          <td>ماشین لباس‌شویی</td>
+          <td>۱</td>
+          <td>۱۰۰۰ وات</td>
+          <td>۱۰۰۰ وات</td>
+        </tr>
+        <tr>
+          <th colspan="3">مجموع توان نصب‌شده</th>
+          <th>۱۹۹۰ وات</th>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="formula">
+      Ptotal = 240 + 300 + 200 + 250 + 1000 = 1990 W
+    </div>
+
+    <p>
+      تبدیل به کیلووات:
+    </p>
+
+    <div class="formula">
+      1990 ÷ 1000 = 1.99 kW
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. ضریب تقاضا و بار هم‌زمان</h2>
+
+    <p>
+      در بسیاری از ساختمان‌ها تمام وسایل برقی هم‌زمان با توان کامل
+      کار نمی‌کنند. برای برآورد بار هم‌زمان می‌توان از ضریب تقاضا
+      استفاده کرد؛ مقدار آن باید بر اساس نوع ساختمان و شرایط استفاده
+      تعیین شود.
+    </p>
+
+    <div class="formula">
+      P demand = P installed × Demand Factor
+    </div>
+
+    <p>مثال آموزشی با ضریب تقاضای ۰٫۷:</p>
+
+    <div class="formula">
+      1990 × 0.7 = 1393 W
+    </div>
+
+    <div class="guide-note">
+      ضریب تقاضا یک عدد ثابت برای همه ساختمان‌ها نیست.
+      در طراحی واقعی باید از مقررات برقی قابل تطبیق با پروژه
+      و جدول‌های مربوط استفاده شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبه جریان برق تک‌فاز</h2>
+
+    <p>
+      در سیستم تک‌فاز، برای محاسبه جریان از توان، ولتاژ و ضریب توان
+      استفاده می‌شود.
+    </p>
+
+    <div class="formula">
+      I = P ÷ (V × PF)
+    </div>
+
+    <p>که در آن:</p>
+    <ul>
+      <li>I = جریان بر حسب امپیر</li>
+      <li>P = توان واقعی بر حسب وات</li>
+      <li>V = ولتاژ بر حسب ولت</li>
+      <li>PF = ضریب توان</li>
+    </ul>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر بار هم‌زمان ۱۳۹۳ وات، ولتاژ ۲۳۰ ولت و ضریب توان ۰٫۹ باشد:
+    </p>
+
+    <div class="formula">
+      I = 1393 ÷ (230 × 0.9) = 6.73 A
+    </div>
+
+    <p>
+      جریان تقریبی مورد نیاز ۶٫۷۳ امپیر است.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبه جریان برق سه‌فاز</h2>
+
+    <p>
+      در سیستم سه‌فاز متعادل، برای محاسبه جریان از رابطه زیر استفاده
+      می‌شود:
+    </p>
+
+    <div class="formula">
+      I = P ÷ (√3 × VL × PF)
+    </div>
+
+    <ul>
+      <li>I = جریان هر خط</li>
+      <li>P = توان واقعی سه‌فاز بر حسب وات</li>
+      <li>VL = ولتاژ بین دو خط</li>
+      <li>PF = ضریب توان</li>
+    </ul>
+
+    <h3>مثال</h3>
+
+    <p>
+      یک دستگاه سه‌فاز دارای توان ۱۵۰۰۰ وات، ولتاژ خط ۴۰۰ ولت
+      و ضریب توان ۰٫۸۵ است.
+    </p>
+
+    <div class="formula">
+      I = 15000 ÷ (1.732 × 400 × 0.85)
+    </div>
+
+    <div class="formula">
+      I ≈ 25.47 A
+    </div>
+
+    <div class="guide-note">
+      این رابطه برای سیستم سه‌فاز متعادل است.
+      در صورت نامتعادل بودن بارها، جریان هر فاز باید جداگانه بررسی شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. توان ظاهری و ضریب توان</h2>
+
+    <p>
+      در تجهیزات برقی، توان واقعی و توان ظاهری یکسان نیستند.
+      ظرفیت جنراتور معمولاً بر حسب kVA نیز مشخص می‌شود.
+    </p>
+
+    <div class="formula">
+      S = P ÷ PF
+    </div>
+
+    <p>
+      در این رابطه، S توان ظاهری بر حسب VA و P توان واقعی بر حسب W است.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر یک ساختمان ۱۰ کیلووات بار واقعی و ضریب توان ۰٫۸ داشته باشد:
+    </p>
+
+    <div class="formula">
+      S = 10 ÷ 0.8 = 12.5 kVA
+    </div>
+
+    <p>
+      رابطه توان‌های واقعی، راکتیف و ظاهری:
+    </p>
+
+    <div class="formula">
+      S² = P² + Q²
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. محاسبه ابتدایی ظرفیت جنراتور</h2>
+
+    <p>
+      برای انتخاب ابتدایی جنراتور، توان ظاهری بارها، جریان شروع
+      وسایل موتوری، ضریب توان، تغییرات بار و ظرفیت مجاز جنراتور
+      باید بررسی شود.
+    </p>
+
+    <div class="formula">
+      Generator kVA = Total kW ÷ PF
+    </div>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر بار واقعی ساختمان ۱۰ کیلووات و ضریب توان ۰٫۸ باشد:
+    </p>
+
+    <div class="formula">
+      10 ÷ 0.8 = 12.5 kVA
+    </div>
+
+    <div class="guide-note">
+      ظرفیت ۱۲٫۵ کیلوولت‌امپیر صرفاً نتیجه محاسبه ابتدایی است.
+      برای انتخاب نهایی باید جریان شروع یخچال، پمپ، کمپرسور و سایر
+      وسایل موتوری، تغییرات بار، شرایط ارتفاع و درجه حرارت محل
+      نیز بررسی شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. محاسبه امپیر مورد نیاز خانه برای برق جنراتوری</h2>
+
+    <p>
+      در بعضی مناطق، برق جنراتوری بر اساس ظرفیت اشتراک به امپیر
+      فروخته می‌شود. برای برآورد امپیر مورد نیاز خانه، ابتدا بار
+      هم‌زمان وسایل را محاسبه کرده و سپس جریان را به دست می‌آوریم.
+    </p>
+
+    <div class="formula">
+      I = P ÷ (V × PF)
+    </div>
+
+    <p>
+      برای نمونه، اگر بار هم‌زمان خانه ۲۵۰۰ وات، ولتاژ ۲۲۰ ولت
+      و ضریب توان ۱ فرض شود:
+    </p>
+
+    <div class="formula">
+      I = 2500 ÷ 220 = 11.36 A
+    </div>
+
+    <p>
+      اگر برای این مثال ۲۵ فیصد ظرفیت اضافی در نظر بگیریم:
+    </p>
+
+    <div class="formula">
+      11.36 × 1.25 = 14.2 A
+    </div>
+
+    <p>
+      در این مثال، ظرفیت اشتراک ۱۵ امپیر می‌تواند یک انتخاب ابتدایی
+      برای بررسی باشد؛ اما انتخاب نهایی باید جریان شروع وسایل موتوری
+      و شرایط شبکه جنراتوری را نیز در نظر بگیرد.
+    </p>
+
+    <div class="guide-note">
+      ظرفیت اضافی ۲۵ فیصد یک فرض آموزشی است، نه قانون عمومی.
+      همچنان ضریب توان ۱ در این مثال ساده‌شده فرض شده است.
+      برای بارهای واقعی باید ضریب توان و جریان شروع وسایل بررسی گردد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. محاسبه هزینهٔ ماهانه برق جنراتوری به افغانی</h2>
+
+    <p>
+      برای محاسبات آموزشی این وب‌سایت، نرخ نمونه هر امپیر برق
+      جنراتوری در ماه ۱۵ افغانی در نظر گرفته شده است.
+      این مبلغ یک فرض نمونه برای محاسبه است و نرخ رسمی یا واقعی
+      برق در افغانستان محسوب نمی‌شود.
+    </p>
+
+    <div class="formula">
+      هزینه ماهانه = تعداد امپیر × ۱۵ افغانی
+    </div>
+
+    <h3>مثال محاسبه</h3>
+
+    <p>
+      اگر ظرفیت اشتراک خانه ۱۵ امپیر باشد:
+    </p>
+
+    <div class="formula">
+      15 × 15 = 225 AFN در ماه
+    </div>
+
+    <h3>جدول نمونه هزینه ماهانه</h3>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>ظرفیت اشتراک</th>
+          <th>نرخ هر امپیر</th>
+          <th>هزینه ماهانه</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>۵ امپیر</td>
+          <td>۱۵ افغانی</td>
+          <td>۷۵ افغانی</td>
+        </tr>
+        <tr>
+          <td>۱۰ امپیر</td>
+          <td>۱۵ افغانی</td>
+          <td>۱۵۰ افغانی</td>
+        </tr>
+        <tr>
+          <td>۱۵ امپیر</td>
+          <td>۱۵ افغانی</td>
+          <td>۲۲۵ افغانی</td>
+        </tr>
+        <tr>
+          <td>۲۰ امپیر</td>
+          <td>۱۵ افغانی</td>
+          <td>۳۰۰ افغانی</td>
+        </tr>
+        <tr>
+          <td>۲۵ امپیر</td>
+          <td>۱۵ افغانی</td>
+          <td>۳۷۵ افغانی</td>
+        </tr>
+        <tr>
+          <td>۳۰ امپیر</td>
+          <td>۱۵ افغانی</td>
+          <td>۴۵۰ افغانی</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>ماشین‌حساب هزینه برق جنراتوری</h3>
+
+    <label for="generator-amp">
+      ظرفیت اشتراک خانه (امپیر):
+    </label>
+
+    <input
+      type="number"
+      id="generator-amp"
+      min="1"
+      step="1"
+      value="15"
+      inputmode="decimal"
+    >
+
+    <p>نرخ نمونه هر امپیر در ماه: ۱۵ افغانی</p>
+
+    <button
+      type="button"
+      class="btn btn-primary"
+      onclick="calculateGeneratorCost()"
+    >
+      محاسبه هزینه ماهانه
+    </button>
+
+    <div
+      class="guide-result"
+      id="generator-cost-result"
+      aria-live="polite"
+    >
+      هزینه ماهانه در این بخش نمایش داده می‌شود.
+    </div>
+
+    <div class="guide-note">
+      <strong>توجه:</strong>
+      در این ماشین‌حساب نرخ هر امپیر ۱۵ افغانی در ماه است.
+      کاربر می‌تواند ظرفیت اشتراک را تغییر دهد و هزینه ماهانه
+      را مشاهده کند. این محاسبه هزینه اشتراک را نشان می‌دهد،
+      نه مقدار انرژی مصرف‌شده به کیلووات‌ساعت.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. تشریح تصویری سیستم توزیع برق ساختمان</h2>
+
+    <svg class="guide-diagram"
+         viewBox="0 0 650 300"
+         xmlns="http://www.w3.org/2000/svg"
+         role="img"
+         aria-label="نمودار ساده مسیر برق از منبع تا وسایل برقی ساختمان">
+
+      <rect x="230" y="15" width="190" height="55"
+            rx="8" fill="#102D50"/>
+      <text x="325" y="48" fill="white"
+            font-size="17" text-anchor="middle">منبع برق</text>
+
+      <path d="M325 70 V105" stroke="#078DAD"
+            stroke-width="4" fill="none"/>
+
+      <rect x="230" y="105" width="190" height="55"
+            rx="8" fill="#078DAD"/>
+      <text x="325" y="138" fill="white"
+            font-size="17" text-anchor="middle">بریکر اصلی</text>
+
+      <path d="M325 160 V190 M100 190 H550"
+            stroke="#078DAD" stroke-width="3" fill="none"/>
+
+      <path d="M100 190 V215 M250 190 V215 M400 190 V215 M550 190 V215"
+            stroke="#078DAD" stroke-width="3" fill="none"/>
+
+      <rect x="35" y="215" width="130" height="55"
+            rx="7" fill="#F2F5F8" stroke="#102D50"/>
+      <rect x="185" y="215" width="130" height="55"
+            rx="7" fill="#F2F5F8" stroke="#102D50"/>
+      <rect x="335" y="215" width="130" height="55"
+            rx="7" fill="#F2F5F8" stroke="#102D50"/>
+      <rect x="485" y="215" width="130" height="55"
+            rx="7" fill="#F2F5F8" stroke="#102D50"/>
+
+      <text x="100" y="248" fill="#102D50"
+            font-size="15" text-anchor="middle">روشنایی</text>
+      <text x="250" y="248" fill="#102D50"
+            font-size="15" text-anchor="middle">پریزها</text>
+      <text x="400" y="248" fill="#102D50"
+            font-size="15" text-anchor="middle">یخچال</text>
+      <text x="550" y="248" fill="#102D50"
+            font-size="15" text-anchor="middle">وسایل دیگر</text>
+    </svg>
+
+    <p>
+      این نمودار یک نمایش ساده آموزشی است. در طراحی واقعی،
+      تابلو توزیع، بریکرهای فرعی، سیستم ارت، محافظ جان و مدارهای
+      اختصاصی مطابق نقشه و مقررات برقی تعیین می‌شوند.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۱. نکات مهم در طراحی و اجرای برق ساختمان</h2>
+
+    <ul>
+      <li>توان واقعی وسایل را از لوحه مشخصات یا کتابچه دستگاه بخوانید.</li>
+      <li>بارهای هم‌زمان و بارهای احتمالی آینده را بررسی کنید.</li>
+      <li>جریان شروع وسایل موتوری را نادیده نگیرید.</li>
+      <li>سطح مقطع کیبل را بر اساس جریان، طول مسیر، افت ولتاژ و روش نصب انتخاب کنید.</li>
+      <li>ظرفیت بریکر باید با کیبل و شرایط مدار هماهنگ باشد.</li>
+      <li>برای مدارهای لازم، سیستم ارت و محافظ جان در نظر گرفته شود.</li>
+      <li>بارهای سه‌فاز تا حد امکان بین فازها متوازن توزیع شوند.</li>
+      <li>ظرفیت جنراتور را تنها بر اساس جمع وات وسایل انتخاب نکنید.</li>
+      <li>نصب و آزمایش تأسیسات برقی باید توسط شخص فنی واجد صلاحیت انجام شود.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۲. معیارها و مراجع تخنیکی</h2>
+
+    <p>
+      در طراحی تأسیسات برقی ساختمان، معیارها و مقررات قابل تطبیق
+      با محل پروژه باید بررسی شوند. برخی مراجع شناخته‌شده عبارت‌اند از:
+    </p>
+
+    <ul>
+      <li>IEC 60364: تأسیسات برقی ولتاژ پایین ساختمان‌ها.</li>
+      <li>IEC 61439: تابلوهای توزیع و تجهیزات کنترول ولتاژ پایین.</li>
+      <li>IEC 60947: تجهیزات قطع و وصل و کنترول ولتاژ پایین.</li>
+      <li>دستورالعمل سازنده وسایل، جنراتور و تجهیزات حفاظتی.</li>
+    </ul>
+
+    <div class="guide-note">
+      استفاده از این مراجع باید مطابق نسخه معتبر، مقررات محلی،
+      مشخصات پروژه و نظر انجینر مسئول باشد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۳. محدودیت محاسبات</h2>
+
+    <p>
+      محاسبات این صفحه برای آموزش و برآورد ابتدایی است.
+      این محاسبات جایگزین نقشه‌های تأییدشده برق، محاسبه افت ولتاژ،
+      انتخاب نهایی کیبل و بریکر، محاسبه اتصال کوتاه، هماهنگی
+      تجهیزات حفاظتی و بررسی ایمنی نیست.
+    </p>
+
+    <p>
+      برای اجرای واقعی، تمام محاسبات باید توسط انجینر برق واجد صلاحیت
+      و مطابق معیارهای معتبر و شرایط محل پروژه بررسی و تأیید شود.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+<script>
+function calculateGeneratorCost() {
+  const input = document.getElementById("generator-amp");
+  const result = document.getElementById("generator-cost-result");
+
+  if (!input || !result) return;
+
+  const amp = Number(input.value);
+
+  if (!Number.isFinite(amp) || amp <= 0) {
+    result.textContent =
+      "لطفاً ظرفیت معتبر و بزرگ‌تر از صفر وارد کنید.";
+    return;
+  }
+
+  if (amp > 1000) {
+    result.textContent =
+      "ظرفیت واردشده بسیار بزرگ است؛ لطفاً مقدار را بررسی کنید.";
+    return;
+  }
+
+  const monthlyCost = amp * 15;
+
+  result.textContent =
+    "هزینه ماهانه: " +
+    monthlyCost.toLocaleString("en-US") +
+    " افغانی";
+}
+</script>
+
+</body>
+</html>

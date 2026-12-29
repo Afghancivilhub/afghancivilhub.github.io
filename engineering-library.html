@@ -1,0 +1,917 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="کتابخانه انجنیری ساختمانی افغانستان؛ معرفی کتاب‌های انجنیری، منابع پوهنتون‌های افغانستان، کتاب‌های کانکریت مسلح، مواد ساختمانی و منابع انگلیسی.">
+  <title>کتابخانه انجنیری | AfghanCivil</title>
+  <link rel="stylesheet" href="assets/style.css">
+
+  <style>
+    .library-hero {
+      background: linear-gradient(135deg, #102D50, #17466B);
+      color: white;
+      padding: 35px 25px;
+      border-radius: 14px;
+      margin: 25px 0;
+    }
+
+    .library-hero h1 {
+      color: white;
+      margin-top: 0;
+    }
+
+    .library-hero p {
+      color: #edf4fa;
+      line-height: 2;
+    }
+
+    .library-search {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 12px;
+      margin: 25px 0;
+    }
+
+    .library-search input,
+    .library-search select {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ccd5df;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 15px;
+      background: white;
+    }
+
+    .library-section {
+      margin: 35px 0;
+    }
+
+    .library-section h2 {
+      color: #102D50;
+      border-right: 5px solid #078DAD;
+      padding-right: 12px;
+      margin-bottom: 18px;
+    }
+
+    .library-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .library-card {
+      background: white;
+      border: 1px solid #dce3ea;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 3px 12px rgba(16,45,80,0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .library-card h3 {
+      color: #102D50;
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .library-card p {
+      line-height: 1.9;
+      margin: 0;
+      color: #455466;
+      font-size: 14px;
+    }
+
+    .library-meta {
+      color: #64748b;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .library-card a {
+      display: inline-block;
+      color: #078DAD;
+      font-weight: 700;
+      text-decoration: none;
+      margin-top: auto;
+      padding-top: 8px;
+    }
+
+    .library-card a:hover {
+      color: #102D50;
+      text-decoration: underline;
+    }
+
+    .library-tag {
+      display: inline-block;
+      background: #eaf4f8;
+      color: #17466B;
+      padding: 4px 9px;
+      border-radius: 20px;
+      font-size: 12px;
+      width: fit-content;
+    }
+
+    .library-notice {
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      padding: 16px;
+      border-radius: 8px;
+      line-height: 2;
+      margin: 20px 0;
+    }
+
+    #library-count {
+      color: #17466B;
+      font-weight: bold;
+      margin: 10px 0 20px;
+    }
+
+    #library-empty {
+      display: none;
+      padding: 20px;
+      background: #f2f5f8;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .library-button {
+      display: inline-block;
+      background: #078DAD;
+      color: white !important;
+      padding: 11px 17px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 7px 5px;
+    }
+
+    .library-button:hover {
+      background: #102D50;
+    }
+
+    @media (max-width: 650px) {
+      .library-search {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Header -->
+  <header class="site-header">
+    <div class="container">
+
+      <div class="header-inner">
+
+        <a class="logo" href="index.html">
+          <span class="logo-text">AfghanCivil</span>
+          <span class="logo-subtitle">
+            دانشنامه انجنیری ساختمانی افغانستان
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="منوی اصلی">
+
+          <a href="index.html">صفحه اصلی</a>
+          <a href="#topics">موضوعات انجنیری</a>
+          <a href="#project-organization">تکنالوژی و سازماندهی پروژه</a>
+          <a href="#tools">ابزارهای محاسباتی</a>
+          <a href="projects.html">پروژه‌ها</a>
+          
+<a href="engineering-library.html">کتابخانه انجنیری</a>
+
+          <a href="about.html">درباره ما</a>
+          <a href="contact.html">ارتباط با ما</a>
+
+          
+<div class="language-selector">
+
+  <label for="language-select">زبان:</label>
+
+  <select id="language-select"
+          aria-label="انتخاب زبان"
+          onchange="if(this.value) window.location.href=this.value;">
+
+    <option value="index.html" selected>دری</option>
+
+    <option value="en/index.html" lang="en" dir="ltr">
+      English
+    </option>
+
+    <option value="ar/index.html" lang="ar" dir="rtl">
+      العربية
+    </option>
+
+  </select>
+
+</div>
+
+
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+<main class="container">
+
+  <section class="library-hero">
+    <h1>کتابخانه انجنیری ساختمانی افغانستان</h1>
+    <p>
+      مرجع معرفی و دسترسی به کتاب‌ها، جزوه‌های درسی، رهنمودهای تخنیکی
+      و منابع علمی انجنیری ساختمانی؛ با اولویت منابع پوهنتون پولیتخنیک کابل،
+      پوهنتون کابل و سایر نهادهای علمی افغانستان.
+    </p>
+    <p>
+      هدف این کتابخانه کمک به محصلان، استادان، انجینران، تخنیکران و
+      علاقه‌مندان بخش ساختمان است.
+    </p>
+  </section>
+
+  <div class="library-notice">
+    <strong>یادداشت مهم:</strong>
+    این صفحه فهرست معرفی منابع است. موجودیت یک کتاب در این فهرست
+    به معنای مالکیت AfghanCivil بر کتاب یا اجازه نشر مجدد آن نیست.
+    برای دریافت کتاب، به منبع اصلی مراجعه کنید و حقوق نشر را رعایت نمایید.
+  </div>
+
+  <section>
+    <h2>جست‌وجو در کتابخانه</h2>
+
+    <div class="library-search">
+      <input type="search"
+             id="library-search-input"
+             placeholder="نام کتاب، نویسنده یا موضوع را جست‌وجو کنید..."
+             aria-label="جست‌وجوی کتاب">
+
+      <select id="library-category" aria-label="انتخاب دسته کتاب">
+        <option value="all">تمام دسته‌ها</option>
+        <option value="university">پوهنتون‌های افغانستان</option>
+        <option value="construction">ساختمان و مواد ساختمانی</option>
+        <option value="concrete">کانکریت مسلح و سازه‌ها</option>
+        <option value="management">مدیریت و سازماندهی پروژه</option>
+        <option value="quantity">متره، بل احجام و طاقت کاری</option>
+        <option value="standards">استاندردها و کودهای ساختمانی</option>
+        <option value="english">منابع انگلیسی</option>
+      </select>
+    </div>
+
+    <p id="library-count" aria-live="polite"></p>
+  </section>
+
+  <section class="library-section">
+    <h2>۱. منابع پوهنتون پولیتخنیک کابل و پوهنتون‌های افغانستان</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">منبع رسمی پوهنتون</span>
+        <h3>کتابخانه پوهنتون پولیتخنیک کابل</h3>
+        <p>
+          معرفی کتابخانه مرکزی پوهنتون پولیتخنیک کابل و مجموعه منابع
+          علمی، تخنیکی و انجنیری آن.
+        </p>
+        <p class="library-meta">
+          نهاد: پوهنتون پولیتخنیک کابل
+        </p>
+        <a href="https://kpu.edu.af/index.php/en/library-kabul-polytechnic-university"
+           target="_blank" rel="noopener">
+          مشاهده صفحه رسمی کتابخانه ←
+        </a>
+        <a href="https://sites.google.com/view/kpu-vc-research/digital-library/main-library"
+           target="_blank" rel="noopener">
+          مشاهده فهرست کتابخانه دیجیتال ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">کتاب درسی افغانستان</span>
+        <h3>ساختمان‌سازی (اصول، مواد و سیستم‌ها)</h3>
+        <p>
+          منبع آموزشی در مورد اصول ساختمان‌سازی، مواد ساختمانی،
+          سیستم‌های ساختمانی و روش‌های اجرای ساختمان.
+        </p>
+        <p class="library-meta">
+          مترجم: پوهندوی دیپلوم انجنیر امان‌الله فقیری<br>
+          پوهنځی ساختمان، پوهنتون پولیتخنیک کابل<br>
+          چاپ اول: ۱۳۹۶ / ۲۰۱۷
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/10/Building-ConstructionDipl-Eng-Amanullah-Faqiri.pdf"
+           target="_blank" rel="noopener">
+          مشاهده نسخه منتشرشده در eCampus ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">منبع دانشگاهی</span>
+        <h3>تحلیل سازه‌ها، جلد سوم</h3>
+        <p>
+          منبع درسی در بخش تحلیل سازه‌ها برای آشنایی با مفاهیم
+          تحلیل و رفتار سیستم‌های ساختمانی.
+        </p>
+        <p class="library-meta">
+          نویسندگان: حافظ‌الله وردک و داکتر زرژون بها<br>
+          پوهنتون شیخ زاید، پوهنځی انجنیری<br>
+          سال نشر: ۱۴۰۰ / ۲۰۲۱
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/11/2021-11-04-Structural-Analysis-Hafiz-wardak-III.pdf"
+           target="_blank" rel="noopener">
+          مشاهده منبع ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">منبع انجنیری افغانستان</span>
+        <h3>میکانیک مواد، جلد اول و دوم</h3>
+        <p>
+          موضوعات مقاومت مواد، خواص میخانیکی مواد، تنش، کرنش
+          و مفاهیم اساسی تحلیل اعضای ساختمانی.
+        </p>
+        <p class="library-meta">
+          نویسندگان: حافظ‌الله وردک و زرژون بها
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          جست‌وجو در eCampus افغانستان ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">منبع دانشگاهی</span>
+        <h3>ساختمان‌سازی اول و دوم</h3>
+        <p>
+          منابع آموزشی در مورد مواد ساختمانی، اجزای ساختمان،
+          روش‌های اجرا و جزئیات ساختمان‌سازی.
+        </p>
+        <p class="library-meta">
+          نویسنده: اسدالله ملک‌زی
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          جست‌وجو در eCampus افغانستان ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">فهرست منابع</span>
+        <h3>کتاب‌های انجنیری افغانستان</h3>
+        <p>
+          فهرست کتاب‌های درسی و منابع منتشرشده برای رشته‌های
+          مختلف انجنیری در پوهنتون‌های افغانستان.
+        </p>
+        <a href="https://ecampus-afghanistan.org/engineering/"
+           target="_blank" rel="noopener">
+          مراجعه به بخش انجنیری eCampus ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>۲. کانکریت مسلح و انجنیری سازه‌ها</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">کانکریت مسلح</span>
+        <h3>طراحی ساختمان‌های کانکریتی مسلح، بخش اول</h3>
+        <p>
+          مباحث طراحی اعضای کانکریتی مسلح و اصول محاسبه
+          سازه‌های کانکریتی.
+        </p>
+        <p class="library-meta">
+          نویسنده: استاد دیپلوم انجنیر عبادالرحمن مومند<br>
+          پوهنځی انجنیری، پوهنتون ننگرهار<br>
+          سال نشر: ۲۰۱۸
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/10/Reinforced-Conctate-Structure-Design-Eng-Ibad-ur-Rahman-Momand.pdf"
+           target="_blank" rel="noopener">
+          مشاهده کتاب ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">کانکریت مسلح</span>
+        <h3>طراحی ساختمان‌های کانکریتی مسلح، جلد دوم</h3>
+        <p>
+          ادامه مباحث طراحی سازه‌های کانکریتی مسلح و
+          محاسبات انجنیری مربوط به اعضای ساختمانی.
+        </p>
+        <p class="library-meta">
+          نویسنده: عبادالرحمن مومند<br>
+          سال نشر: ۲۰۲۱
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/10/Reinforced-Concrete-Structure-Design-II-Eng-Ibad-ur-Rahman-Momand.pdf"
+           target="_blank" rel="noopener">
+          مشاهده کتاب ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">مرجع بین‌المللی</span>
+        <h3>Reinforced Concrete: Mechanics and Design</h3>
+        <p>
+          مرجع علمی برای تحلیل و طراحی اعضای کانکریتی مسلح،
+          رفتار سازه و اصول طراحی.
+        </p>
+        <p class="library-meta">
+          نویسندگان: James K. Wight و James G. MacGregor
+        </p>
+        <a href="https://www.mheducation.com/"
+           target="_blank" rel="noopener">
+          وب‌سایت ناشر McGraw Hill ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">مرجع بین‌المللی</span>
+        <h3>Design of Reinforced Concrete</h3>
+        <p>
+          منبع آموزشی طراحی کانکریت مسلح، تحلیل اعضا،
+          سیخ‌گول‌گذاری و اصول طراحی سازه.
+        </p>
+        <p class="library-meta">
+          نویسندگان: Jack C. McCormac و Russell H. Brown
+        </p>
+        <a href="https://www.wiley.com/"
+           target="_blank" rel="noopener">
+          وب‌سایت ناشر Wiley ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>۳. مواد ساختمانی و ساختمان‌سازی</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">مواد ساختمانی</span>
+        <h3>رهنمای مواد ساختمانی</h3>
+        <p>
+          منبع پیشنهادی برای مطالعه مواد ساختمانی، مشخصات،
+          خواص و کاربرد مصالح در پروژه‌های ساختمانی.
+        </p>
+        <p class="library-meta">
+          نام نویسنده منسوب: محمد دین شریفی<br>
+          مشخصات چاپ و نسخه قابل تأیید: در حال تکمیل
+        </p>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">ساختمان‌سازی</span>
+        <h3>New Methods in Construction</h3>
+        <p>
+          موضوعات روش‌های جدید ساختمان‌سازی و تکنالوژی‌های
+          مورد استفاده در اجرای پروژه‌های ساختمانی.
+        </p>
+        <p class="library-meta">
+          نویسنده: داکتر انجنیر محمد عمر تیموری
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          جست‌وجو در eCampus افغانستان ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">تأسیسات ساختمان</span>
+        <h3>تأسیسات و تجهیزات تخنیکی ساختمان</h3>
+        <p>
+          سیستم‌های آب‌رسانی، فاضلاب، گرمایش، تهویه مطبوع
+          و تجهیزات تخنیکی ساختمان.
+        </p>
+        <p class="library-meta">
+          نویسنده: داکتر انجنیر محمد عمر تیموری
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          مراجعه به eCampus افغانستان ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">انجنیری تهداب</span>
+        <h3>Foundation Engineering</h3>
+        <p>
+          مبانی انجنیری تهداب، ظرفیت باربری خاک،
+          نشست و اصول انتخاب سیستم تهداب.
+        </p>
+        <a href="https://ecampus-afghanistan.org/engineering/"
+           target="_blank" rel="noopener">
+          جست‌وجوی منابع انجنیری ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">انجنیری سرک</span>
+        <h3>Geometric Design of Highway</h3>
+        <p>
+          اصول طرح هندسی سرک‌ها، مسیر، قوس‌ها،
+          شیب طولی و عرضی و معیارهای طراحی.
+        </p>
+        <a href="https://ecampus-afghanistan.org/engineering/"
+           target="_blank" rel="noopener">
+          جست‌وجوی منابع انجنیری ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>۴. سازماندهی پروژه، متره و طاقت کاری</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="management">
+        <span class="library-tag">مدیریت پروژه</span>
+        <h3>سازماندهی امور ساختمان</h3>
+        <p>
+          موضوعات سازماندهی پروژه، تشکیل اداره ساحه،
+          تقسیم وظایف، منابع و تنظیم فعالیت‌های ساختمانی.
+        </p>
+        <p class="library-meta">
+          مرتبط با نصاب درسی انجنیری ساختمان پوهنتون پولیتخنیک کابل
+        </p>
+        <a href="https://kpu.edu.af/"
+           target="_blank" rel="noopener">
+          وب‌سایت رسمی پوهنتون پولیتخنیک کابل ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="management">
+        <span class="library-tag">مدیریت پروژه</span>
+        <h3>Construction Project Management</h3>
+        <p>
+          منابع مدیریت پروژه‌های ساختمانی، پلان‌گذاری،
+          تقسیم اوقات، مدیریت منابع و کنترول پیشرفت.
+        </p>
+        <a href="https://www.pmi.org/"
+           target="_blank" rel="noopener">
+          منابع مؤسسه مدیریت پروژه ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="quantity">
+        <span class="library-tag">طاقت کاری</span>
+        <h3>لایحه طاقت کار افغانستان</h3>
+        <p>
+          نسخه‌های تاریخی لایحه طاقت کار در بعضی آرشیف‌ها
+          موجود است. سال نشر، مرجع تصویب و اعتبار فعلی
+          هر نسخه باید جداگانه بررسی شود.
+        </p>
+        <p class="library-meta">
+          این منبع تاریخی است و نباید بدون تأیید رسمی
+          به‌عنوان نرخ یا معیار نافذ فعلی استفاده شود.
+        </p>
+        <a href="https://www.scribd.com/document/860990877/کتاب-لایحه-طاقت-کار-جلد-اول-ودوم"
+           target="_blank" rel="noopener">
+          مشاهده نسخه آرشیفی ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="quantity">
+        <span class="library-tag">متره و بل احجام</span>
+        <h3>Quantity Surveying and Estimation</h3>
+        <p>
+          منابع متره، محاسبه احجام، تهیه بل احجام،
+          برآورد مصارف و تحلیل نرخ کارهای ساختمانی.
+        </p>
+        <a href="https://www.rics.org/"
+           target="_blank" rel="noopener">
+          منابع انجمن RICS ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+<section class="library-section">
+  <h2>۵. منابع تخنیکی و کتاب‌های گردآوری‌شده افغانستان</h2>
+
+  <div class="library-grid">
+
+    <!-- کتاب لوگرخان درانی -->
+    <article class="library-card" data-category="construction">
+      <span class="library-tag">مرجع انجنیری افغانستان</span>
+      <h3>رهنمای انجینران ساختمان و مهندسین</h3>
+      <p>
+        کتاب لوگرخان درانی؛ منبع قابل استفاده برای مطالعه
+        موضوعات انجنیری ساختمان و معلومات تخنیکی.
+      </p>
+      <p class="library-meta">
+        نویسنده: لوگرخان درانی<br>
+        نوع فایل: PDF<br>
+        مشخصات چاپ: نیازمند تکمیل
+      </p>
+      <a href="books/logarkhan-darani.pdf"
+         target="_blank" rel="noopener">
+        مطالعه کتاب PDF ←
+      </a>
+    </article>
+
+    <!-- Design of Concrete Structures -->
+    <article class="library-card" data-category="concrete">
+      <span class="library-tag">مرجع تخصصی کانکریت مسلح</span>
+      <p>
+        مرجع تخصصی برای تحلیل و طراحی سازه‌های کانکریتی مسلح،
+        طراحی اعضای ساختمانی و اصول انجنیری سازه.
+      </p>
+      <p class="library-meta">
+        نویسندگان: Arthur H. Nilson، David Darwin و Charles W. Dolan<br>
+        چاپ: سیزدهم<br>
+        نوع فایل: PDF
+      </p>
+      <a href="books/design-concrete-structures-13e.pdf"
+         target="_blank" rel="noopener">
+        مطالعه کتاب PDF ←
+      </a>
+    </article>
+
+    <!-- انواع فرش سرک -->
+    <article class="library-card" data-category="construction">
+      <span class="library-tag">تجربیات عملی انجینران افغانستان</span>
+      <h3>انواع فرش سرک و طریقهٔ ساختمان آن</h3>
+      <p>
+        مجموعهٔ گردآوری‌شده از تجربیات عملی انجینران ساحوی افغانستان
+        درباره انواع فرش سرک و روش‌های ساختمان و اجرای آن.
+      </p>
+      <p class="library-meta">
+        مؤلف: نامشخص؛ اثر گردآوری‌شده<br>
+        زبان: دری<br>
+        نوع فایل: Word
+      </p>
+      <a href="books/afghanistan-road-pavement-types.docx"
+         target="_blank" rel="noopener">
+        بازکردن سند Word ←
+      </a>
+    </article>
+
+    <!-- لایحه طاقت کار -->
+    <article class="library-card" data-category="quantity">
+      <span class="library-tag">مرجع طاقت کاری افغانستان</span>
+      <h3>لایحهٔ طاقت کار افغانستان</h3>
+      <p>
+        سند تخنیکی مربوط به طاقت کاری و میزان اجرای فعالیت‌های
+        ساختمانی؛ قابل استفاده برای مطالعه، مقایسه و بررسی تاریخی.
+      </p>
+      <p class="library-meta">
+        نوع فایل: Word<br>
+        سال نشر و مرجع صادرکننده: نیازمند بررسی<br>
+        اعتبار فعلی: تأییدنشده
+      </p>
+      <a href="books/layeha-taqat-kar.docx"
+         target="_blank" rel="noopener">
+        بازکردن سند Word ←
+      </a>
+    </article>
+
+  </div>
+</section>
+
+  <section class="library-section">
+    <h2>۵. استاندردها و کودهای ساختمانی</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">استاندرد افغانستان</span>
+        <h3>استاندردهای ملی افغانستان</h3>
+        <p>
+          مرجع رسمی معلومات در مورد استاندردهای ملی افغانستان
+          و موضوعات مرتبط با کیفیت و مشخصات تخنیکی.
+        </p>
+        <a href="https://www.asqa.gov.af/index.php/dr/faq"
+           target="_blank" rel="noopener">
+          مشاهده اداره ملی ستندرد افغانستان ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">کود ساختمانی</span>
+        <h3>Afghanistan Building Code</h3>
+        <p>
+          معلومات در مورد کود ساختمانی افغانستان و منابع
+          بین‌المللی مورد استفاده در تدوین کودها.
+        </p>
+        <a href="https://www.iccsafe.org/products-and-services/global-services/countries/afghanistan/"
+           target="_blank" rel="noopener">
+          مشاهده معلومات کود ساختمانی افغانستان ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">استاندرد بین‌المللی</span>
+        <h3>ACI 318</h3>
+        <p>
+          کود الزامات ساختمانی برای سازه‌های کانکریتی
+          و اصول طراحی و اجرای کانکریت مسلح.
+        </p>
+        <a href="https://www.concrete.org/"
+           target="_blank" rel="noopener">
+          وب‌سایت رسمی ACI ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">استاندرد مواد</span>
+        <h3>ASTM Standards</h3>
+        <p>
+          استاندردهای آزمایش، مشخصات و کیفیت مواد ساختمانی
+          مانند کانکریت، سیخ گول، سمنت و سایر مصالح.
+        </p>
+        <a href="https://www.astm.org/"
+           target="_blank" rel="noopener">
+          وب‌سایت رسمی ASTM ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>۶. منابع انگلیسی انجنیری ساختمانی</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">ساختمان‌سازی</span>
+        <h3>Fundamentals of Building Construction</h3>
+        <p>
+          مرجع جامع در مورد مواد ساختمانی، سیستم‌های ساختمان،
+          اجزای ساختمان و روش‌های اجرای کار.
+        </p>
+        <p class="library-meta">
+          نویسندگان: Edward Allen و Joseph Iano
+        </p>
+        <a href="https://www.wiley.com/"
+           target="_blank" rel="noopener">
+          وب‌سایت ناشر Wiley ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">مقاومت مواد</span>
+        <h3>Mechanics of Materials</h3>
+        <p>
+          مرجع اساسی برای مطالعه تنش، کرنش، خمش،
+          پیچش و رفتار میخانیکی مواد.
+        </p>
+        <a href="https://www.mheducation.com/"
+           target="_blank" rel="noopener">
+          منابع ناشر McGraw Hill ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">تحلیل سازه</span>
+        <h3>Structural Analysis</h3>
+        <p>
+          اصول تحلیل خرپاها، تیرها، قاب‌ها،
+          سازه‌های معین و نامعین.
+        </p>
+        <p class="library-meta">
+          نویسنده: Aslam Kassimali
+        </p>
+        <a href="https://www.cengage.com/"
+           target="_blank" rel="noopener">
+          منابع ناشر Cengage ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">مواد ساختمانی</span>
+        <h3>Materials of Construction</h3>
+        <p>
+          مطالعه خواص، آزمایش‌ها و کاربرد مواد ساختمانی
+          در پروژه‌های انجنیری.
+        </p>
+        <a href="https://www.pearson.com/"
+           target="_blank" rel="noopener">
+          منابع ناشر Pearson ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">میکانیک خاک</span>
+        <h3>Principles of Geotechnical Engineering</h3>
+        <p>
+          خواص خاک، نفوذپذیری، تحکیم، مقاومت برشی،
+          ظرفیت باربری و نشست تهداب.
+        </p>
+        <p class="library-meta">
+          نویسنده: Braja M. Das
+        </p>
+        <a href="https://www.cengage.com/"
+           target="_blank" rel="noopener">
+          منابع ناشر Cengage ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">سازه‌های فولادی</span>
+        <h3>AISC Steel Construction Manual</h3>
+        <p>
+          مرجع طراحی اعضای فولادی، اتصالات،
+          مقاطع و ساختمان‌های فولادی.
+        </p>
+        <a href="https://www.aisc.org/"
+           target="_blank" rel="noopener">
+          وب‌سایت رسمی AISC ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-notice">
+    <h2>پیشنهاد برای تکمیل کتابخانه</h2>
+    <p>
+      در مراحل بعدی، فهرست کتاب‌های پوهنتون پولیتخنیک کابل،
+      پوهنتون کابل، کتاب‌های لوگرخان درانی، منابع مواد ساختمانی،
+      کتاب‌های RCC، رهنمودهای طاقت کاری و منابع تخصصی دیگر
+      با مشخصات دقیق نویسنده، سال نشر و ناشر تکمیل خواهد شد.
+    </p>
+    <p>
+      منابعی که نسخه یا مشخصات معتبر آن‌ها هنوز تأیید نشده باشد،
+      به‌عنوان منبع تأییدشده معرفی نمی‌شوند.
+    </p>
+  </section>
+
+  <div style="text-align:center; margin:35px 0;">
+    <a class="library-button" href="index.html">بازگشت به صفحه اصلی</a>
+    <a class="library-button" href="tools.html">ابزارهای محاسباتی انجنیری</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>
+      AfghanCivil | دانش فنی، تجربه عملی، ساخت‌وساز معیاری
+    </p>
+    <p>
+      دانشنامه انجنیری ساختمانی افغانستان
+    </p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const searchInput = document.getElementById("library-search-input");
+  const categorySelect = document.getElementById("library-category");
+  const cards = Array.from(document.querySelectorAll(".library-card"));
+  const count = document.getElementById("library-count");
+  const emptyMessage = document.getElementById("library-empty");
+
+  function filterLibrary() {
+    const searchText = searchInput.value.trim().toLowerCase();
+    const selectedCategory = categorySelect.value;
+    let visibleCount = 0;
+
+    cards.forEach(function (card) {
+      const text = card.innerText.toLowerCase();
+      const category = card.dataset.category;
+
+      const matchesSearch = text.includes(searchText);
+      const matchesCategory =
+        selectedCategory === "all" || category === selectedCategory;
+
+      const visible = matchesSearch && matchesCategory;
+
+      card.style.display = visible ? "flex" : "none";
+
+      if (visible) {
+        visibleCount++;
+      }
+    });
+
+    count.textContent = "تعداد منابع نمایش‌داده‌شده: " + visibleCount;
+    emptyMessage.style.display =
+      visibleCount === 0 ? "block" : "none";
+  }
+
+  searchInput.addEventListener("input", filterLibrary);
+  categorySelect.addEventListener("change", filterLibrary);
+
+  filterLibrary();
+});
+</script>
+
+<div id="library-empty">
+  هیچ منبعی با این مشخصات پیدا نشد. عبارت جست‌وجو یا دسته را تغییر دهید.
+</div>
+
+</body>
+</html>

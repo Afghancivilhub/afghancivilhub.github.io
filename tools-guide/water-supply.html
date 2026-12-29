@@ -1,0 +1,523 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبه مصرف آب، ظرفیت تانکر ذخیره، دبی و قطر نظری پایپ آب‌رسانی ساختمان.">
+  <title>تشریحات محاسبه سیستم آب‌رسانی | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 1.9;
+    }
+    .guide-section {
+      background: #fff;
+      padding: 22px;
+      margin: 20px 0;
+      border-radius: 12px;
+      box-shadow: 0 2px 9px rgba(0,0,0,.07);
+    }
+    .guide-section h2 {
+      color: #102D50;
+      border-bottom: 2px solid #078DAD;
+      padding-bottom: 8px;
+    }
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #F2F5F8;
+      padding: 14px;
+      margin: 12px 0;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 1.08rem;
+      overflow-x: auto;
+    }
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #d8e0e8;
+      padding: 10px;
+      text-align: center;
+    }
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+    .guide-diagram {
+      text-align: center;
+      margin: 18px auto;
+      max-width: 650px;
+    }
+    .guide-diagram svg {
+      width: 100%;
+      height: auto;
+    }
+    .guide-note {
+      background: #fff6df;
+      border-right: 4px solid #D5A33B;
+      padding: 13px;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin: 15px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <h1>دانشنامه انجنیری ساختمانی افغانستان</h1>
+    <p>مرکز آموزش و تشریحات محاسباتی</p>
+  </div>
+</header>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+
+  <h1>۲۷. تشریحات محاسبهٔ سیستم آب‌رسانی ساختمان</h1>
+
+  <p>
+    سیستم آب‌رسانی ساختمان برای انتقال آب از شبکهٔ عمومی،
+    چاه یا منبع ذخیره به نقاط مصرف مانند تشناب، آشپزخانه،
+    حمام و سایر بخش‌ها استفاده می‌شود.
+    محاسبهٔ درست مصرف آب، ظرفیت تانکر، دبی و قطر پایپ
+    در طراحی این سیستم اهمیت دارد.
+  </p>
+
+  <div class="guide-section">
+    <h2>۱. اجزای اصلی سیستم آب‌رسانی</h2>
+
+    <p>
+      یک سیستم معمول آب‌رسانی می‌تواند شامل منبع آب،
+      تانکر ذخیره، پمپ، پایپ‌های انتقال، شیرها و وسایل
+      مصرف‌کننده باشد.
+    </p>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 650 340" role="img" aria-label="نمودار ساده سیستم آب‌رسانی ساختمان">
+        <rect x="35" y="130" width="115" height="95" rx="8"
+              fill="#dceef7" stroke="#078DAD" stroke-width="3"/>
+        <text x="92" y="170" text-anchor="middle" font-size="16" fill="#102D50">منبع آب</text>
+        <text x="92" y="195" text-anchor="middle" font-size="13" fill="#102D50">شبکه یا چاه</text>
+
+        <path d="M150 178 H210" stroke="#078DAD" stroke-width="5" fill="none"/>
+        <path d="M200 169 L212 178 L200 187" stroke="#078DAD" stroke-width="3" fill="none"/>
+
+        <rect x="215" y="130" width="110" height="95" rx="8"
+              fill="#fff1d2" stroke="#D5A33B" stroke-width="3"/>
+        <text x="270" y="170" text-anchor="middle" font-size="16" fill="#102D50">پمپ</text>
+        <text x="270" y="195" text-anchor="middle" font-size="13" fill="#102D50">در صورت نیاز</text>
+
+        <path d="M325 178 H385" stroke="#078DAD" stroke-width="5" fill="none"/>
+        <path d="M375 169 L387 178 L375 187" stroke="#078DAD" stroke-width="3" fill="none"/>
+
+        <rect x="390" y="105" width="115" height="125" rx="8"
+              fill="#dceef7" stroke="#078DAD" stroke-width="3"/>
+        <path d="M395 160 Q450 150 500 160 V225 H395 Z"
+              fill="#8bcbe2" opacity=".8"/>
+        <text x="447" y="135" text-anchor="middle" font-size="15" fill="#102D50">تانکر ذخیره</text>
+
+        <path d="M505 178 H550 V75 H590"
+              stroke="#078DAD" stroke-width="5" fill="none"/>
+        <path d="M580 66 L592 75 L580 84"
+              stroke="#078DAD" stroke-width="3" fill="none"/>
+
+        <rect x="535" y="35" width="100" height="70" rx="8"
+              fill="#e8f2e8" stroke="#39834b" stroke-width="2"/>
+        <text x="585" y="63" text-anchor="middle" font-size="14" fill="#102D50">نقاط مصرف</text>
+        <text x="585" y="84" text-anchor="middle" font-size="12" fill="#102D50">شیر و حمام</text>
+
+        <text x="325" y="300" text-anchor="middle" font-size="14" fill="#555">
+          نمودار مفهومی؛ مسیر واقعی مطابق نقشهٔ پروژه تعیین می‌شود.
+        </text>
+      </svg>
+    </div>
+
+    <div class="guide-note">
+      این شکل تنها یک نمودار آموزشی است. در بعضی ساختمان‌ها
+      تانکر در بام نصب می‌شود و در بعضی سیستم‌ها پمپ مستقیماً
+      آب را به شبکهٔ داخلی انتقال می‌دهد.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۲. محاسبهٔ مصرف روزانهٔ آب</h2>
+
+    <p>
+      مصرف روزانهٔ آب از حاصل‌ضرب تعداد استفاده‌کنندگان
+      در مصرف فرضی هر نفر در یک شبانه‌روز به دست می‌آید.
+    </p>
+
+    <div class="formula">
+      Qd = P × q
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامت</th>
+        <th>تشریح</th>
+        <th>واحد</th>
+      </tr>
+      <tr>
+        <td>Qd</td>
+        <td>مصرف روزانهٔ آب</td>
+        <td>لیتر در روز</td>
+      </tr>
+      <tr>
+        <td>P</td>
+        <td>تعداد استفاده‌کنندگان</td>
+        <td>نفر</td>
+      </tr>
+      <tr>
+        <td>q</td>
+        <td>مصرف روزانهٔ آب برای هر نفر</td>
+        <td>لیتر در نفر در روز</td>
+      </tr>
+    </table>
+
+    <h3>مثال عددی</h3>
+
+    <p>
+      فرض کنید یک ساختمان مسکونی ۲۰ استفاده‌کننده دارد
+      و مصرف فرضی هر نفر ۱۵۰ لیتر در روز در نظر گرفته شده است.
+    </p>
+
+    <div class="formula">
+      Qd = 20 × 150 = 3000 L/day
+    </div>
+
+    <p>
+      مصرف روزانهٔ فرضی این ساختمان ۳۰۰۰ لیتر یا ۳ متر مکعب است.
+    </p>
+
+    <div class="guide-note">
+      مصرف هر نفر باید مطابق نوع ساختمان، امکانات بهداشتی،
+      شرایط اقلیمی، موجودیت آب و مقررات قابل تطبیق انتخاب شود.
+      عدد ۱۵۰ لیتر در این مثال صرفاً فرض آموزشی است.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۳. محاسبهٔ ظرفیت تانکر ذخیره</h2>
+
+    <p>
+      ظرفیت تانکر به مصرف روزانه و تعداد روزهای ذخیرهٔ مورد
+      نیاز وابسته است.
+    </p>
+
+    <div class="formula">
+      V = Qd × D
+    </div>
+
+    <p>
+      در این رابطه، D تعداد روزهایی است که ذخیرهٔ آب باید
+      مصرف ساختمان را تأمین کند.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر مصرف روزانه ۳۰۰۰ لیتر و ذخیرهٔ مورد نیاز دو روز باشد:
+    </p>
+
+    <div class="formula">
+      V = 3000 × 2 = 6000 L
+    </div>
+
+    <p>
+      ظرفیت محاسباتی تانکر ۶۰۰۰ لیتر یا ۶ متر مکعب است.
+    </p>
+
+    <div class="guide-note">
+      ظرفیت عملی تانکر باید با در نظر گرفتن فضای خالی بالای آب،
+      سطح غیرقابل استفادهٔ پایین تانکر، ذخیرهٔ آتش‌نشانی در صورت
+      نیاز و محدودیت‌های نصب تعیین شود.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۴. محاسبهٔ دبی جریان آب</h2>
+
+    <p>
+      دبی مقدار آبی است که در یک زمان مشخص از مقطع پایپ
+      عبور می‌کند. برای محاسبهٔ ابتدایی می‌توان حجم آب
+      را بر زمان تقسیم کرد.
+    </p>
+
+    <div class="formula">
+      Q = V / t
+    </div>
+
+    <p>
+      اگر حجم آب به لیتر و زمان به ثانیه باشد، نتیجه
+      بر حسب لیتر در ثانیه به دست می‌آید.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر ۶۰۰ لیتر آب در مدت ۱۰ دقیقه انتقال یابد:
+    </p>
+
+    <div class="formula">
+      t = 10 × 60 = 600 s
+    </div>
+    <div class="formula">
+      Q = 600 / 600 = 1 L/s
+    </div>
+
+    <p>
+      دبی متوسط جریان در این مثال یک لیتر در ثانیه است.
+    </p>
+  </div>
+
+  <div class="guide-section">
+    <h2>۵. محاسبهٔ قطر نظری پایپ</h2>
+
+    <p>
+      رابطهٔ میان دبی، سرعت جریان و مساحت مقطع پایپ
+      به صورت زیر است:
+    </p>
+
+    <div class="formula">
+      Q = A × v
+    </div>
+
+    <p>
+      برای پایپ دایروی:
+    </p>
+
+    <div class="formula">
+      A = πD² / 4
+    </div>
+
+    <p>با ترکیب دو رابطه، قطر نظری پایپ به دست می‌آید:</p>
+
+    <div class="formula">
+      D = √(4Q / πv)
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامت</th>
+        <th>تشریح</th>
+        <th>واحد</th>
+      </tr>
+      <tr>
+        <td>D</td>
+        <td>قطر داخلی پایپ</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>Q</td>
+        <td>دبی جریان</td>
+        <td>متر مکعب در ثانیه</td>
+      </tr>
+      <tr>
+        <td>v</td>
+        <td>سرعت جریان آب</td>
+        <td>متر در ثانیه</td>
+      </tr>
+      <tr>
+        <td>A</td>
+        <td>مساحت مقطع داخلی پایپ</td>
+        <td>متر مربع</td>
+      </tr>
+    </table>
+
+    <h3>مثال عددی</h3>
+
+    <p>
+      فرض کنید دبی جریان ۱ لیتر در ثانیه و سرعت فرضی
+      آب ۱٫۵ متر در ثانیه باشد.
+    </p>
+
+    <p>ابتدا دبی را به متر مکعب در ثانیه تبدیل می‌کنیم:</p>
+
+    <div class="formula">
+      Q = 1 / 1000 = 0.001 m³/s
+    </div>
+
+    <div class="formula">
+      D = √(4 × 0.001 / (3.1416 × 1.5))
+    </div>
+
+    <div class="formula">
+      D ≈ 0.0291 m = 29.1 mm
+    </div>
+
+    <p>
+      قطر داخلی نظری پایپ تقریباً ۲۹٫۱ میلی‌متر می‌باشد.
+    </p>
+
+    <div class="guide-note">
+      قطر نهایی پایپ را نمی‌توان تنها با این رابطه انتخاب کرد.
+      افت فشار، طول پایپ، ارتفاع ساختمان، تعداد اتصالات،
+      فشار مورد نیاز وسایل مصرف‌کننده و قطر داخلی واقعی پایپ
+      نیز باید بررسی شوند.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۶. بررسی افت فشار در پایپ</h2>
+
+    <p>
+      با عبور آب از پایپ، به دلیل اصطکاک با دیواره و وجود
+      زانوها، سه‌راهی‌ها، شیرها و سایر اتصالات، فشار کاهش می‌یابد.
+      این کاهش فشار باید در طراحی شبکه بررسی شود.
+    </p>
+
+    <p>
+      یکی از روابط مورد استفاده برای محاسبهٔ افت فشار ناشی
+      از اصطکاک، رابطهٔ دارسی-ویسباخ است:
+    </p>
+
+    <div class="formula">
+      hf = f × (L / D) × (v² / 2g)
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامت</th>
+        <th>تشریح</th>
+      </tr>
+      <tr>
+        <td>hf</td>
+        <td>افت ارتفاع فشار ناشی از اصطکاک، بر حسب متر</td>
+      </tr>
+      <tr>
+        <td>f</td>
+        <td>ضریب اصطکاک دارسی</td>
+      </tr>
+      <tr>
+        <td>L</td>
+        <td>طول پایپ، بر حسب متر</td>
+      </tr>
+      <tr>
+        <td>D</td>
+        <td>قطر داخلی پایپ، بر حسب متر</td>
+      </tr>
+      <tr>
+        <td>v</td>
+        <td>سرعت آب، بر حسب متر در ثانیه</td>
+      </tr>
+      <tr>
+        <td>g</td>
+        <td>شتاب جاذبه، تقریباً ۹٫۸۱ متر بر مجذور ثانیه</td>
+      </tr>
+    </table>
+
+    <p>
+      برای تعیین f باید جنس پایپ، زبری داخلی، قطر و شرایط
+      جریان بررسی شود. افت فشار اتصالات نیز باید جداگانه
+      در محاسبات در نظر گرفته شود.
+    </p>
+  </div>
+
+  <div class="guide-section">
+    <h2>۷. نکات مهم طراحی و اجرای سیستم</h2>
+
+    <ul>
+      <li>
+        تعداد استفاده‌کنندگان و نوع ساختمان باید به‌درستی تعیین شود.
+      </li>
+      <li>
+        مصرف هم‌زمان وسایل آب‌گیر در محاسبهٔ دبی طراحی اهمیت دارد.
+      </li>
+      <li>
+        قطر پایپ باید بر اساس قطر داخلی واقعی و افت فشار محاسبه شود.
+      </li>
+      <li>
+        فشار آب در بلندترین و دورترین نقطهٔ مصرف باید کافی باشد.
+      </li>
+      <li>
+        تانکر باید در محل مناسب، روی پایهٔ دارای ظرفیت کافی نصب گردد.
+      </li>
+      <li>
+        برای جلوگیری از برگشت آب آلوده، وسایل جلوگیری از جریان
+        معکوس در جاهای لازم نصب شود.
+      </li>
+      <li>
+        شیر قطع و وصل، تخلیه، سرریز و تهویهٔ مناسب برای تانکر
+        در نظر گرفته شود.
+      </li>
+      <li>
+        پایپ‌های آب آشامیدنی باید از مواد مناسب و مجاز ساخته شده باشند.
+      </li>
+      <li>
+        پایپ‌کشی باید پیش از پوشانیدن داخل دیوار یا کف آزمایش فشار شود.
+      </li>
+    </ul>
+  </div>
+
+  <div class="guide-section">
+    <h2>۸. معیارها و مراجع تخنیکی</h2>
+
+    <ul>
+      <li>
+        International Plumbing Code (IPC)، در صورت تعیین در پروژه.
+      </li>
+      <li>
+        Uniform Plumbing Code (UPC)، در صورت تعیین در پروژه.
+      </li>
+      <li>
+        مقررات صحی و ساختمانی قابل تطبیق در محل پروژه.
+      </li>
+      <li>
+        مشخصات تخنیکی تولیدکنندهٔ پایپ، پمپ، شیرآلات و تانکر.
+      </li>
+      <li>
+        نقشه‌های تأییدشدهٔ معماری، ساختمانی و میخانیکی پروژه.
+      </li>
+    </ul>
+  </div>
+
+  <div class="guide-section">
+    <h2>۹. محدودیت‌های محاسبه</h2>
+
+    <p>
+      فرمول‌های این صفحه برای آموزش و برآورد ابتدایی سیستم
+      آب‌رسانی ارائه شده‌اند. طراحی نهایی باید شامل بررسی
+      دبی هم‌زمان، فشار استاتیکی و دینامیکی، افت فشار،
+      ظرفیت پمپ، ارتفاع ساختمان، کیفیت آب و شرایط نصب باشد.
+    </p>
+
+    <p>
+      انتخاب قطر پایپ، پمپ و ظرفیت تانکر باید مطابق نقشه‌های
+      تأییدشده و مقررات قابل تطبیق توسط انجنیر مسئول انجام شود.
+    </p>
+  </div>
+
+  <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>دانشنامه انجنیری ساختمانی افغانستان | AfghanCivil</p>
+    <p>دانش فنی، تجربه عملی، ساخت‌وساز معیاری</p>
+  </div>
+</footer>
+
+</body>
+</html>

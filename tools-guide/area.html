@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>آموزش محاسبه مساحت | دانشنامه انجنیری ساختمانی افغانستان</title>
+
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 35px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-header {
+      background: #102D50;
+      color: white;
+      padding: 28px;
+      border-radius: 12px;
+      margin-bottom: 25px;
+    }
+
+    .guide-header h1 {
+      margin-top: 0;
+      color: white;
+    }
+
+    .guide-section {
+      background: #fff;
+      padding: 24px;
+      margin-bottom: 22px;
+      border-radius: 12px;
+      border: 1px solid #e1e7ed;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      border-bottom: 2px solid #078DAD;
+      padding-bottom: 8px;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #eef6fa;
+      border-right: 4px solid #078DAD;
+      padding: 16px;
+      margin: 18px 0;
+      border-radius: 8px;
+      font-size: 21px;
+      font-weight: bold;
+      color: #102D50;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #d8e0e7;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-table tr:nth-child(even) {
+      background: #f3f6f8;
+    }
+
+    .guide-diagram {
+      text-align: center;
+      margin: 20px auto;
+      max-width: 600px;
+      background: #f7f9fb;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .guide-diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+
+    .guide-example {
+      background: #f0f7f4;
+      border-right: 4px solid #27845b;
+      padding: 16px;
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #078DAD;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+
+    .guide-back:hover {
+      background: #102D50;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 10px;
+      }
+
+      .guide-section {
+        padding: 15px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <header class="guide-header">
+    <h1>آموزش محاسبهٔ مساحت</h1>
+    <p>
+      تشریح اصول، فرمول‌ها و روش محاسبهٔ مساحت سطوح در پروژه‌های
+      انجنیری ساختمانی.
+    </p>
+    <p>
+      دانشنامه انجنیری ساختمانی افغانستان | AfghanCivil
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. مقدمه</h2>
+
+    <p>
+      محاسبهٔ مساحت یکی از محاسبات اساسی در انجنیری ساختمانی است.
+      این محاسبه برای برآورد مقدار مواد ساختمانی، اندازه‌گیری سطوح،
+      تهیهٔ بل احجام کار و بررسی مقدار فعالیت‌های ساختمانی استفاده می‌شود.
+    </p>
+
+    <p>
+      در کارهای ساختمانی، مساحت معمولاً برای اندازه‌گیری کف اتاق‌ها،
+      سقف‌ها، دیوارها، ساحهٔ رنگ‌مالی، پلسترکاری، فرش‌کاری و سایر
+      سطوح مورد نیاز است.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. فرمول اصلی محاسبهٔ مساحت مستطیل</h2>
+
+    <p>
+      برای محاسبهٔ مساحت یک سطح مستطیلی، طول آن در عرض آن ضرب می‌شود.
+    </p>
+
+    <div class="formula">
+      A = L × W
+    </div>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>علامه</th>
+          <th>تشریح</th>
+          <th>واحد معمول</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>A</td>
+          <td>مساحت سطح</td>
+          <td>متر مربع (m²)</td>
+        </tr>
+        <tr>
+          <td>L</td>
+          <td>طول سطح</td>
+          <td>متر (m)</td>
+        </tr>
+        <tr>
+          <td>W</td>
+          <td>عرض سطح</td>
+          <td>متر (m)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="guide-diagram">
+      <h3>شکل هندسی مستطیل</h3>
+
+      <svg viewBox="0 0 520 270" role="img"
+           aria-label="شکل مستطیل با طول و عرض مشخص">
+
+        <rect x="105" y="55" width="300" height="150"
+              fill="#dceef5" stroke="#078DAD" stroke-width="4"/>
+
+        <text x="255" y="135" text-anchor="middle"
+              font-size="23" fill="#102D50">A = L × W</text>
+
+        <line x1="105" y1="225" x2="405" y2="225"
+              stroke="#102D50" stroke-width="2"/>
+
+        <text x="255" y="253" text-anchor="middle"
+              font-size="17" fill="#102D50">طول (L)</text>
+
+        <line x1="430" y1="55" x2="430" y2="205"
+              stroke="#102D50" stroke-width="2"/>
+
+        <text x="460" y="135" text-anchor="middle"
+              font-size="17" fill="#102D50"
+              transform="rotate(90 460 135)">عرض (W)</text>
+
+      </svg>
+    </div>
+
+    <div class="guide-note">
+      <strong>نکته:</strong>
+      طول و عرض باید با یک واحد اندازه‌گیری وارد فرمول شوند.
+      اگر طول به متر و عرض به سانتی‌متر باشد، ابتدا یکی از آن‌ها
+      را به واحد دیگر تبدیل نمایید.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. مثال عملی محاسبهٔ مساحت</h2>
+
+    <p>
+      فرض کنید یک اتاق دارای مشخصات زیر باشد:
+    </p>
+
+    <table class="guide-table">
+      <tbody>
+        <tr>
+          <td>طول اتاق</td>
+          <td>۵ متر</td>
+        </tr>
+        <tr>
+          <td>عرض اتاق</td>
+          <td>۴ متر</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="guide-example">
+      <strong>حل:</strong>
+
+      <div class="formula">
+        A = 5 × 4 = 20 m²
+      </div>
+
+      بنابراین مساحت کف اتاق برابر با
+      <strong>۲۰ متر مربع</strong> است.
+    </div>
+
+    <p>
+      اگر این اتاق نیاز به فرش‌کاری داشته باشد، مقدار ابتدایی سطح
+      مورد نیاز ۲۰ متر مربع خواهد بود. مقدار خرید مواد ممکن است
+      با توجه به ضایعات برش و روش نصب کمی بیشتر در نظر گرفته شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. فرمول مساحت شکل‌های هندسی دیگر</h2>
+
+    <p>
+      در اندازه‌گیری ساحات ساختمانی، گاهی با شکل‌هایی غیر از مستطیل
+      نیز روبه‌رو می‌شویم. فرمول‌های زیر برای محاسبهٔ آن‌ها استفاده
+      می‌شوند:
+    </p>
+
+    <h3>الف: مربع</h3>
+    <div class="formula">
+      A = a × a = a²
+    </div>
+    <p>
+      در این فرمول، a طول یک ضلع مربع است.
+    </p>
+
+    <h3>ب: مثلث</h3>
+    <div class="formula">
+      A = (b × h) ÷ 2
+    </div>
+    <p>
+      b قاعده و h ارتفاع عمودی مثلث است.
+    </p>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 520 230" role="img"
+           aria-label="شکل مثلث با قاعده و ارتفاع">
+
+        <polygon points="110,180 410,180 300,35"
+                 fill="#e4f0fa" stroke="#078DAD" stroke-width="4"/>
+
+        <line x1="300" y1="35" x2="300" y2="180"
+              stroke="#D5A33B" stroke-width="3"
+              stroke-dasharray="7 5"/>
+
+        <text x="260" y="215" text-anchor="middle"
+              font-size="18" fill="#102D50">قاعده (b)</text>
+
+        <text x="320" y="115" font-size="17"
+              fill="#102D50">ارتفاع (h)</text>
+      </svg>
+    </div>
+
+    <h3>ج: دایره</h3>
+    <div class="formula">
+      A = π × r²
+    </div>
+    <p>
+      r شعاع دایره و π تقریباً برابر با ۳٫۱۴۱۶ است.
+    </p>
+
+    <div class="guide-note">
+      فرمول‌های مربع، مثلث و دایره در این صفحه برای آموزش اصول
+      محاسبهٔ مساحت آورده شده‌اند. ابزار محاسباتی شمارهٔ ۳ سایت
+      برای محاسبهٔ مساحت مستطیل با استفاده از طول و عرض طراحی شده است.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. تبدیل واحدهای مساحت</h2>
+
+    <p>
+      در محاسبات ساختمانی باید به واحدهای اندازه‌گیری توجه شود.
+      چند تبدیل مهم عبارت‌اند از:
+    </p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>واحد</th>
+          <th>معادل</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>۱ متر مربع</td>
+          <td>۱۰٬۰۰۰ سانتی‌متر مربع</td>
+        </tr>
+        <tr>
+          <td>۱ متر مربع</td>
+          <td>۱٬۰۰۰٬۰۰۰ میلی‌متر مربع</td>
+        </tr>
+        <tr>
+          <td>۱ هکتار</td>
+          <td>۱۰٬۰۰۰ متر مربع</td>
+        </tr>
+        <tr>
+          <td>۱ کیلومتر مربع</td>
+          <td>۱٬۰۰۰٬۰۰۰ متر مربع</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. کاربرد مساحت در کارهای ساختمانی</h2>
+
+    <ul>
+      <li>محاسبهٔ مساحت کف اتاق‌ها برای فرش‌کاری.</li>
+      <li>محاسبهٔ سطح دیوارها برای پلسترکاری و رنگ‌مالی.</li>
+      <li>محاسبهٔ سطح سقف برای رنگ‌مالی و پوشش‌کاری.</li>
+      <li>اندازه‌گیری ساحهٔ سرک‌ها و پیاده‌روها.</li>
+      <li>تهیهٔ بل احجام کار و برآورد مصارف پروژه.</li>
+      <li>محاسبهٔ مقدار مواد مورد نیاز برای پوشش سطوح.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. نکات مهم هنگام اندازه‌گیری</h2>
+
+    <ul>
+      <li>
+        طول و عرض را با وسایل اندازه‌گیری مناسب و دقیق تعیین کنید.
+      </li>
+      <li>
+        واحد اندازه‌گیری تمام ابعاد را پیش از محاسبه یکسان بسازید.
+      </li>
+      <li>
+        در سطوح نامنظم، سطح را به شکل‌های ساده‌تر تقسیم کنید.
+      </li>
+      <li>
+        در محاسبهٔ مساحت دیوار، بازشوهای دروازه و کلکین را مطابق
+        روش اندازه‌گیری و شرایط قرارداد در نظر بگیرید.
+      </li>
+      <li>
+        برای خرید مواد، ضایعات برش و نصب را جداگانه محاسبه کنید.
+      </li>
+      <li>
+        نتایج اندازه‌گیری را با نقشه‌های تأییدشدهٔ پروژه مقایسه نمایید.
+      </li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. معیارها و اسناد تخنیکی</h2>
+
+    <p>
+      برای اندازه‌گیری و ثبت مساحت در پروژه‌های ساختمانی،
+      نقشه‌های تأییدشده، مشخصات تخنیکی و شرایط قرارداد باید
+      مرجع اصلی باشند.
+    </p>
+
+    <p>
+      روش اندازه‌گیری و پرداخت کارهای ساختمانی ممکن است بر اساس
+      شرایط قرارداد و اسناد پروژه تفاوت داشته باشد. بنابراین
+      در تهیهٔ بل احجام کار، روش تعیین‌شده در قرارداد باید رعایت شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. محدودیت محاسبه</h2>
+
+    <p>
+      فرمول مساحت مستطیل یک محاسبهٔ هندسی ساده است و به‌تنهایی
+      ضایعات مواد، ضخامت پوشش، شیب سطح، بازشوها یا شرایط اجرایی
+      را محاسبه نمی‌کند.
+    </p>
+
+    <p>
+      برای برآورد نهایی مواد و مصارف، باید شرایط واقعی ساحه،
+      نقشه‌ها و مشخصات تخنیکی پروژه نیز بررسی شوند.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. استفاده از ابزار محاسباتی</h2>
+
+    <p>
+      برای محاسبهٔ سریع مساحت مستطیل، به ابزار محاسبهٔ مساحت
+      در بخش ابزارهای محاسباتی AfghanCivil مراجعه نمایید.
+      طول و عرض را وارد کنید تا مساحت سطح به متر مربع محاسبه شود.
+    </p>
+
+    <a class="guide-back" href="../tools.html">
+      بازگشت به ابزارهای محاسباتی
+    </a>
+  </section>
+
+</main>
+
+</body>
+</html>

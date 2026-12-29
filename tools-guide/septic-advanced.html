@@ -1,0 +1,579 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبات پیشرفته ذخیره‌گاه فاضلاب، حجم مخزن، زمان ماند، لجن، کف و ابعاد ابتدایی.">
+  <title>محاسبات پیشرفته ذخیره‌گاه فاضلاب | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 22px 0;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #eef5fa;
+      border-right: 4px solid #078DAD;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 1.08rem;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-table tr:nth-child(even) {
+      background: #f4f7f9;
+    }
+
+    .guide-note {
+      background: #fff7e6;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      border-radius: 8px;
+      margin: 15px 0;
+    }
+
+    .guide-diagram {
+      background: #f6f9fb;
+      border: 1px solid #dce5eb;
+      border-radius: 10px;
+      padding: 15px;
+      margin: 18px 0;
+      overflow-x: auto;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      min-width: 300px;
+      height: auto;
+      display: block;
+    }
+
+    .guide-back {
+      display: inline-block;
+      margin: 15px 0;
+      padding: 10px 18px;
+      background: #102D50;
+      color: white;
+      text-decoration: none;
+      border-radius: 7px;
+    }
+
+    .guide-calculator {
+      background: #f3f7fa;
+      padding: 18px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    .guide-calculator label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    .guide-calculator input,
+    .guide-calculator select {
+      width: 100%;
+      max-width: 420px;
+      padding: 10px;
+      border: 1px solid #bdcbd6;
+      border-radius: 6px;
+      font-size: 1rem;
+      margin-top: 5px;
+    }
+
+    .guide-calculator button {
+      margin-top: 15px;
+      padding: 11px 22px;
+      background: #078DAD;
+      color: white;
+      border: 0;
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .guide-result {
+      background: #e5f4ed;
+      border: 1px solid #a9d7bf;
+      padding: 13px;
+      margin-top: 15px;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+
+    @media (max-width: 650px) {
+      .guide-container {
+        padding: 10px;
+      }
+
+      .guide-section {
+        padding: 14px;
+      }
+
+      .guide-table {
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="guide-container">
+
+    <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+
+    <header class="guide-section">
+      <h1>۳۳. محاسبات پیشرفتهٔ ذخیره‌گاه فاضلاب (Septic Tank)</h1>
+
+      <p>
+        ذخیره‌گاه فاضلاب یا سپتیک تانک یکی از تأسیسات ابتدایی تصفیهٔ فاضلاب
+        در ساختمان‌هایی است که به شبکهٔ عمومی فاضلاب وصل نیستند.
+        در این مخزن، مواد جامد سنگین در قسمت پایین ته‌نشین شده و مواد سبک
+        مانند چربی و کف در سطح مایع جمع می‌شوند.
+      </p>
+
+      <p>
+        فاضلاب از مخزن به بخش بعدی سیستم تصفیه یا دفع مناسب انتقال می‌یابد.
+        طراحی این تأسیسات باید بر اساس تعداد استفاده‌کنندگان، مقدار فاضلاب،
+        شرایط خاک، سطح آب زیرزمینی و مقررات صحی و ساختمانی انجام شود.
+      </p>
+    </header>
+
+    <section class="guide-section">
+      <h2>۱. بخش‌های اصلی ذخیره‌گاه فاضلاب</h2>
+
+      <ul>
+        <li>لولهٔ ورودی فاضلاب؛</li>
+        <li>محفظهٔ ته‌نشینی مواد جامد؛</li>
+        <li>فضای ذخیرهٔ لجن در پایین مخزن؛</li>
+        <li>فضای تجمع کف و مواد سبک در سطح؛</li>
+        <li>لوله یا وسیلهٔ خروجی؛</li>
+        <li>دریچه‌های بازدید و پاک‌کاری؛</li>
+        <li>سیستم تهویه؛</li>
+        <li>بخش بعدی تصفیه یا دفع فاضلاب.</li>
+      </ul>
+
+      <div class="guide-diagram">
+        <svg viewBox="0 0 900 390" role="img" aria-label="شکل تشریحی ذخیره‌گاه فاضلاب و بخش‌های داخلی آن">
+          <defs>
+            <marker id="septicArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L9,3 z" fill="#078DAD"/>
+            </marker>
+          </defs>
+
+          <rect x="120" y="90" width="620" height="225" rx="8" fill="#e8f1f5" stroke="#102D50" stroke-width="4"/>
+
+          <rect x="125" y="95" width="610" height="35" fill="#d5a33b" opacity="0.75"/>
+          <rect x="125" y="130" width="610" height="135" fill="#c9e8f2"/>
+          <path d="M125 265 Q300 250 430 265 T735 265 L735 310 L125 310 Z" fill="#a58c70"/>
+
+          <line x1="425" y1="95" x2="425" y2="310" stroke="#102D50" stroke-width="4"/>
+          <line x1="430" y1="95" x2="430" y2="310" stroke="#102D50" stroke-width="2"/>
+
+          <path d="M20 160 L120 160 L120 180" fill="none" stroke="#078DAD" stroke-width="9" marker-end="url(#septicArrow)"/>
+          <text x="65" y="135" text-anchor="middle" font-size="17" fill="#102D50">ورودی</text>
+
+          <path d="M740 170 L850 170" fill="none" stroke="#078DAD" stroke-width="9" marker-end="url(#septicArrow)"/>
+          <text x="825" y="145" text-anchor="middle" font-size="17" fill="#102D50">خروجی</text>
+
+          <text x="275" y="112" text-anchor="middle" font-size="16" fill="#102D50">لایهٔ کف و چربی</text>
+          <text x="280" y="200" text-anchor="middle" font-size="20" fill="#102D50">مایع فاضلاب</text>
+          <text x="280" y="292" text-anchor="middle" font-size="18" fill="#ffffff">لجن ته‌نشین‌شده</text>
+
+          <text x="575" y="205" text-anchor="middle" font-size="18" fill="#102D50">محفظهٔ دوم</text>
+          <text x="575" y="235" text-anchor="middle" font-size="15" fill="#102D50">ته‌نشینی بیشتر</text>
+
+          <rect x="235" y="60" width="75" height="30" rx="5" fill="#dce5eb" stroke="#102D50" stroke-width="2"/>
+          <rect x="540" y="60" width="75" height="30" rx="5" fill="#dce5eb" stroke="#102D50" stroke-width="2"/>
+
+          <path d="M272 60 L272 30 M577 60 L577 30" stroke="#102D50" stroke-width="3"/>
+          <text x="420" y="25" text-anchor="middle" font-size="17" fill="#102D50">دریچه‌های بازدید</text>
+        </svg>
+      </div>
+
+      <p>
+        این شکل فقط برای تشریح عمومی اجزای مخزن است. اندازه، تعداد محفظه‌ها،
+        موقعیت لوله‌ها و جزئیات داخلی باید مطابق طرح تأییدشده تعیین گردد.
+      </p>
+    </section>
+
+    <section class="guide-section">
+      <h2>۲. محاسبهٔ مقدار فاضلاب روزانه</h2>
+
+      <p>
+        مقدار فاضلاب روزانه معمولاً از تعداد استفاده‌کنندگان و مقدار مصرف
+        یا تولید فاضلاب به ازای هر نفر برآورد می‌شود.
+      </p>
+
+      <div class="formula">
+        Q = P × q × r
+      </div>
+
+      <table class="guide-table">
+        <tr>
+          <th>علامت</th>
+          <th>معنی</th>
+          <th>واحد</th>
+        </tr>
+        <tr>
+          <td>P</td>
+          <td>تعداد استفاده‌کنندگان</td>
+          <td>نفر</td>
+        </tr>
+        <tr>
+          <td>q</td>
+          <td>تولید روزانهٔ فاضلاب هر نفر</td>
+          <td>لیتر در روز</td>
+        </tr>
+        <tr>
+          <td>r</td>
+          <td>نسبت تبدیل مصرف آب به فاضلاب</td>
+          <td>بدون واحد</td>
+        </tr>
+        <tr>
+          <td>Q</td>
+          <td>مقدار فاضلاب روزانه</td>
+          <td>لیتر در روز</td>
+        </tr>
+      </table>
+
+      <p>مثال:</p>
+
+      <ul>
+        <li>تعداد استفاده‌کنندگان: ۲۰ نفر؛</li>
+        <li>مصرف آب هر نفر: ۱۵۰ لیتر در روز؛</li>
+        <li>نسبت تولید فاضلاب: ۰٫۸.</li>
+      </ul>
+
+      <div class="formula">
+        Q = 20 × 150 × 0.8 = 2400 L/day
+      </div>
+
+      <p>
+        بنابراین مقدار فاضلاب روزانه برابر با ۲۴۰۰ لیتر یا ۲٫۴ متر مکعب است.
+      </p>
+
+      <div class="guide-note">
+        مقدار مصرف سرانه و نسبت تولید فاضلاب باید با نوع ساختمان، تعداد
+        استفاده‌کنندگان و مقررات محل تطبیق داده شود. ارقام این مثال فرضی‌اند.
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۳. محاسبهٔ حجم مایع مورد نیاز</h2>
+
+      <p>
+        حجم مایع مورد نیاز بر اساس مقدار فاضلاب روزانه و زمان ماند مورد نظر
+        در مخزن محاسبه می‌شود.
+      </p>
+
+      <div class="formula">
+        Vliquid = Q × T
+      </div>
+
+      <p>
+        در این رابطه، Q مقدار فاضلاب روزانه بر حسب متر مکعب در روز و T
+        زمان ماند بر حسب روز است.
+      </p>
+
+      <p>برای مثال، اگر:</p>
+
+      <ul>
+        <li>مقدار فاضلاب روزانه: ۲٫۴ متر مکعب؛</li>
+        <li>زمان ماند فرضی: ۲ روز.</li>
+      </ul>
+
+      <div class="formula">
+        Vliquid = 2.4 × 2 = 4.8 m³
+      </div>
+
+      <p>
+        حجم مایع مورد نیاز در این مثال ۴٫۸ متر مکعب است.
+      </p>
+
+      <div class="guide-note">
+        زمان ماند دو روز فقط فرض آموزشی این مثال است و نباید به‌عنوان
+        مقدار الزامی برای تمام پروژه‌ها در نظر گرفته شود.
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۴. حجم لجن و کف</h2>
+
+      <p>
+        در جریان استفاده از مخزن، مواد جامد ته‌نشین‌شده در پایین به شکل لجن
+        و مواد سبک در سطح به شکل کف و چربی جمع می‌شوند.
+        این مواد بخشی از ظرفیت داخلی مخزن را اشغال می‌کنند.
+      </p>
+
+      <div class="formula">
+        Vtotal = Vliquid + Vsludge + Vscum
+      </div>
+
+      <p>
+        در این فرمول:
+      </p>
+
+      <ul>
+        <li>Vliquid: حجم مایع مورد نیاز؛</li>
+        <li>Vsludge: حجم درنظرگرفته‌شده برای لجن؛</li>
+        <li>Vscum: حجم درنظرگرفته‌شده برای کف و مواد سبک؛</li>
+        <li>Vtotal: مجموع حجم‌های محاسباتی.</li>
+      </ul>
+
+      <p>
+        حجم لجن و کف باید با توجه به مشخصات سیستم، فاصلهٔ پاک‌کاری،
+        تعداد استفاده‌کنندگان و معیار تخنیکی قابل تطبیق تعیین شود.
+      </p>
+
+      <div class="guide-note">
+        برای لجن و کف یک مقدار ثابت و عمومی وجود ندارد که در تمام پروژه‌ها
+        قابل استفاده باشد. این مقادیر را بدون مبنای تخنیکی فرض نکنید.
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۵. تعیین ابعاد ابتدایی مخزن</h2>
+
+      <p>
+        پس از تعیین حجم مورد نیاز، می‌توان ابعاد ابتدایی مخزن را بر اساس
+        طول، عرض و ارتفاع مفید داخلی بررسی کرد.
+      </p>
+
+      <div class="formula">
+        V = L × W × H
+      </div>
+
+      <p>
+        مثال: یک مخزن با ابعاد داخلی زیر را در نظر بگیرید:
+      </p>
+
+      <ul>
+        <li>طول داخلی: ۲٫۴ متر؛</li>
+        <li>عرض داخلی: ۱٫۲ متر؛</li>
+        <li>ارتفاع مفید مایع: ۱٫۷ متر.</li>
+      </ul>
+
+      <div class="formula">
+        V = 2.4 × 1.2 × 1.7 = 4.896 m³
+      </div>
+
+      <p>
+        حجم هندسی مایع در این مثال ۴٫۸۹۶ متر مکعب است که به حجم مایع
+        محاسبه‌شدهٔ ۴٫۸ متر مکعب نزدیک می‌باشد.
+      </p>
+
+      <div class="guide-note">
+        این مقایسه فقط برای آموزش حجم هندسی است. ارتفاع آزاد بالای مایع،
+        فضای لجن و کف، ضخامت دیوارها، ضخامت کف و سقف و سایر جزئیات باید
+        جداگانه در نقشه و محاسبات نهایی در نظر گرفته شوند.
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۶. بررسی حجم مخزن با ماشین‌حساب</h2>
+
+      <div class="guide-calculator">
+
+        <label for="septic-guide-length">طول داخلی مخزن (متر)</label>
+        <input type="number" id="septic-guide-length" min="0" step="any" value="2.4">
+
+        <label for="septic-guide-width">عرض داخلی مخزن (متر)</label>
+        <input type="number" id="septic-guide-width" min="0" step="any" value="1.2">
+
+        <label for="septic-guide-height">ارتفاع مفید مایع (متر)</label>
+        <input type="number" id="septic-guide-height" min="0" step="any" value="1.7">
+
+        <label for="septic-guide-flow">فاضلاب روزانه (متر مکعب)</label>
+        <input type="number" id="septic-guide-flow" min="0" step="any" value="2.4">
+
+        <label for="septic-guide-days">زمان ماند (روز)</label>
+        <input type="number" id="septic-guide-days" min="0" step="any" value="2">
+
+        <button type="button" onclick="calculateSepticGuide()">محاسبهٔ حجم</button>
+
+        <div id="septic-guide-result" class="guide-result">
+          نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+        </div>
+
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۷. تعداد محفظه‌ها و جریان فاضلاب</h2>
+
+      <p>
+        در بسیاری از طرح‌ها، مخزن دارای دو یا چند محفظه است تا ته‌نشینی
+        و جداسازی مواد جامد بهتر انجام شود. تعداد محفظه‌ها و نسبت تقسیم
+        حجم باید مطابق معیار طراحی و مشخصات سیستم تعیین گردد.
+      </p>
+
+      <p>
+        در طراحی جریان باید موارد زیر بررسی شوند:
+      </p>
+
+      <ul>
+        <li>موقعیت لولهٔ ورودی و خروجی؛</li>
+        <li>جلوگیری از انتقال مستقیم مواد شناور به خروجی؛</li>
+        <li>جلوگیری از گرفتگی مسیرها؛</li>
+        <li>دسترسی مناسب برای بازدید و پاک‌کاری؛</li>
+        <li>تهویهٔ مناسب مخزن؛</li>
+        <li>انتقال فاضلاب به بخش بعدی تصفیه یا دفع.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section">
+      <h2>۸. نکات ساختمانی و اجرایی</h2>
+
+      <ul>
+        <li>مخزن باید در برابر فشار خاک و بارهای وارده طراحی شود.</li>
+        <li>کف و دیوارها باید مطابق مشخصات پروژه آب‌بند ساخته شوند.</li>
+        <li>اتصال لوله‌ها باید از نظر نشت و دوام بررسی شود.</li>
+        <li>برای بازدید و پاک‌کاری، دریچه‌های مناسب در نظر گرفته شود.</li>
+        <li>تهویه باید مطابق مقررات صحی و ساختمانی اجرا گردد.</li>
+        <li>موقعیت مخزن باید با چاه آب، ساختمان و منابع آب زیرزمینی فاصلهٔ ایمن داشته باشد.</li>
+        <li>سطح آب زیرزمینی و خطر شناورشدن مخزن خالی بررسی شود.</li>
+        <li>در زمین‌های ضعیف یا مرطوب، شرایط تهداب و فشار خاک باید بررسی گردد.</li>
+      </ul>
+
+      <div class="guide-note">
+        <strong>هشدار ایمنی:</strong>
+        ورود به داخل ذخیره‌گاه فاضلاب بسیار خطرناک است. گازهای سمی و کمبود
+        اکسیجن می‌توانند باعث مرگ شوند. هیچ شخصی نباید بدون تجهیزات و
+        طرزالعمل تخصصی ورود به فضای بسته وارد مخزن گردد.
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۹. معیارها و مراجع تخنیکی</h2>
+
+      <ul>
+        <li>مقررات محلی ساختمان‌سازی و صحی؛</li>
+        <li>معیارهای معتبر طراحی سیستم‌های فاضلاب در محل پروژه؛</li>
+        <li>رهنمودهای سازمان جهانی صحت در مورد بهداشت و مدیریت فاضلاب؛</li>
+        <li>مشخصات تخنیکی پروژه و نقشه‌های تأییدشده؛</li>
+        <li>دستورالعمل‌های مهندس مسئول و مراجع ذی‌صلاح.</li>
+      </ul>
+
+      <p>
+        انتخاب معیار باید مطابق محل اجرای پروژه و مقررات قابل تطبیق انجام شود.
+        این صفحه یک رهنمود آموزشی است و به‌تنهایی برای ساخت یک مخزن واقعی
+        کافی نمی‌باشد.
+      </p>
+    </section>
+
+    <section class="guide-section">
+      <h2>۱۰. محدودیت‌های محاسبات</h2>
+
+      <ul>
+        <li>مقدار تولید فاضلاب در ساختمان‌های مختلف یکسان نیست.</li>
+        <li>حجم لجن و کف به شرایط بهره‌برداری و فاصلهٔ پاک‌کاری وابسته است.</li>
+        <li>ارتفاع مفید مایع با ارتفاع کلی داخلی مخزن تفاوت دارد.</li>
+        <li>ضخامت دیوارها و سقف در حجم مفید داخلی محاسبه نمی‌شود.</li>
+        <li>طرح بخش بعدی تصفیه یا دفع فاضلاب باید جداگانه بررسی شود.</li>
+        <li>مقاومت سازه‌ای، آب‌بندی و شرایط زمین نیازمند محاسبات تخصصی است.</li>
+      </ul>
+    </section>
+
+    <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+
+  </main>
+
+  <script>
+    function calculateSepticGuide() {
+      const length = Number(document.getElementById("septic-guide-length").value);
+      const width = Number(document.getElementById("septic-guide-width").value);
+      const height = Number(document.getElementById("septic-guide-height").value);
+      const flow = Number(document.getElementById("septic-guide-flow").value);
+      const days = Number(document.getElementById("septic-guide-days").value);
+      const result = document.getElementById("septic-guide-result");
+
+      const values = [length, width, height, flow, days];
+
+      if (
+        !values.every(Number.isFinite) ||
+        length <= 0 ||
+        width <= 0 ||
+        height <= 0 ||
+        flow < 0 ||
+        days < 0
+      ) {
+        result.textContent =
+          "لطفاً ابعاد مثبت و مقدار فاضلاب و زمان ماند غیرمنفی وارد کنید.";
+        return;
+      }
+
+      const tankVolume = length * width * height;
+      const requiredVolume = flow * days;
+      const difference = tankVolume - requiredVolume;
+
+      let comparison;
+
+      if (difference >= 0) {
+        comparison =
+          "حجم هندسی مایع به اندازهٔ " +
+          difference.toFixed(3) +
+          " متر مکعب بیشتر از حجم محاسباتی مایع است.";
+      } else {
+        comparison =
+          "حجم هندسی مایع به اندازهٔ " +
+          Math.abs(difference).toFixed(3) +
+          " متر مکعب کمتر از حجم محاسباتی مایع است.";
+      }
+
+      result.innerHTML =
+        "حجم هندسی مایع مخزن: " +
+        tankVolume.toFixed(3) +
+        " متر مکعب" +
+        "<br>حجم مایع محاسباتی: " +
+        requiredVolume.toFixed(3) +
+        " متر مکعب" +
+        "<br>" + comparison +
+        "<br><br>این مقایسه شامل حجم لجن، کف و فضای آزاد بالای مایع نیست.";
+    }
+  </script>
+
+</body>
+</html>

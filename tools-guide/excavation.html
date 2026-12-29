@@ -1,0 +1,534 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>آموزش محاسبه احفاریات | AfghanCivil</title>
+
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 35px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-header {
+      background: #102D50;
+      color: white;
+      padding: 28px;
+      border-radius: 12px;
+      margin-bottom: 25px;
+    }
+
+    .guide-header h1 {
+      color: white;
+      margin-top: 0;
+    }
+
+    .guide-section {
+      background: white;
+      padding: 24px;
+      margin-bottom: 22px;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      border-bottom: 2px solid #078DAD;
+      padding-bottom: 8px;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #eef6fa;
+      border-right: 4px solid #078DAD;
+      padding: 15px;
+      margin: 18px 0;
+      border-radius: 8px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #102D50;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #d8e0e7;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-table tr:nth-child(even) {
+      background: #f3f6f8;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+
+    .guide-example {
+      background: #f0f7f4;
+      border-right: 4px solid #27845b;
+      padding: 16px;
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+
+    .guide-diagram {
+      background: #f7f9fb;
+      padding: 15px;
+      margin: 20px auto;
+      text-align: center;
+      border-radius: 10px;
+      max-width: 650px;
+    }
+
+    .guide-diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #078DAD;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+
+    .guide-back:hover {
+      background: #102D50;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 10px;
+      }
+
+      .guide-section {
+        padding: 15px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <header class="guide-header">
+    <h1>آموزش محاسبهٔ احفاریات</h1>
+    <p>
+      تشریح اصول، فرمول‌ها و روش برآورد حجم خاک‌برداری در پروژه‌های
+      ساختمانی و زیربنایی.
+    </p>
+    <p>دانشنامه انجنیری ساختمانی افغانستان | AfghanCivil</p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. مقدمه</h2>
+
+    <p>
+      احفاریات یکی از فعالیت‌های ابتدایی در بسیاری از پروژه‌های
+      ساختمانی است. پیش از اجرای تهداب، ساخت دیوارهای استنادی،
+      نصب پایپ‌ها و ایجاد کانال‌ها، معمولاً لازم است بخشی از خاک
+      زمین برداشته شود.
+    </p>
+
+    <p>
+      محاسبهٔ درست حجم احفاریات برای برآورد مصارف ماشین‌آلات،
+      نیروی کار، انتقال خاک، برنامه‌ریزی کار و تهیهٔ بل احجام
+      اهمیت دارد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. فرمول اساسی محاسبهٔ احفاریات</h2>
+
+    <p>
+      اگر احفاریات دارای شکل مستطیلی و عرض و عمق ثابت باشد،
+      حجم آن از ضرب طول، عرض و عمق به دست می‌آید.
+    </p>
+
+    <div class="formula">
+      V = L × W × D
+    </div>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>علامه</th>
+          <th>تشریح</th>
+          <th>واحد</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>V</td>
+          <td>حجم احفاریات</td>
+          <td>متر مکعب (m³)</td>
+        </tr>
+        <tr>
+          <td>L</td>
+          <td>طول احفاریات</td>
+          <td>متر (m)</td>
+        </tr>
+        <tr>
+          <td>W</td>
+          <td>عرض احفاریات</td>
+          <td>متر (m)</td>
+        </tr>
+        <tr>
+          <td>D</td>
+          <td>عمق احفاریات</td>
+          <td>متر (m)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="guide-diagram">
+      <h3>شکل سه‌بعدی احفاریات مستطیلی</h3>
+
+      <svg viewBox="0 0 560 330" role="img"
+           aria-label="شکل سه بعدی گودال احفاریات با طول، عرض و عمق">
+
+        <polygon points="115,85 355,85 455,145 215,145"
+                 fill="#d7e8ef" stroke="#078DAD" stroke-width="3"/>
+
+        <polygon points="115,85 215,145 215,270 115,210"
+                 fill="#b4cbd6" stroke="#078DAD" stroke-width="3"/>
+
+        <polygon points="215,145 455,145 455,270 215,270"
+                 fill="#d2dce0" stroke="#078DAD" stroke-width="3"/>
+
+        <line x1="115" y1="65" x2="355" y2="65"
+              stroke="#102D50" stroke-width="2"/>
+
+        <text x="235" y="50" text-anchor="middle"
+              font-size="18" fill="#102D50">طول (L)</text>
+
+        <line x1="375" y1="90" x2="475" y2="150"
+              stroke="#102D50" stroke-width="2"/>
+
+        <text x="465" y="85" text-anchor="middle"
+              font-size="17" fill="#102D50">عرض (W)</text>
+
+        <line x1="480" y1="145" x2="480" y2="270"
+              stroke="#D5A33B" stroke-width="3"/>
+
+        <text x="505" y="210" font-size="17"
+              fill="#102D50">عمق (D)</text>
+
+        <text x="330" y="215" text-anchor="middle"
+              font-size="20" fill="#102D50">V = L × W × D</text>
+      </svg>
+    </div>
+
+    <div class="guide-note">
+      در این فرمول، طول، عرض و عمق باید بر حسب متر باشند تا نتیجه
+      به متر مکعب به دست آید.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ احفاریات برای چند بخش مشابه</h2>
+
+    <p>
+      اگر چند گودال یا بخش احفاریات دارای ابعاد یکسان باشند،
+      حجم یک بخش در تعداد بخش‌ها ضرب می‌شود.
+    </p>
+
+    <div class="formula">
+      V<sub>Total</sub> = L × W × D × N
+    </div>
+
+    <p>
+      در این فرمول، N تعداد گودال‌ها یا بخش‌های مشابه است.
+    </p>
+
+    <div class="guide-example">
+      <strong>مثال عملی:</strong>
+
+      فرض کنید برای تهداب یک تعمیر، ۸ گودال مشابه با مشخصات زیر
+      حفر شود:
+      <ul>
+        <li>طول هر گودال: ۲ متر</li>
+        <li>عرض هر گودال: ۱٫۵ متر</li>
+        <li>عمق هر گودال: ۱٫۲ متر</li>
+        <li>تعداد گودال‌ها: ۸ عدد</li>
+      </ul>
+
+      حجم یک گودال:
+
+      <div class="formula">
+        2 × 1.5 × 1.2 = 3.6 m³
+      </div>
+
+      حجم مجموع احفاریات:
+
+      <div class="formula">
+        3.6 × 8 = 28.8 m³
+      </div>
+
+      بنابراین حجم مجموع احفاریات ۲۸٫۸ متر مکعب است.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. تفاوت حجم خاک طبیعی و خاک کنده‌شده</h2>
+
+    <p>
+      حجم خاک پیش از احفاریات با حجم همان خاک پس از کندن و بیرون
+      آوردن از زمین یکسان نیست. خاک در حالت طبیعی معمولاً فشرده‌تر
+      است؛ پس از کندن، فضای خالی میان ذرات افزایش یافته و حجم آن
+      بیشتر می‌شود.
+    </p>
+
+    <p>
+      به این افزایش حجم، پف‌کردگی یا تورم خاک (Bulking) گفته می‌شود.
+    </p>
+
+    <div class="formula">
+      V<sub>Loose</sub> = V<sub>Bank</sub> × (1 + B)
+    </div>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>علامه</th>
+          <th>تشریح</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>V Bank</td>
+          <td>حجم خاک در حالت طبیعی و دست‌نخورده</td>
+        </tr>
+        <tr>
+          <td>V Loose</td>
+          <td>حجم خاک پس از کندن</td>
+        </tr>
+        <tr>
+          <td>B</td>
+          <td>ضریب پف‌کردگی به شکل اعشاری</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="guide-example">
+      <strong>مثال:</strong>
+      حجم خاک طبیعی ۱۰۰ متر مکعب و ضریب پف‌کردگی ۲۰ فیصد فرض شود:
+
+      <div class="formula">
+        V Loose = 100 × (1 + 0.20)
+      </div>
+
+      <div class="formula">
+        V Loose = 120 m³
+      </div>
+
+      حجم تقریبی خاک پس از کندن ۱۲۰ متر مکعب خواهد بود.
+    </div>
+
+    <div class="guide-note">
+      ضریب پف‌کردگی برای همهٔ خاک‌ها یکسان نیست. نوع خاک،
+      رطوبت، دانه‌بندی و روش کندن بر آن اثر دارند. برای برآورد
+      دقیق باید از معلومات ساحه، آزمایش خاک یا مشخصات پروژه استفاده شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. تفاوت پف‌کردگی و تراکم خاک</h2>
+
+    <p>
+      پف‌کردگی به افزایش حجم خاک پس از کندن گفته می‌شود؛ اما
+      تراکم خاک (Compaction) عملیاتی است که با آن هوای میان
+      ذرات کاهش یافته و خاک متراکم‌تر می‌شود.
+    </p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>حالت خاک</th>
+          <th>ویژگی</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>خاک طبیعی</td>
+          <td>در وضعیت دست‌نخوردهٔ زمین</td>
+        </tr>
+        <tr>
+          <td>خاک کنده‌شده</td>
+          <td>حجم معمولاً بیشتر از حالت طبیعی</td>
+        </tr>
+        <tr>
+          <td>خاک متراکم‌شده</td>
+          <td>حجم کاهش یافته و تراکم افزایش می‌یابد</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="guide-note">
+      پف‌کردگی و تراکم دو مفهوم متفاوت‌اند. ضریب پف‌کردگی را نباید
+      به جای ضریب تراکم یا ضریب کاهش حجم استفاده کرد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. احفاریات در تهداب و خندق</h2>
+
+    <p>
+      در احفاریات تهداب، عرض و عمق گودال باید بر اساس نقشه‌های
+      تأییدشده و شرایط خاک تعیین شود.
+    </p>
+
+    <p>
+      در احفاریات خندق برای پایپ‌گذاری یا کانال‌سازی نیز می‌توان
+      از فرمول حجم مستطیلی استفاده کرد، مشروط بر اینکه عرض و عمق
+      در طول مسیر ثابت باشند.
+    </p>
+
+    <div class="formula">
+      V = Length × Trench Width × Trench Depth
+    </div>
+
+    <p>
+      اگر عرض یا عمق خندق در بخش‌های مختلف تغییر کند، مسیر باید
+      به قسمت‌های جداگانه تقسیم شده و حجم هر قسمت جداگانه محاسبه شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. محاسبهٔ احفاریات با ابعاد متغیر</h2>
+
+    <p>
+      اگر عرض یا عمق احفاریات در طول مسیر تغییر کند، می‌توان
+      مسیر را به چند بخش تقسیم کرد.
+    </p>
+
+    <p>
+      برای یک مسیر با مقاطع ابتدایی و انتهایی متفاوت، در صورت
+      مناسب بودن روش مقاطع انتهایی، حجم تقریبی از رابطهٔ زیر
+      محاسبه می‌شود:
+    </p>
+
+    <div class="formula">
+      V = (A₁ + A₂) ÷ 2 × L
+    </div>
+
+    <p>
+      A₁ مساحت مقطع اول، A₂ مساحت مقطع دوم و L فاصلهٔ میان
+      دو مقطع است.
+    </p>
+
+    <div class="guide-note">
+      برای مسیرهای دارای تغییرات زیاد، احجام باید با مقاطع
+      بیشتر یا روش‌های دقیق محاسبهٔ احجام تعیین شوند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. نکات مهم اجرایی و ایمنی</h2>
+
+    <ul>
+      <li>
+        پیش از آغاز احفاریات، نقشه‌ها و ابعاد تهداب بررسی شوند.
+      </li>
+      <li>
+        محل تأسیسات زیرزمینی مانند پایپ آب، برق و مخابرات مشخص گردد.
+      </li>
+      <li>
+        وضعیت خاک و احتمال ریزش دیواره‌های گودال بررسی شود.
+      </li>
+      <li>
+        در صورت نیاز، دیواره‌ها با روش مناسب محافظت یا مهاربندی شوند.
+      </li>
+      <li>
+        آب‌های سطحی و زیرزمینی از ساحهٔ احفاریات کنترول شوند.
+      </li>
+      <li>
+        خاک کنده‌شده در فاصلهٔ امن از لبهٔ گودال نگهداری شود.
+      </li>
+      <li>
+        رفت‌وآمد ماشین‌آلات و افراد در اطراف گودال کنترول گردد.
+      </li>
+      <li>
+        ابعاد نهایی احفاریات پیش از اجرای کانکریت‌ریزی بررسی شود.
+      </li>
+    </ul>
+
+    <div class="guide-note">
+      ایمنی احفاریات به عمق گودال، نوع خاک، آب زیرزمینی و
+      شرایط اطراف وابسته است. روش حفاظت و مهاربندی باید توسط
+      شخص مسلکی و مطابق مقررات ایمنی پروژه تعیین شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. اندازه‌گیری و ثبت احجام کار</h2>
+
+    <p>
+      برای ثبت درست احجام احفاریات، ابعاد واقعی باید مطابق نقشه،
+      دستور انجنییر مسئول و شرایط قرارداد اندازه‌گیری شوند.
+    </p>
+
+    <p>
+      در اسناد اندازه‌گیری معمولاً طول، عرض، عمق، تعداد و حجم
+      هر بخش ثبت می‌گردد. مقدار پرداختی ممکن است با حجم واقعی
+      خاک کنده‌شده یا حجم نظری نقشه تفاوت داشته باشد؛ روش قرارداد
+      در این مورد تعیین‌کننده است.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. محدودیت محاسبه</h2>
+
+    <p>
+      فرمول سادهٔ احفاریات برای گودال‌های مستطیلی با ابعاد ثابت
+      مناسب است. این فرمول به‌تنهایی شیب دیواره‌ها، فضای کاری،
+      تغییرات سطح زمین، خاک نامنظم، آب زیرزمینی یا پف‌کردگی خاک
+      را در حجم اولیه شامل نمی‌سازد.
+    </p>
+
+    <p>
+      برای محاسبات نهایی باید نقشه‌های تأییدشده، گزارش خاک،
+      مشخصات تخنیکی و شرایط واقعی ساحه بررسی شوند.
+    </p>
+
+    <a class="guide-back" href="../tools.html">
+      بازگشت به ابزارهای محاسباتی
+    </a>
+  </section>
+
+</main>
+
+</body>
+</html>

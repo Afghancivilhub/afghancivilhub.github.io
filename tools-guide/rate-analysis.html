@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آموزش تحلیل نرخ فعالیت‌های ساختمانی | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .guide-container{max-width:1100px;margin:30px auto;padding:20px;line-height:2}
+    .guide-section{background:#fff;border:1px solid #dce3eb;border-radius:12px;padding:22px;margin-bottom:22px}
+    .guide-section h2{color:#102D50;border-bottom:2px solid #078DAD;padding-bottom:8px}
+    .formula{direction:ltr;text-align:center;background:#eef5f9;border-right:4px solid #078DAD;padding:14px;margin:15px 0;font-size:1.15rem;font-weight:bold;overflow-x:auto}
+    .guide-table{width:100%;border-collapse:collapse;margin:15px 0}
+    .guide-table th,.guide-table td{border:1px solid #ccd6df;padding:10px;text-align:center}
+    .guide-table th{background:#102D50;color:white}
+    .guide-table tr:nth-child(even){background:#f3f6f8}
+    .guide-diagram{background:#f7fafc;border:1px solid #dce3eb;border-radius:10px;padding:15px;margin:18px 0;text-align:center}
+    .guide-diagram svg{max-width:100%;height:auto}
+    .guide-note{background:#fff6df;border-right:4px solid #D5A33B;padding:12px 16px;margin:15px 0}
+    .guide-back{display:inline-block;margin-top:10px;padding:10px 18px;background:#102D50;color:white;border-radius:8px;text-decoration:none}
+    .guide-back:hover{background:#078DAD}
+  </style>
+</head>
+<body>
+<main class="guide-container">
+
+  <header class="guide-section">
+    <h1>آموزش تحلیل نرخ فعالیت‌های ساختمانی (Rate Analysis)</h1>
+    <p>
+      تحلیل نرخ یکی از روش‌های مهم برآورد مصارف پروژه‌های ساختمانی است.
+      در این روش، تمام منابع مورد نیاز برای اجرای یک واحد فعالیت بررسی می‌شود
+      تا نرخ مناسب آن فعالیت به دست آید.
+    </p>
+    <p>
+      منابع اصلی شامل مواد ساختمانی، مزد کارگران، ماشین‌آلات و تجهیزات،
+      انتقال مواد و سایر مصارف مرتبط با اجرای کار است.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. تحلیل نرخ چیست؟</h2>
+    <p>
+      تحلیل نرخ، محاسبهٔ مصارف اجرای یک واحد مشخص از فعالیت ساختمانی است.
+      برای مثال، می‌توان نرخ یک متر مکعب کانکریت، یک متر مربع پلستر
+      یا یک متر مکعب خشت‌کاری را جداگانه محاسبه کرد.
+    </p>
+    <div class="formula">Unit Rate = Total Cost / Quantity</div>
+    <p>
+      اگر مصارف اجرای ۱۰ متر مکعب کانکریت ۵۵٬۰۰۰ واحد پولی باشد،
+      نرخ هر متر مکعب به شکل زیر محاسبه می‌شود:
+    </p>
+    <div class="formula">Unit Rate = 55,000 / 10 = 5,500</div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. اجزای اصلی تحلیل نرخ</h2>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>بخش</th>
+          <th>شرح</th>
+          <th>نمونه</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>مواد</td>
+          <td>مواد مورد نیاز برای اجرای فعالیت</td>
+          <td>سمنت، ریگ، جغل، سیخ گول</td>
+        </tr>
+        <tr>
+          <td>مزد کارگران</td>
+          <td>هزینهٔ نیروی انسانی</td>
+          <td>مزد مستری، کارگر و نجار</td>
+        </tr>
+        <tr>
+          <td>ماشین‌آلات</td>
+          <td>هزینهٔ استفاده و کارکرد تجهیزات</td>
+          <td>میکسر، ویبراتور، بیل مکانیکی</td>
+        </tr>
+        <tr>
+          <td>انتقال</td>
+          <td>هزینهٔ انتقال مواد و تجهیزات</td>
+          <td>کرایهٔ موتر باربری</td>
+        </tr>
+        <tr>
+          <td>مصارف غیرمستقیم</td>
+          <td>مصارف عمومی اجرای پروژه</td>
+          <td>اداره، مراقبت و خدمات ساحه</td>
+        </tr>
+        <tr>
+          <td>مفاد</td>
+          <td>مفاد پیش‌بینی‌شدهٔ قراردادی</td>
+          <td>مطابق شرایط قرارداد</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. روند عمومی تحلیل نرخ</h2>
+    <div class="guide-diagram">
+      <svg viewBox="0 0 700 190" role="img" aria-label="روند تحلیل نرخ">
+        <defs>
+          <marker id="rateArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0 0 L6 3 L0 6" fill="none" stroke="#078DAD" stroke-width="1.5"/>
+          </marker>
+        </defs>
+        <rect x="525" y="35" width="155" height="65" rx="9" fill="#102D50"/>
+        <text x="602" y="62" fill="white" text-anchor="middle" font-size="15">تعیین فعالیت</text>
+        <text x="602" y="83" fill="white" text-anchor="middle" font-size="13">و واحد اندازه‌گیری</text>
+        <path d="M520 67 H485" stroke="#078DAD" stroke-width="2" marker-end="url(#rateArrow)"/>
+        <rect x="325" y="35" width="155" height="65" rx="9" fill="#078DAD"/>
+        <text x="402" y="62" fill="white" text-anchor="middle" font-size="15">محاسبهٔ منابع</text>
+        <text x="402" y="83" fill="white" text-anchor="middle" font-size="13">مواد و نیروی کار</text>
+        <path d="M320 67 H285" stroke="#078DAD" stroke-width="2" marker-end="url(#rateArrow)"/>
+        <rect x="125" y="35" width="155" height="65" rx="9" fill="#102D50"/>
+        <text x="202" y="62" fill="white" text-anchor="middle" font-size="15">جمع مصارف</text>
+        <text x="202" y="83" fill="white" text-anchor="middle" font-size="13">و هزینه‌های مرتبط</text>
+        <path d="M120 67 H85" stroke="#078DAD" stroke-width="2" marker-end="url(#rateArrow)"/>
+        <rect x="5" y="35" width="75" height="65" rx="9" fill="#D5A33B"/>
+        <text x="42" y="73" fill="#102D50" text-anchor="middle" font-size="13">نرخ نهایی</text>
+        <text x="350" y="150" fill="#536575" text-anchor="middle" font-size="13">مراحل عمومی تحلیل نرخ یک واحد فعالیت</text>
+      </svg>
+    </div>
+    <ol>
+      <li>فعالیت مورد نظر و واحد اندازه‌گیری آن تعیین شود.</li>
+      <li>مقدار مواد لازم برای یک واحد فعالیت محاسبه گردد.</li>
+      <li>مزد و زمان مورد نیاز کارگران تعیین شود.</li>
+      <li>مصارف ماشین‌آلات و تجهیزات محاسبه گردد.</li>
+      <li>هزینهٔ انتقال و سایر مصارف مستقیم بررسی شود.</li>
+      <li>مصارف غیرمستقیم و مفاد، مطابق قرارداد، محاسبه گردد.</li>
+      <li>مجموع مصارف بر مقدار فعالیت تقسیم و نرخ فی واحد تعیین شود.</li>
+    </ol>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. فورمول‌های اساسی</h2>
+    <p>مصارف مستقیم:</p>
+    <div class="formula">Direct Cost = Materials + Labour + Equipment + Transport</div>
+    <p>مصارف غیرمستقیم، در صورت محاسبه به فیصد:</p>
+    <div class="formula">Overhead = Direct Cost × Overhead Rate / 100</div>
+    <p>مفاد، در صورتی که بر مجموع مصارف مستقیم و غیرمستقیم محاسبه شود:</p>
+    <div class="formula">Profit = Subtotal × Profit Rate / 100</div>
+    <p>قیمت نهایی:</p>
+    <div class="formula">Final Rate = Direct Cost + Overhead + Profit</div>
+
+    <div class="guide-note">
+      مبنای محاسبهٔ فیصد مصارف غیرمستقیم و مفاد باید در قرارداد یا روش برآورد مشخص باشد.
+      اگر مالیات، بیمه یا مصارف دیگری جداگانه محاسبه می‌شوند، نباید بدون بررسی
+      دوباره در نرخ درج شوند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. مثال عملی تحلیل نرخ یک متر مکعب کانکریت</h2>
+    <p>
+      فرض کنید برای اجرای یک متر مکعب کانکریت، مقدار مواد و مصارف زیر
+      به شکل فرضی در نظر گرفته شده است:
+    </p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>شرح</th>
+          <th>مقدار یا هزینه</th>
+          <th>قیمت</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>سمنت</td><td>۷ بوجی × ۸۰۰</td><td>۵٬۶۰۰</td></tr>
+        <tr><td>ریگ</td><td>۰٫۴۴ متر مکعب × ۱٬۰۰۰</td><td>۴۴۰</td></tr>
+        <tr><td>جغل</td><td>۰٫۸۸ متر مکعب × ۱٬۲۰۰</td><td>۱٬۰۵۶</td></tr>
+        <tr><td>مزد کارگران</td><td>مجموعی</td><td>۱٬۰۰۰</td></tr>
+        <tr><td>تجهیزات</td><td>مجموعی</td><td>۴۰۰</td></tr>
+        <tr><td>انتقال</td><td>مجموعی</td><td>۵۰۰</td></tr>
+      </tbody>
+    </table>
+
+    <p>جمع مصارف مستقیم:</p>
+    <div class="formula">5,600 + 440 + 1,056 + 1,000 + 400 + 500 = 8,996</div>
+
+    <p>فرض کنیم مصارف غیرمستقیم ۱۰ فیصد باشد:</p>
+    <div class="formula">Overhead = 8,996 × 10 / 100 = 899.60</div>
+
+    <p>مجموع پیش از مفاد:</p>
+    <div class="formula">Subtotal = 8,996 + 899.60 = 9,895.60</div>
+
+    <p>اگر مفاد فرضی ۵ فیصد بر همین مجموع باشد:</p>
+    <div class="formula">Profit = 9,895.60 × 5 / 100 = 494.78</div>
+
+    <p>نرخ نهایی فرضی:</p>
+    <div class="formula">Final Rate = 9,895.60 + 494.78 = 10,390.38</div>
+
+    <p>
+      بنابراین نرخ فرضی یک متر مکعب کانکریت در این مثال
+      تقریباً <strong>۱۰٬۳۹۰٫۳۸ واحد پولی</strong> می‌باشد.
+    </p>
+
+    <div class="guide-note">
+      این مثال صرفاً آموزشی است. مقدار مواد کانکریت باید از طرح اختلاط تأییدشده
+      و نرخ مواد از قیمت‌های واقعی محل پروژه گرفته شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. تفاوت مصارف مستقیم و غیرمستقیم</h2>
+    <table class="guide-table">
+      <thead>
+        <tr><th>مصارف مستقیم</th><th>مصارف غیرمستقیم</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>مواد مصرفی یک فعالیت</td><td>ادارهٔ عمومی پروژه</td></tr>
+        <tr><td>مزد کارگران همان فعالیت</td><td>خدمات عمومی ساحه</td></tr>
+        <tr><td>ماشین‌آلات مورد استفاده</td><td>مصارف عمومی مدیریت</td></tr>
+        <tr><td>انتقال مستقیم مواد</td><td>مصارف مشترک و عمومی</td></tr>
+      </tbody>
+    </table>
+    <p>
+      تشخیص مستقیم یا غیرمستقیم بودن یک مصرف به ساختار پروژه و روش حسابداری قرارداد بستگی دارد.
+      یک هزینه نباید هم در بخش مستقیم و هم در بخش غیرمستقیم دوباره محاسبه شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. عوامل مؤثر بر نرخ فعالیت‌ها</h2>
+    <ul>
+      <li>موقعیت جغرافیایی و فاصلهٔ انتقال مواد.</li>
+      <li>کیفیت و نوع مواد ساختمانی.</li>
+      <li>دسترسی به کارگران مسلکی و ماشین‌آلات.</li>
+      <li>شرایط آب‌وهوا و وضعیت ساحهٔ کار.</li>
+      <li>حجم و مدت اجرای پروژه.</li>
+      <li>تغییر قیمت مواد و کرایهٔ انتقال.</li>
+      <li>محدودیت‌های قراردادی و شرایط پرداخت.</li>
+      <li>مقدار ضایعات و روش اجرای کار، در صورت پیش‌بینی و توجیه تخنیکی.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. نکات مهم در تهیهٔ تحلیل نرخ</h2>
+    <ul>
+      <li>واحد فعالیت و مبنای محاسبه باید روشن باشد.</li>
+      <li>مقدار مواد از طرح، نقشه یا محاسبهٔ معتبر گرفته شود.</li>
+      <li>قیمت مواد و مزد کارگران با تاریخ و محل پروژه مطابقت داشته باشد.</li>
+      <li>ظرفیت تولید و کارکرد واقعی ماشین‌آلات در نظر گرفته شود.</li>
+      <li>مصارف انتقال و بارگیری در صورت لزوم جداگانه محاسبه شود.</li>
+      <li>فیصد مصارف غیرمستقیم و مفاد بر مبنای مشخص اعمال گردد.</li>
+      <li>مالیات و سایر هزینه‌ها مطابق شرایط قرارداد درج شوند.</li>
+      <li>از دوباره‌شماری مصارف جلوگیری شود.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. مراجع و اسناد مورد استفاده</h2>
+    <ul>
+      <li>مشخصات تخنیکی و شرایط قرارداد پروژه.</li>
+      <li>نقشه‌های ساختمانی و محاسبات احجام.</li>
+      <li>طرح اختلاط تأییدشده برای کانکریت و سایر مواد ترکیبی.</li>
+      <li>قیمت‌های معتبر مواد، مزد و کرایهٔ تجهیزات در محل پروژه.</li>
+      <li>روش برآورد و محاسبهٔ مصارف مورد قبول کارفرما.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. محدودیت‌ها و مسئولیت تخنیکی</h2>
+    <p>
+      نرخ‌های این صفحه صرفاً برای آموزش روش تحلیل نرخ هستند.
+      نرخ واقعی باید با قیمت‌های روز، شرایط ساحه، مشخصات پروژه و قرارداد محاسبه شود.
+    </p>
+    <p>
+      تحلیل نرخ باید توسط شخص مسلکی بررسی شود و به تنهایی جایگزین
+      بودجهٔ تأییدشده یا اسناد مالی و قراردادی پروژه نیست.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+</main>
+</body>
+</html>

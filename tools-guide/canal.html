@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشریح محاسبات کانال آب | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 20px 0;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-bottom: 14px;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #eef5f8;
+      border-right: 4px solid #078DAD;
+      padding: 14px;
+      margin: 14px 0;
+      border-radius: 7px;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      text-align: center;
+      margin: 20px auto;
+      max-width: 700px;
+    }
+
+    .guide-diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff7e6;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <header class="guide-section">
+    <h1>راهنمای محاسبات کانال آب (Canal)</h1>
+    <p>
+      کانال آب برای انتقال آب در پروژه‌های آبیاری، زراعت، آبرسانی و سایر
+      ساختمان‌های آبی استفاده می‌شود. محاسبهٔ درست ابعاد مقطع، حجم خاک‌برداری،
+      حجم کانکریت و مقدار پوشش کانال برای برآورد مصارف و کنترول کار اهمیت دارد.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. انواع مقطع کانال</h2>
+
+    <p>
+      کانال‌ها می‌توانند دارای مقطع مستطیلی، ذوزنقه‌ای یا مثلثی باشند.
+      انتخاب مقطع به مقدار جریان آب، نوع خاک، شیب زمین و شرایط ساختمانی
+      وابسته است.
+    </p>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 700 300" role="img"
+           aria-label="مقاطع مختلف کانال آب">
+
+        <g transform="translate(25,25)">
+          <path d="M10 40 L10 200 L180 200 L180 40"
+                fill="none" stroke="#102D50" stroke-width="7"/>
+          <path d="M15 105 L175 105 L175 195 L15 195 Z"
+                fill="#8dd6ec" opacity="0.8"/>
+          <text x="95" y="235" text-anchor="middle"
+                font-size="17" fill="#102D50">مستطیلی</text>
+        </g>
+
+        <g transform="translate(250,25)">
+          <path d="M10 40 L55 200 L165 200 L210 40"
+                fill="none" stroke="#102D50" stroke-width="7"/>
+          <path d="M38 105 L182 105 L165 195 L55 195 Z"
+                fill="#8dd6ec" opacity="0.8"/>
+          <text x="110" y="235" text-anchor="middle"
+                font-size="17" fill="#102D50">ذوزنقه‌ای</text>
+        </g>
+
+        <g transform="translate(495,25)">
+          <path d="M10 40 L110 200 L210 40"
+                fill="none" stroke="#102D50" stroke-width="7"/>
+          <path d="M48 100 L172 100 L110 195 Z"
+                fill="#8dd6ec" opacity="0.8"/>
+          <text x="110" y="235" text-anchor="middle"
+                font-size="17" fill="#102D50">مثلثی</text>
+        </g>
+
+      </svg>
+      <p>شکل ۱ ـ نمونه‌های مقطع کانال آب.</p>
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبهٔ مساحت مقطع داخلی کانال</h2>
+
+    <h3>الف ـ کانال مستطیلی</h3>
+
+    <div class="formula">
+      A = B × H
+    </div>
+
+    <p>
+      B عرض داخلی کانال و H عمق آب یا ارتفاع داخلی مقطع است.
+    </p>
+
+    <h3>ب ـ کانال ذوزنقه‌ای</h3>
+
+    <div class="formula">
+      A = [(B + T) ÷ 2] × H
+    </div>
+
+    <p>
+      B عرض کف، T عرض سطح بالایی و H ارتفاع مقطع است.
+    </p>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 650 310" role="img"
+           aria-label="ابعاد کانال ذوزنقه‌ای">
+
+        <path d="M110 55 L200 250 L450 250 L540 55"
+              fill="none" stroke="#102D50" stroke-width="5"/>
+
+        <path d="M145 130 L505 130 L450 245 L200 245 Z"
+              fill="#8dd6ec" opacity="0.75"/>
+
+        <line x1="110" y1="35" x2="540" y2="35"
+              stroke="#078DAD" stroke-width="2"/>
+        <text x="325" y="25" text-anchor="middle"
+              font-size="17" fill="#078DAD">T</text>
+
+        <line x1="200" y1="275" x2="450" y2="275"
+              stroke="#078DAD" stroke-width="2"/>
+        <text x="325" y="300" text-anchor="middle"
+              font-size="17" fill="#078DAD">B</text>
+
+        <line x1="565" y1="55" x2="565" y2="250"
+              stroke="#078DAD" stroke-width="2"/>
+        <text x="585" y="160" font-size="17"
+              fill="#078DAD">H</text>
+
+      </svg>
+      <p>شکل ۲ ـ ابعاد مقطع ذوزنقه‌ای کانال.</p>
+    </div>
+
+    <h3>مثال عددی</h3>
+
+    <p>فرض کنید:</p>
+
+    <ul>
+      <li>عرض کف B = 2 متر؛</li>
+      <li>عرض بالایی T = 3 متر؛</li>
+      <li>ارتفاع H = 1 متر؛</li>
+      <li>طول کانال L = 100 متر.</li>
+    </ul>
+
+    <div class="formula">
+      A = [(2 + 3) ÷ 2] × 1 = 2.5 m²
+    </div>
+
+    <p>مساحت مقطع داخلی کانال ۲٫۵ متر مربع است.</p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ حجم آب داخل کانال</h2>
+
+    <p>
+      برای محاسبهٔ حجم هندسی آب در یک کانال با مقطع ثابت، مساحت مقطع آب
+      در طول کانال ضرب می‌شود.
+    </p>
+
+    <div class="formula">
+      Vwater = A × L
+    </div>
+
+    <p>با استفاده از مثال قبلی:</p>
+
+    <div class="formula">
+      Vwater = 2.5 × 100 = 250 m³
+    </div>
+
+    <div class="guide-note">
+      این مقدار حجم هندسی آب در کانال است؛ ظرفیت انتقال آب در واحد زمان
+      مانند متر مکعب در ثانیه، با این فرمول محاسبه نمی‌شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبهٔ حجم خاک‌برداری کانال</h2>
+
+    <p>
+      اگر مقطع خاک‌برداری در تمام طول کانال یکسان باشد، حجم خاک‌برداری
+      از رابطهٔ زیر محاسبه می‌شود:
+    </p>
+
+    <div class="formula">
+      Vexc = Aexc × L
+    </div>
+
+    <p>
+      Aexc مساحت مقطع خاک‌برداری است و باید ابعاد خارجی کانال، ضخامت بستر،
+      ضخامت پوشش و فضای کاری لازم را در نظر بگیرد.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر مساحت مقطع خاک‌برداری ۳٫۲ متر مربع و طول کانال ۱۰۰ متر باشد:
+    </p>
+
+    <div class="formula">
+      Vexc = 3.2 × 100 = 320 m³
+    </div>
+
+    <div class="guide-note">
+      برای کانال‌هایی که عمق یا عرض آن‌ها در طول مسیر تغییر می‌کند،
+      مقطع‌های مختلف باید جداگانه اندازه‌گیری شوند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبهٔ حجم کانکریت کف کانال</h2>
+
+    <p>
+      اگر کف کانال به شکل یک تختهٔ کانکریتی مستطیلی اجرا شود، حجم آن
+      از رابطهٔ زیر محاسبه می‌شود:
+    </p>
+
+    <div class="formula">
+      Vfloor = B × tf × L
+    </div>
+
+    <p>
+      B عرض کف، tf ضخامت کانکریت کف و L طول کانال است.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر عرض کف ۲ متر، ضخامت کانکریت ۰٫۱۵ متر و طول کانال ۱۰۰ متر باشد:
+    </p>
+
+    <div class="formula">
+      Vfloor = 2 × 0.15 × 100 = 30 m³
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبهٔ حجم کانکریت دیواره‌های جانبی</h2>
+
+    <p>
+      اگر دیواره‌های کانال به شکل تخته‌های مستطیلی با ضخامت افقی ثابت
+      اجرا شوند، حجم دو دیواره به‌صورت زیر محاسبه می‌شود:
+    </p>
+
+    <div class="formula">
+      Vwalls = 2 × H × tw × L
+    </div>
+
+    <p>
+      در این رابطه، H ارتفاع دیوار، tw ضخامت افقی دیوار و L طول کانال است.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر ارتفاع دیوار ۱ متر، ضخامت افقی ۰٫۱۵ متر و طول کانال ۱۰۰ متر باشد:
+    </p>
+
+    <div class="formula">
+      Vwalls = 2 × 1 × 0.15 × 100 = 30 m³
+    </div>
+
+    <p>حجم مجموع کف و دو دیواره:</p>
+
+    <div class="formula">
+      Vtotal = 30 + 30 = 60 m³
+    </div>
+
+    <div class="guide-note">
+      در این مثال دیواره‌ها عمودی و ضخامت آن‌ها افقی فرض شده است.
+      اگر دیواره‌ها شیب‌دار باشند یا ضخامت آن‌ها در ارتفاع تغییر کند،
+      باید مساحت مقطع واقعی هر دیواره از روی نقشه محاسبه شود.
+      در محل اتصال کف و دیواره‌ها نیز از دوباره‌شماری جلوگیری کنید.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. محاسبهٔ پوشش کانال</h2>
+
+    <p>
+      در کانال‌های دارای پوشش کانکریتی، مقدار پوشش کف و دیواره‌ها باید
+      مطابق سطح واقعی تماس محاسبه شود.
+    </p>
+
+    <p>مساحت پوشش کف:</p>
+
+    <div class="formula">
+      Afloor = B × L
+    </div>
+
+    <p>مساحت پوشش دو دیوارهٔ عمودی:</p>
+
+    <div class="formula">
+      Awalls = 2 × H × L
+    </div>
+
+    <p>مساحت مجموع پوشش:</p>
+
+    <div class="formula">
+      Atotal = (B + 2H) × L
+    </div>
+
+    <div class="guide-note">
+      در کانال ذوزنقه‌ای، مساحت دیواره‌ها باید بر اساس طول واقعی سطح شیب‌دار
+      محاسبه شود، نه ارتفاع عمودی. اگر ضخامت پوشش عمود بر سطح شیب‌دار باشد،
+      حجم آن نیز باید با درنظرگرفتن همین ضخامت و طول واقعی سطح تعیین شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. محاسبهٔ حجم کانال با مقطع متغیر</h2>
+
+    <p>
+      در مسیرهایی که مقطع کانال تغییر می‌کند، می‌توان از روش مساحت متوسط
+      دو مقطع متوالی استفاده کرد.
+    </p>
+
+    <div class="formula">
+      V = [(A1 + A2) ÷ 2] × L
+    </div>
+
+    <p>
+      A1 مساحت مقطع اول، A2 مساحت مقطع دوم و L فاصلهٔ میان دو مقطع است.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر مساحت مقطع اول ۲٫۵ متر مربع، مساحت مقطع دوم ۳٫۵ متر مربع و
+      فاصلهٔ میان آن‌ها ۲۰ متر باشد:
+    </p>
+
+    <div class="formula">
+      V = [(2.5 + 3.5) ÷ 2] × 20 = 60 m³
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. نکات مهم اجرایی</h2>
+
+    <ul>
+      <li>ابعاد کف، ارتفاع و شیب دیواره‌ها باید مطابق نقشه باشد.</li>
+      <li>سطح بستر پیش از کانکریت‌ریزی باید آماده و متراکم شود.</li>
+      <li>ضخامت پوشش کانکریتی باید در تمام مسیر کنترول شود.</li>
+      <li>درزهای ساختمانی و انبساطی مطابق نقشه و مشخصات پروژه اجرا شوند.</li>
+      <li>برای جلوگیری از نشت آب، جزئیات درزبندی و آب‌بندی رعایت شود.</li>
+      <li>شیب طولی کف کانال برای انتقال آب باید مطابق طرح تعیین شود.</li>
+      <li>از دوباره‌شماری حجم کف و دیواره‌ها در محل اتصال جلوگیری شود.</li>
+      <li>در کانال‌های خاکی، پایداری دیواره‌ها و فرسایش بستر بررسی شود.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. معیارها و اسناد تخنیکی</h2>
+
+    <p>
+      طراحی کانال باید مطابق نقشه‌های منظورشده، مشخصات تخنیکی پروژه،
+      بررسی‌های خاک و معیارهای ادارهٔ مسئول انجام شود.
+    </p>
+
+    <ul>
+      <li>نقشه‌های ساختمانی و مقاطع طولی و عرضی کانال؛</li>
+      <li>مشخصات تخنیکی کانکریت و مواد ساختمانی؛</li>
+      <li>معیارهای مربوط به ساختمان‌های آبی که در قرارداد ذکر شده‌اند؛</li>
+      <li>معیارهای ASTM یا سایر معیارهای مورد قبول پروژه، در صورت ارجاع در قرارداد.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۱. محدودیت‌های محاسبه</h2>
+
+    <p>
+      این صفحه برای آموزش محاسبات هندسی و برآورد ابتدایی احجام است.
+      محاسبهٔ ظرفیت انتقال آب، سرعت جریان، افت انرژی، شیب هیدرولیکی،
+      ارتفاع آب، فرسایش، پایداری دیواره‌ها و طراحی سازه‌ای کانال نیازمند
+      بررسی‌های تخصصی و محاسبات انجنیری جداگانه است.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+</body>
+</html>

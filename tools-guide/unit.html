@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>آموزش تبدیل واحدها | دانشنامه انجنیری ساختمانی افغانستان</title>
+
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 35px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-header {
+      background: #102D50;
+      color: white;
+      padding: 28px;
+      border-radius: 12px;
+      margin-bottom: 25px;
+    }
+
+    .guide-header h1 {
+      color: white;
+      margin-top: 0;
+    }
+
+    .guide-section {
+      background: white;
+      padding: 24px;
+      margin-bottom: 22px;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      border-bottom: 2px solid #078DAD;
+      padding-bottom: 8px;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #eef6fa;
+      border-right: 4px solid #078DAD;
+      padding: 15px;
+      margin: 18px 0;
+      border-radius: 8px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #102D50;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #d8e0e7;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-table tr:nth-child(even) {
+      background: #f3f6f8;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+
+    .guide-example {
+      background: #f0f7f4;
+      border-right: 4px solid #27845b;
+      padding: 16px;
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+
+    .guide-diagram {
+      background: #f7f9fb;
+      padding: 15px;
+      margin: 20px auto;
+      text-align: center;
+      border-radius: 10px;
+      max-width: 620px;
+    }
+
+    .guide-diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #078DAD;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+
+    .guide-back:hover {
+      background: #102D50;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 10px;
+      }
+
+      .guide-section {
+        padding: 15px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <header class="guide-header">
+    <h1>آموزش تبدیل واحدهای اندازه‌گیری</h1>
+    <p>
+      اصول، ضرایب و روش تبدیل واحدهای مختلف در محاسبات انجنیری ساختمانی.
+    </p>
+    <p>دانشنامه انجنیری ساختمانی افغانستان | AfghanCivil</p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. مقدمه</h2>
+
+    <p>
+      در انجنیری ساختمانی، اندازه‌گیری‌ها با واحدهای مختلف انجام می‌شوند.
+      طول، عرض، ارتفاع، مساحت، حجم، وزن و ظرفیت ممکن است در نقشه‌ها،
+      مشخصات تخنیکی و اسناد پروژه با واحدهای متفاوت درج شده باشند.
+    </p>
+
+    <p>
+      تبدیل درست واحدها برای محاسبهٔ احجام کار، مقدار مواد ساختمانی،
+      تهیهٔ بل احجام کار و بررسی نقشه‌ها اهمیت اساسی دارد.
+    </p>
+
+    <div class="guide-note">
+      <strong>اصل اساسی:</strong>
+      پیش از انجام هر محاسبه، واحدهای اندازه‌گیری را بررسی کنید.
+      ابعادی که در یک فرمول استفاده می‌شوند باید با واحدهای مناسب
+      و سازگار باشند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. تبدیل واحدهای طول</h2>
+
+    <p>
+      واحدهای معمول طول در کارهای ساختمانی عبارت‌اند از میلی‌متر،
+      سانتی‌متر، متر و کیلومتر.
+    </p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>واحد</th>
+          <th>معادل به متر</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>۱ میلی‌متر (mm)</td><td>۰٫۰۰۱ متر</td></tr>
+        <tr><td>۱ سانتی‌متر (cm)</td><td>۰٫۰۱ متر</td></tr>
+        <tr><td>۱ متر (m)</td><td>۱ متر</td></tr>
+        <tr><td>۱ کیلومتر (km)</td><td>۱۰۰۰ متر</td></tr>
+      </tbody>
+    </table>
+
+    <div class="formula">
+      m = mm ÷ 1000
+    </div>
+
+    <div class="formula">
+      m = cm ÷ 100
+    </div>
+
+    <div class="formula">
+      km = m ÷ 1000
+    </div>
+
+    <div class="guide-example">
+      <strong>مثال:</strong>
+      اگر طول یک سیخ گول ۱۲٬۰۰۰ میلی‌متر باشد:
+
+      <div class="formula">
+        12000 ÷ 1000 = 12 m
+      </div>
+
+      بنابراین طول سیخ گول برابر با ۱۲ متر است.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. تبدیل واحدهای مساحت</h2>
+
+    <p>
+      مساحت از ضرب دو بُعد طولی به دست می‌آید؛ به همین دلیل،
+      ضریب تبدیل واحد مساحت برابر مربع ضریب تبدیل طول است.
+    </p>
+
+    <div class="formula">
+      1 m² = 10,000 cm²
+    </div>
+
+    <div class="formula">
+      1 m² = 1,000,000 mm²
+    </div>
+
+    <div class="formula">
+      1 hectare = 10,000 m²
+    </div>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>واحد</th>
+          <th>معادل به متر مربع</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>۱ سانتی‌متر مربع</td><td>۰٫۰۰۰۱ m²</td></tr>
+        <tr><td>۱ دسی‌متر مربع</td><td>۰٫۰۱ m²</td></tr>
+        <tr><td>۱ متر مربع</td><td>۱ m²</td></tr>
+        <tr><td>۱ هکتار</td><td>۱۰٬۰۰۰ m²</td></tr>
+      </tbody>
+    </table>
+
+    <div class="guide-example">
+      <strong>مثال:</strong>
+      مساحت یک سطح ۲۵۰٬۰۰۰ سانتی‌متر مربع است.
+      تبدیل آن به متر مربع:
+
+      <div class="formula">
+        250000 ÷ 10000 = 25 m²
+      </div>
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. تبدیل واحدهای حجم</h2>
+
+    <p>
+      حجم از ضرب سه بُعد طولی به دست می‌آید. بنابراین ضریب تبدیل
+      حجم، مکعب ضریب تبدیل طول است.
+    </p>
+
+    <div class="formula">
+      1 m³ = 1,000,000 cm³
+    </div>
+
+    <div class="formula">
+      1 m³ = 1,000,000,000 mm³
+    </div>
+
+    <div class="formula">
+      1 m³ = 1000 litres
+    </div>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>واحد</th>
+          <th>معادل</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>۱ متر مکعب</td><td>۱۰۰۰ لیتر</td></tr>
+        <tr><td>۱ لیتر</td><td>۰٫۰۰۱ متر مکعب</td></tr>
+        <tr><td>۱ سانتی‌متر مکعب</td><td>۰٫۰۰۰۰۰۱ متر مکعب</td></tr>
+        <tr><td>۱ میلی‌متر مکعب</td><td>۰٫۰۰۰۰۰۰۰۰۱ متر مکعب</td></tr>
+      </tbody>
+    </table>
+
+    <div class="guide-diagram">
+      <h3>نمایش حجم یک مکعب</h3>
+
+      <svg viewBox="0 0 520 280" role="img"
+           aria-label="مکعب سه بعدی برای تشریح واحد حجم">
+
+        <polygon points="130,75 300,75 390,130 220,130"
+                 fill="#c5e5f0" stroke="#078DAD" stroke-width="3"/>
+
+        <polygon points="130,75 220,130 220,245 130,190"
+                 fill="#a6d2e2" stroke="#078DAD" stroke-width="3"/>
+
+        <polygon points="220,130 390,130 390,245 220,245"
+                 fill="#dceef5" stroke="#078DAD" stroke-width="3"/>
+
+        <text x="260" y="185" text-anchor="middle"
+              font-size="20" fill="#102D50">V = L × W × H</text>
+
+        <text x="260" y="270" text-anchor="middle"
+              font-size="16" fill="#102D50">حجم بر اساس سه بُعد طولی</text>
+      </svg>
+    </div>
+
+    <div class="guide-example">
+      <strong>مثال:</strong>
+      حجم یک تانکر ۲٫۵ متر مکعب است. ظرفیت آن به لیتر:
+
+      <div class="formula">
+        2.5 × 1000 = 2500 litres
+      </div>
+
+      ظرفیت تانکر ۲۵۰۰ لیتر است.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. تبدیل واحدهای وزن و کتله</h2>
+
+    <p>
+      در کارهای ساختمانی برای اندازه‌گیری کتلهٔ مواد، از کیلوگرام
+      و تُن متریک استفاده می‌شود.
+    </p>
+
+    <div class="formula">
+      1 tonne = 1000 kg
+    </div>
+
+    <div class="formula">
+      kg = tonne × 1000
+    </div>
+
+    <div class="formula">
+      tonne = kg ÷ 1000
+    </div>
+
+    <div class="guide-example">
+      <strong>مثال:</strong>
+      اگر مقدار سیخ گول مورد نیاز ۳۵۰۰ کیلوگرام باشد:
+
+      <div class="formula">
+        3500 ÷ 1000 = 3.5 tonnes
+      </div>
+
+      مقدار سیخ گول برابر با ۳٫۵ تُن متریک است.
+    </div>
+
+    <div class="guide-note">
+      <strong>توجه:</strong>
+      کیلوگرام و تُن واحد کتله‌اند، نه نیرو. در محاسبات بارهای
+      ساختمانی باید تفاوت میان کتله و وزن (نیرو) رعایت شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. تبدیل واحدهای فشار و نیرو</h2>
+
+    <p>
+      در محاسبات ساختمانی و سازه‌ای، واحدهای نیرو و فشار نیز اهمیت دارند.
+    </p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>واحد</th>
+          <th>معادل</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>۱ کیلونیوتن (kN)</td><td>۱۰۰۰ نیوتن (N)</td></tr>
+        <tr><td>۱ مگاپاسکال (MPa)</td><td>۱۰۰۰ کیلوپاسکال (kPa)</td></tr>
+        <tr><td>۱ پاسکال (Pa)</td><td>۱ نیوتن بر متر مربع</td></tr>
+        <tr><td>۱ مگاپاسکال (MPa)</td><td>۱ نیوتن بر میلی‌متر مربع (N/mm²)</td></tr>
+      </tbody>
+    </table>
+
+    <div class="guide-example">
+      <strong>مثال:</strong>
+      اگر مقاومت فشاری کانکریت ۲۵ مگاپاسکال باشد:
+
+      <div class="formula">
+        25 MPa = 25 N/mm²
+      </div>
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. روش عمومی تبدیل واحدها</h2>
+
+    <p>
+      برای تبدیل یک مقدار از واحد مبدأ به واحد مقصد، ابتدا ضریب
+      تبدیل مناسب را تعیین کنید.
+    </p>
+
+    <div class="formula">
+      مقدار جدید = مقدار اصلی × ضریب تبدیل
+    </div>
+
+    <p>مراحل انجام تبدیل:</p>
+
+    <ol>
+      <li>واحد اصلی را مشخص کنید.</li>
+      <li>واحد مورد نیاز را تعیین نمایید.</li>
+      <li>ضریب تبدیل درست را پیدا کنید.</li>
+      <li>مقدار را در ضریب تبدیل ضرب یا تقسیم کنید.</li>
+      <li>واحد جواب را دوباره بررسی نمایید.</li>
+    </ol>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. اشتباهات معمول در تبدیل واحدها</h2>
+
+    <ul>
+      <li>
+        استفاده از ضریب تبدیل طول برای مساحت یا حجم.
+      </li>
+      <li>
+        فراموش کردن مربع یا مکعب کردن ضریب تبدیل.
+      </li>
+      <li>
+        مخلوط کردن متر و میلی‌متر در یک فرمول.
+      </li>
+      <li>
+        اشتباه گرفتن کیلوگرام با کیلونیوتن.
+      </li>
+      <li>
+        ثبت جواب بدون ذکر واحد اندازه‌گیری.
+      </li>
+      <li>
+        گرد کردن اعداد در مراحل ابتدایی محاسبه.
+      </li>
+    </ul>
+
+    <div class="guide-note">
+      برای کاهش اشتباه، بهتر است تبدیل واحدها را پیش از آغاز
+      محاسبه انجام دهید و واحد نهایی را در جواب بنویسید.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. کاربرد تبدیل واحدها در پروژه‌های ساختمانی</h2>
+
+    <ul>
+      <li>تبدیل ابعاد نقشه از میلی‌متر به متر.</li>
+      <li>محاسبهٔ حجم کانکریت به متر مکعب.</li>
+      <li>تبدیل ظرفیت تانکر از متر مکعب به لیتر.</li>
+      <li>تبدیل وزن سیخ گول از کیلوگرام به تُن.</li>
+      <li>بررسی مقاومت کانکریت و فشار خاک.</li>
+      <li>تهیهٔ بل احجام کار و برآورد مقدار مواد.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. اسناد و مراجع تخنیکی</h2>
+
+    <p>
+      در پروژه‌های ساختمانی، واحدهای اندازه‌گیری باید مطابق
+      نقشه‌ها، مشخصات تخنیکی و اسناد قرارداد استفاده شوند.
+      سیستم بین‌المللی واحدها (SI) مرجع عمومی برای تعریف واحدهای
+      اندازه‌گیری است.
+    </p>
+
+    <p>
+      در صورت وجود دستور مشخص در اسناد پروژه، همان دستور باید
+      رعایت گردد؛ به‌خصوص در محاسبات سازه‌ای، بارگذاری و آزمایش مواد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۱. محدودیت محاسبه</h2>
+
+    <p>
+      تبدیل واحد به‌تنهایی صحت یک محاسبهٔ انجنیری را تضمین نمی‌کند.
+      درست بودن مقدار ابتدایی، انتخاب ضریب تبدیل و سازگاری واحدها
+      نیز باید بررسی شود.
+    </p>
+
+    <p>
+      نتایج محاسبات باید با نقشه‌های تأییدشده، مشخصات تخنیکی
+      و نظر انجنییر مسئول مطابقت داشته باشند.
+    </p>
+
+    <a class="guide-back" href="../tools.html">
+      بازگشت به ابزارهای محاسباتی
+    </a>
+  </section>
+
+</main>
+
+</body>
+</html>

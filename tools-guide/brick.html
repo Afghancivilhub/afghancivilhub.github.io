@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبه تعداد خشت مورد نیاز برای دیوار، همراه با فرمول‌ها، مثال و نکات اجرایی.">
+  <title>آموزش محاسبه تعداد خشت | AfghanCivil</title>
+
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      padding: 15px;
+      margin: 15px 0;
+      font-size: 1.15rem;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      background: #f8fafc;
+      border: 1px solid #e1e7ed;
+      border-radius: 10px;
+      padding: 12px;
+      margin: 18px 0;
+      text-align: center;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      max-width: 650px;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+    .guide-back:hover {
+      background: #078DAD;
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">
+    ← بازگشت به ابزارهای محاسباتی
+  </a>
+
+  <header class="guide-section">
+    <h1>آموزش محاسبهٔ تعداد خشت در دیوار</h1>
+    <p>
+      در ساختمان‌سازی، پیش از آغاز خشت‌کاری باید تعداد خشت مورد نیاز
+      برای دیوارها برآورد گردد. این محاسبه در تهیهٔ مواد ساختمانی،
+      ترتیب بل احجام و کنترول مصارف پروژه اهمیت دارد.
+    </p>
+    <p>
+      در این درس، روش محاسبهٔ تعداد خشت بر اساس مساحت خالص دیوار،
+      اندازهٔ روی خشت و ضخامت بند مساله تشریح شده است.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. اجزای مؤثر در محاسبه</h2>
+
+    <ul>
+      <li><strong>طول دیوار:</strong> فاصلهٔ افقی دیوار بر حسب متر.</li>
+      <li><strong>ارتفاع دیوار:</strong> فاصلهٔ عمودی از ته تا سر دیوار.</li>
+      <li><strong>اندازهٔ روی خشت:</strong> طول و ارتفاع سطح خشت که در نمای دیوار دیده می‌شود.</li>
+      <li><strong>بند مساله:</strong> فاصلهٔ میان خشت‌ها که با مساله پر می‌شود.</li>
+      <li><strong>بازشوها:</strong> دروازه‌ها، کلکین‌ها و سایر قسمت‌های خالی دیوار.</li>
+    </ul>
+
+    <div class="guide-note">
+      اندازهٔ خشت در ساحات مختلف و مطابق نوع تولید فرق می‌کند.
+      بنابراین، برای محاسبه باید اندازهٔ واقعی خشت مورد استفاده در پروژه
+      اندازه‌گیری شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبهٔ مساحت خالص دیوار</h2>
+
+    ابتدا مساحت عمومی دیوار محاسبه می‌شود. سپس مساحت دروازه‌ها،
+    کلکین‌ها و سایر بازشوها از آن تفریق می‌گردد.
+
+    <div class="formula">
+      A = L × H
+    </div>
+
+    <div class="formula">
+      A<sub>net</sub> = A - ΣA<sub>openings</sub>
+    </div>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>علامت</th>
+          <th>تشریح</th>
+          <th>واحد</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>L</td>
+          <td>طول دیوار</td>
+          <td>متر</td>
+        </tr>
+        <tr>
+          <td>H</td>
+          <td>ارتفاع دیوار</td>
+          <td>متر</td>
+        </tr>
+        <tr>
+          <td>A</td>
+          <td>مساحت عمومی دیوار</td>
+          <td>متر مربع</td>
+        </tr>
+        <tr>
+          <td>A<sub>net</sub></td>
+          <td>مساحت خالص دیوار</td>
+          <td>متر مربع</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ مساحت روی خشت با بند مساله</h2>
+
+    برای محاسبهٔ تعداد خشت، تنها اندازهٔ خود خشت کافی نیست.
+    ضخامت بندهای مساله نیز باید در نظر گرفته شود.
+
+    <div class="formula">
+      A<sub>module</sub> = (b + j<sub>v</sub>) × (h + j<sub>h</sub>)
+    </div>
+
+    در این رابطه:
+
+    <ul>
+      <li><strong>b:</strong> طول روی خشت، به متر.</li>
+      <li><strong>h:</strong> ارتفاع روی خشت، به متر.</li>
+      <li><strong>j<sub>v</sub>:</strong> ضخامت بند عمودی مساله، به متر.</li>
+      <li><strong>j<sub>h</sub>:</strong> ضخامت بند افقی مساله، به متر.</li>
+    </ul>
+
+    <div class="guide-note">
+      منظور از مساحت واحد خشت در این فرمول، مساحت یک خشت همراه با
+      سهم بندهای مساله در یک ردیف خشت‌کاری است.
+    </div>
+
+    <div class="guide-diagram">
+      <h3>نمای سادهٔ خشت‌کاری با بندهای مساله</h3>
+
+      <svg viewBox="0 0 620 300" role="img"
+           aria-label="شکل دو ردیف خشت با بندهای افقی و عمودی">
+
+        <rect x="35" y="45" width="550" height="190"
+              fill="#e8edf1" stroke="#7c8b98" stroke-width="2"/>
+
+        <!-- ردیف اول -->
+        <rect x="38" y="48" width="178" height="87"
+              fill="#c98c61" stroke="#805334" stroke-width="2"/>
+        <rect x="219" y="48" width="178" height="87"
+              fill="#c98c61" stroke="#805334" stroke-width="2"/>
+        <rect x="400" y="48" width="182" height="87"
+              fill="#c98c61" stroke="#805334" stroke-width="2"/>
+
+        <!-- ردیف دوم -->
+        <rect x="38" y="145" width="88" height="87"
+              fill="#c98c61" stroke="#805334" stroke-width="2"/>
+        <rect x="129" y="145" width="178" height="87"
+              fill="#c98c61" stroke="#805334" stroke-width="2"/>
+        <rect x="310" y="145" width="178" height="87"
+              fill="#c98c61" stroke="#805334" stroke-width="2"/>
+        <rect x="491" y="145" width="91" height="87"
+              fill="#c98c61" stroke="#805334" stroke-width="2"/>
+
+        <g fill="#ffffff" font-size="15" text-anchor="middle">
+          <text x="127" y="98">خشت</text>
+          <text x="308" y="98">خشت</text>
+          <text x="491" y="98">خشت</text>
+          <text x="218" y="195">خشت</text>
+          <text x="399" y="195">خشت</text>
+        </g>
+
+        <g fill="#102D50" font-size="13">
+          <text x="310" y="25" text-anchor="middle">بند افقی مساله</text>
+          <text x="310" y="270" text-anchor="middle">
+            بندهای عمودی میان خشت‌ها
+          </text>
+        </g>
+
+        <path d="M310 30 L310 44" stroke="#078DAD"
+              stroke-width="2"/>
+        <path d="M310 252 L310 236" stroke="#078DAD"
+              stroke-width="2"/>
+      </svg>
+
+      <p>
+        <small>
+          شکل تشریحی است؛ ترتیب خشت‌کاری و اندازهٔ بندها باید مطابق
+          نقشه و مشخصات پروژه باشد.
+        </small>
+      </p>
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. فرمول نهایی تعداد خشت</h2>
+
+    پس از محاسبهٔ مساحت خالص دیوار و مساحت واحد خشت با بند مساله،
+    تعداد تقریبی خشت به دست می‌آید.
+
+    <div class="formula">
+      N = A<sub>net</sub> ÷ A<sub>module</sub>
+    </div>
+
+    در این رابطه، N تعداد تقریبی خشت مورد نیاز برای یک روی دیوار
+    یا یک قطعهٔ خشت‌کاری با همان ترتیب خشت‌چینی است.
+
+    <div class="guide-note">
+      این روش برای یک لایهٔ خشت‌کاری بر اساس سطح نمای دیوار است.
+      ضخامت دیوار و تعداد لایه‌ها باید جداگانه مطابق ساختمان واقعی
+      بررسی شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. مثال عملی محاسبه</h2>
+
+    فرض کنید مشخصات یک دیوار چنین باشد:
+
+    <table class="guide-table">
+      <tbody>
+        <tr>
+          <td>طول دیوار</td>
+          <td>۵ متر</td>
+        </tr>
+        <tr>
+          <td>ارتفاع دیوار</td>
+          <td>۳ متر</td>
+        </tr>
+        <tr>
+          <td>اندازهٔ روی خشت</td>
+          <td>۲۰ × ۱۰ سانتی‌متر</td>
+        </tr>
+        <tr>
+          <td>ضخامت بندهای مساله</td>
+          <td>۱ سانتی‌متر</td>
+        </tr>
+        <tr>
+          <td>اندازهٔ بازشو</td>
+          <td>۱ × ۱٫۲ متر</td>
+        </tr>
+      </tbody>
+    </table>
+
+    **گام اول: مساحت عمومی دیوار**
+
+    <div class="formula">
+      A = 5 × 3 = 15 m²
+    </div>
+
+    **گام دوم: مساحت بازشو**
+
+    <div class="formula">
+      A<sub>opening</sub> = 1 × 1.2 = 1.2 m²
+    </div>
+
+    **گام سوم: مساحت خالص دیوار**
+
+    <div class="formula">
+      A<sub>net</sub> = 15 - 1.2 = 13.8 m²
+    </div>
+
+    **گام چهارم: تبدیل اندازه‌ها به متر**
+
+    <div class="formula">
+      b = 0.20 m &nbsp;&nbsp; h = 0.10 m
+    </div>
+
+    <div class="formula">
+      j<sub>v</sub> = 0.01 m &nbsp;&nbsp;
+      j<sub>h</sub> = 0.01 m
+    </div>
+
+    **گام پنجم: مساحت واحد خشت با بند مساله**
+
+    <div class="formula">
+      A<sub>module</sub> = (0.20 + 0.01) × (0.10 + 0.01)
+    </div>
+
+    <div class="formula">
+      A<sub>module</sub> = 0.0231 m²
+    </div>
+
+    **گام ششم: تعداد خشت**
+
+    <div class="formula">
+      N = 13.8 ÷ 0.0231 = 597.4
+    </div>
+
+    بنابراین، تعداد تقریبی خشت برای این دیوار **۵۹۸ دانه** است.
+
+    **گام هفتم: در نظر گرفتن ضایعات نمونه**
+
+    اگر برای این مثال ۵ فیصد خشت اضافی جهت شکستگی و ضایعات در نظر
+    گرفته شود:
+
+    <div class="formula">
+      N<sub>total</sub> = 597.4 × 1.05 = 627.27
+    </div>
+
+    مقدار تهیهٔ خشت با گرد کردن به بالا تقریباً **۶۲۸ دانه** خواهد بود.
+
+    <div class="guide-note">
+      ۵ فیصد صرفاً فرض این مثال است و مقدار ضایعات ثابت یا معیار
+      عمومی برای تمام پروژه‌ها نیست. مقدار واقعی باید بر اساس نوع خشت،
+      کیفیت انتقال و شرایط کار تعیین شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. نکات مهم هنگام خشت‌کاری</h2>
+
+    <ul>
+      <li>اندازهٔ واقعی خشت‌ها را پیش از محاسبه اندازه‌گیری کنید.</li>
+      <li>ضخامت بندهای افقی و عمودی مساله باید مطابق مشخصات پروژه باشد.</li>
+      <li>مساحت دروازه‌ها و کلکین‌ها را از مساحت عمومی دیوار کم کنید.</li>
+      <li>در صورت وجود چندین بازشو، مساحت تمام آن‌ها را جداگانه محاسبه کنید.</li>
+      <li>برای دیوارهای دارای ضخامت متفاوت، تعداد لایه‌های خشت‌کاری را در نظر بگیرید.</li>
+      <li>خشت‌های شکسته و برش‌خورده ممکن است ضایعات را افزایش دهند.</li>
+      <li>ترتیب خشت‌کاری باید با نقشه و مشخصات تخنیکی پروژه مطابقت داشته باشد.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. مراجع و مشخصات تخنیکی</h2>
+
+    برای اجرای معیاری خشت‌کاری، موارد زیر باید بررسی شوند:
+
+    <ul>
+      <li>نقشه‌های معماری و ساختمانی تأییدشدهٔ پروژه.</li>
+      <li>مشخصات تخنیکی خشت و مساله.</li>
+      <li>دستورالعمل‌های نظارت و کنترول کیفیت پروژه.</li>
+      <li>استانداردهای ملی یا بین‌المللی که در اسناد قرارداد پروژه مشخص شده باشند.</li>
+    </ul>
+
+    <p>
+      انتخاب استاندارد باید بر اساس اسناد قرارداد و مقررات قابل تطبیق
+      در محل پروژه صورت گیرد؛ یک اندازه یا ضابطه را نمی‌توان بدون
+      بررسی به تمام پروژه‌ها تعمیم داد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. محدودیت‌های محاسبه</h2>
+
+    <p>
+      محاسبهٔ فوق برای برآورد ابتدایی تعداد خشت بر اساس مساحت نمای دیوار
+      است. این محاسبه به‌تنهایی مقدار دقیق مساله، حجم تمام مواد، ضایعات
+      واقعی یا ظرفیت باربری دیوار را تعیین نمی‌کند.
+    </p>
+
+    <p>
+      در دیوارهای باربر و بخش‌های سازه‌ای، ضخامت دیوار، نوع خشت،
+      مقاومت مواد، شرایط تکیه‌گاهی و بارهای وارده باید توسط انجینر
+      مسئول بررسی و تأیید شود.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    ← بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+</body>
+</html>

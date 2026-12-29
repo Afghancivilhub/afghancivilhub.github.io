@@ -1,0 +1,803 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AfghanCivil Engineering Library: Afghan university textbooks, construction references, reinforced concrete design, road engineering, labour productivity and international engineering handbooks.">
+  <title>Engineering Library | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .library-hero {
+      background: linear-gradient(135deg, #102D50, #17466B);
+      color: white;
+      padding: 35px 25px;
+      border-radius: 14px;
+      margin: 25px 0;
+    }
+    .library-hero h1 { color: white; margin-top: 0; }
+    .library-hero p { color: #edf4fa; line-height: 1.9; }
+    .library-search {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 12px;
+      margin: 25px 0;
+    }
+    .library-search input, .library-search select {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ccd5df;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 15px;
+      background: white;
+    }
+    .library-section { margin: 35px 0; }
+    .library-section h2 {
+      color: #102D50;
+      border-left: 5px solid #078DAD;
+      padding-left: 12px;
+      margin-bottom: 18px;
+    }
+    .library-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .library-card {
+      background: white;
+      border: 1px solid #dce3ea;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 3px 12px rgba(16,45,80,0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .library-card h3 { color: #102D50; margin: 0; font-size: 18px; }
+    .library-card p { line-height: 1.8; margin: 0; color: #455466; font-size: 14px; }
+    .library-meta { color: #64748b; font-size: 13px; line-height: 1.8; }
+    .library-card a {
+      display: inline-block;
+      color: #078DAD;
+      font-weight: 700;
+      text-decoration: none;
+      margin-top: auto;
+      padding-top: 8px;
+    }
+    .library-card a:hover { color: #102D50; text-decoration: underline; }
+    .library-tag {
+      display: inline-block;
+      background: #eaf4f8;
+      color: #17466B;
+      padding: 4px 9px;
+      border-radius: 20px;
+      font-size: 12px;
+      width: fit-content;
+    }
+    .library-notice {
+      background: #f2f5f8;
+      border-left: 4px solid #078DAD;
+      padding: 16px;
+      border-radius: 8px;
+      line-height: 1.9;
+      margin: 20px 0;
+    }
+    #library-count { color: #17466B; font-weight: bold; margin: 10px 0 20px; }
+    #library-empty {
+      display: none;
+      padding: 20px;
+      background: #f2f5f8;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .library-button {
+      display: inline-block;
+      background: #078DAD;
+      color: white !important;
+      padding: 11px 17px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 7px 5px;
+    }
+    .library-button:hover { background: #102D50; }
+    @media (max-width: 650px) {
+      .library-search { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="tools.html">Engineering Calculators</a>
+      <a href="../project-organization/index.html">Project Organization</a>
+      <a href="engineering-library.html">Engineering Library</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+
+      <div class="language-selector">
+        <label for="language-select">Language:</label>
+        <select id="language-select"
+                aria-label="Select language"
+                onchange="if(this.value) window.location.href=this.value;">
+          <option value="../engineering-library.html">دری</option>
+          <option value="engineering-library.html" selected>English</option>
+          <option value="../ar/engineering-library.html">العربية</option>
+        </select>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="library-hero">
+    <h1>AfghanCivil Engineering Library</h1>
+    <p>
+      A reference catalogue of civil engineering textbooks,
+      university publications, technical guides and professional
+      handbooks, with priority given to engineering resources
+      from Afghanistan.
+    </p>
+    <p>
+      This library supports engineering students, lecturers,
+      civil engineers, technicians and construction professionals.
+    </p>
+  </section>
+
+  <div class="library-notice">
+    <strong>Copyright notice:</strong>
+    This page is a catalogue of engineering references.
+    Listing a publication does not mean AfghanCivil owns its
+    copyright or has permission to redistribute it. Public access
+    and downloads are provided only where permitted.
+  </div>
+
+  <section>
+    <h2>Search the Library</h2>
+
+    <div class="library-search">
+      <input type="search"
+             id="library-search-input"
+             placeholder="Search by title, author or subject..."
+             aria-label="Search library">
+
+      <select id="library-category" aria-label="Select category">
+        <option value="all">All categories</option>
+        <option value="university">Afghan Universities</option>
+        <option value="construction">Construction and Materials</option>
+        <option value="concrete">Reinforced Concrete and Structures</option>
+        <option value="management">Project Management</option>
+        <option value="quantity">Quantity Surveying and Labour Productivity</option>
+        <option value="standards">Standards and Building Codes</option>
+        <option value="english">International English References</option>
+      </select>
+    </div>
+
+    <p id="library-count" aria-live="polite"></p>
+  </section>
+
+  <section class="library-section">
+    <h2>1. Afghan Universities and Academic Publications</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">Official University Resource</span>
+        <h3>Kabul Polytechnic University Library</h3>
+        <p>
+          Information about the central library and its academic,
+          scientific and engineering resources.
+        </p>
+        <p class="library-meta">
+          Institution: Kabul Polytechnic University
+        </p>
+        <a href="https://kpu.edu.af/index.php/en/library-kabul-polytechnic-university"
+           target="_blank" rel="noopener">
+          Visit the official library page →
+        </a>
+        <a href="https://sites.google.com/view/kpu-vc-research/digital-library/main-library"
+   target="_blank" rel="noopener">
+  Visit the digital library catalogue →
+</a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">Afghan University Textbook</span>
+        <h3>Building Construction: Principles, Materials and Systems</h3>
+        <p>
+          An educational reference covering building principles,
+          construction materials, building systems and construction methods.
+        </p>
+        <p class="library-meta">
+          Translator: Assist. Prof. Dipl. Eng. Amanullah Faqiri<br>
+          Faculty of Construction, Kabul Polytechnic University<br>
+          First edition: 2017 / 1396
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/10/Building-ConstructionDipl-Eng-Amanullah-Faqiri.pdf"
+           target="_blank" rel="noopener">
+          View the published PDF →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">Academic Reference</span>
+        <h3>Structural Analysis, Volume III</h3>
+        <p>
+          An academic reference covering structural analysis
+          and the behaviour of structural systems.
+        </p>
+        <p class="library-meta">
+          Authors: Hafizullah Wardak and Zarjon Baha<br>
+          Sheikh Zayed University, Faculty of Engineering<br>
+          Publication year: 2021 / 1400
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/11/2021-11-04-Structural-Analysis-Hafiz-wardak-III.pdf"
+           target="_blank" rel="noopener">
+          View the reference →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">Afghan Engineering Reference</span>
+        <h3>Mechanics of Materials, Volumes I and II</h3>
+        <p>
+          Topics include strength of materials, mechanical properties,
+          stress, strain and fundamental structural member analysis.
+        </p>
+        <p class="library-meta">
+          Authors: Hafizullah Wardak and Zarjon Baha
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          Search eCampus Afghanistan →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">University Reference</span>
+        <h3>Building Construction I and II</h3>
+        <p>
+          Educational resources covering building materials,
+          building components, construction methods and details.
+        </p>
+        <p class="library-meta">
+          Author: Assadullah Malakzay
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          Search eCampus Afghanistan →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">Afghan Engineering Catalogue</span>
+        <h3>Engineering Textbooks of Afghanistan</h3>
+        <p>
+          A collection of academic and technical publications
+          for different engineering disciplines in Afghanistan.
+        </p>
+        <a href="https://ecampus-afghanistan.org/engineering/"
+           target="_blank" rel="noopener">
+          Browse engineering resources →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>2. Reinforced Concrete and Structural Engineering</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">Reinforced Concrete</span>
+        <h3>Reinforced Concrete Structure Design, Part I</h3>
+        <p>
+          Principles of reinforced concrete member design
+          and structural engineering calculations.
+        </p>
+        <p class="library-meta">
+          Author: Prof. Dipl. Eng. Ibad-ur-Rahman Momand<br>
+          Faculty of Engineering, Nangarhar University<br>
+          Publication year: 2018
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/10/Reinforced-Conctate-Structure-Design-Eng-Ibad-ur-Rahman-Momand.pdf"
+           target="_blank" rel="noopener">
+          View the book →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">Reinforced Concrete</span>
+        <h3>Reinforced Concrete Structure Design, Volume II</h3>
+        <p>
+          Further study of reinforced concrete structural design
+          and engineering calculations for building members.
+        </p>
+        <p class="library-meta">
+          Author: Ibad-ur-Rahman Momand<br>
+          Publication year: 2021
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/10/Reinforced-Concrete-Structure-Design-II-Eng-Ibad-ur-Rahman-Momand.pdf"
+           target="_blank" rel="noopener">
+          View the book →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">International Reference</span>
+        <h3>Reinforced Concrete: Mechanics and Design</h3>
+        <p>
+          A technical reference for reinforced concrete analysis,
+          member behaviour and structural design.
+        </p>
+        <p class="library-meta">
+          Authors: James K. Wight and James G. MacGregor
+        </p>
+        <a href="https://www.mheducation.com/"
+           target="_blank" rel="noopener">
+          McGraw Hill publisher website →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">International Reference</span>
+        <h3>Design of Reinforced Concrete</h3>
+        <p>
+          An educational reference covering reinforced concrete
+          design, member analysis and reinforcement detailing.
+        </p>
+        <p class="library-meta">
+          Authors: Jack C. McCormac and Russell H. Brown
+        </p>
+        <a href="https://www.wiley.com/"
+           target="_blank" rel="noopener">
+          Wiley publisher website →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">Local Library Collection</span>
+        <p>
+          A specialised reference for reinforced concrete design,
+          structural analysis and the design of concrete members.
+        </p>
+        <p class="library-meta">
+          Authors: Arthur H. Nilson, David Darwin and Charles W. Dolan<br>
+          Edition: Thirteenth<br>
+          Format: PDF in the local AfghanCivil collection
+        </p>
+        <a href="../books/design-concrete-structures-13e.pdf"
+           target="_blank" rel="noopener">
+          Open local PDF →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>3. Construction Materials and Building Technology</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">Construction Materials</span>
+        <h3>Construction Materials Guide</h3>
+        <p>
+          A proposed reference for studying construction materials,
+          their properties, specifications and applications.
+        </p>
+        <p class="library-meta">
+          Attributed author: Mohammad Din Sharifi<br>
+          Publication details: To be verified
+        </p>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">Building Technology</span>
+        <h3>New Methods in Construction</h3>
+        <p>
+          Construction methods and technologies used
+          in modern building projects.
+        </p>
+        <p class="library-meta">
+          Author: Dr. Eng. Mohammad Omar Temori
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          Search eCampus Afghanistan →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">Building Services</span>
+        <h3>Technical Facilities and Equipment of Buildings</h3>
+        <p>
+          Water supply, drainage, heating, ventilation,
+          air conditioning and building technical equipment.
+        </p>
+        <p class="library-meta">
+          Author: Dr. Eng. Mohammad Omar Temori
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          Visit eCampus Afghanistan →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">Geotechnical Engineering</span>
+        <h3>Foundation Engineering</h3>
+        <p>
+          Soil bearing capacity, settlement and fundamental
+          principles for selecting foundation systems.
+        </p>
+        <a href="https://ecampus-afghanistan.org/engineering/"
+           target="_blank" rel="noopener">
+          Search engineering resources →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">Road Engineering</span>
+        <h3>Geometric Design of Highways</h3>
+        <p>
+          Highway alignment, curves, longitudinal and
+          cross slopes and geometric design principles.
+        </p>
+        <a href="https://ecampus-afghanistan.org/engineering/"
+           target="_blank" rel="noopener">
+          Search engineering resources →
+        </a>
+      </article>
+      
+<article class="library-card" data-category="construction">
+  <span class="library-tag">Afghan Engineering Publication</span>
+  <h3>Building Engineering Handbook – Logarkhan Darani</h3>
+  <p>
+    A scanned Afghan engineering reference attributed to
+    Logarkhan Darani. The exact title and publication
+    details should be confirmed from the original book cover.
+  </p>
+  <p class="library-meta">
+    Author: Logarkhan Darani<br>
+    Format: Scanned PDF<br>
+    Bibliographic details: To be verified
+  </p>
+  <a href="../books/logarkhan-darani.pdf"
+     target="_blank" rel="noopener">
+    Open scanned PDF →
+  </a>
+</article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">Afghan Field Experience</span>
+        <h3>Types of Road Pavements and Their Construction Methods</h3>
+        <p>
+          A compiled technical document based on practical
+          road construction experience gathered from field
+          engineers in Afghanistan.
+        </p>
+        <p class="library-meta">
+          Author: Not identified; compiled work<br>
+          Language: Dari<br>
+          Format: Word document
+        </p>
+        <a href="../books/afghanistan-road-pavement-types.docx"
+           target="_blank" rel="noopener">
+          Open local Word document →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>4. Project Organization, Quantity Surveying and Labour Productivity</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="management">
+        <span class="library-tag">Construction Management</span>
+        <h3>Construction Organization and Management</h3>
+        <p>
+          Project organization, site administration,
+          staff responsibilities, resource planning
+          and construction activity coordination.
+        </p>
+        <p class="library-meta">
+          Related to construction engineering studies
+          at Kabul Polytechnic University.
+        </p>
+        <a href="https://kpu.edu.af/"
+           target="_blank" rel="noopener">
+          Kabul Polytechnic University →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="management">
+        <span class="library-tag">Project Management</span>
+        <h3>Construction Project Management</h3>
+        <p>
+          Project planning, scheduling, resource management
+          and construction progress control.
+        </p>
+        <a href="https://www.pmi.org/"
+           target="_blank" rel="noopener">
+          Project Management Institute →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="quantity">
+        <span class="library-tag">Afghan Labour Productivity</span>
+        <h3>Afghanistan Labour Productivity Schedule</h3>
+        <p>
+          A document relating to labour productivity and
+          work output for construction activities.
+        </p>
+        <p class="library-meta">
+          Format: Word document<br>
+          Publication year and issuing authority: To be verified<br>
+          Current legal validity: Not confirmed
+        </p>
+        <a href="../books/layeha-taqat-kar.docx"
+           target="_blank" rel="noopener">
+          Open local Word document →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="quantity">
+        <span class="library-tag">Quantity Surveying</span>
+        <h3>Quantity Surveying and Estimation</h3>
+        <p>
+          Quantity measurement, bills of quantities,
+          cost estimation and construction rate analysis.
+        </p>
+        <a href="https://www.rics.org/"
+           target="_blank" rel="noopener">
+          RICS professional resources →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>5. Standards and Building Codes</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">Afghan National Standards</span>
+        <h3>Afghanistan National Standards</h3>
+        <p>
+          Official information about national standards
+          and technical quality requirements.
+        </p>
+        <a href="https://www.asqa.gov.af/index.php/dr/faq"
+           target="_blank" rel="noopener">
+          Afghanistan National Standards Authority →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">Building Code</span>
+        <h3>Afghanistan Building Code</h3>
+        <p>
+          Information about Afghanistan's building code
+          and its relationship with international references.
+        </p>
+        <a href="https://www.iccsafe.org/products-and-services/global-services/countries/afghanistan/"
+           target="_blank" rel="noopener">
+          Building code information →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">International Standard</span>
+        <h3>ACI 318</h3>
+        <p>
+          Building code requirements for structural concrete
+          and reinforced concrete design.
+        </p>
+        <a href="https://www.concrete.org/"
+           target="_blank" rel="noopener">
+          American Concrete Institute →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">Materials Standards</span>
+        <h3>ASTM Standards</h3>
+        <p>
+          Test methods and specifications for construction
+          materials, including concrete, steel and cement.
+        </p>
+        <a href="https://www.astm.org/"
+           target="_blank" rel="noopener">
+          ASTM International →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>6. International Engineering References</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">Building Construction</span>
+        <h3>Fundamentals of Building Construction</h3>
+        <p>
+          A comprehensive reference covering construction materials,
+          building systems, components and construction methods.
+        </p>
+        <p class="library-meta">
+          Authors: Edward Allen and Joseph Iano
+        </p>
+        <a href="https://www.wiley.com/"
+           target="_blank" rel="noopener">
+          Wiley publisher website →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">Strength of Materials</span>
+        <h3>Mechanics of Materials</h3>
+        <p>
+          Fundamental concepts of stress, strain, bending,
+          torsion and mechanical behaviour of materials.
+        </p>
+        <a href="https://www.mheducation.com/"
+           target="_blank" rel="noopener">
+          McGraw Hill resources →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">Structural Analysis</span>
+        <h3>Structural Analysis</h3>
+        <p>
+          Analysis of trusses, beams, frames and
+          determinate and indeterminate structures.
+        </p>
+        <p class="library-meta">
+          Author: Aslam Kassimali
+        </p>
+        <a href="https://www.cengage.com/"
+           target="_blank" rel="noopener">
+          Cengage publisher website →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">Construction Materials</span>
+        <h3>Materials of Construction</h3>
+        <p>
+          Properties, testing and applications of
+          construction materials in engineering projects.
+        </p>
+        <a href="https://www.pearson.com/"
+           target="_blank" rel="noopener">
+          Pearson publisher website →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">Geotechnical Engineering</span>
+        <h3>Principles of Geotechnical Engineering</h3>
+        <p>
+          Soil properties, permeability, consolidation,
+          shear strength, bearing capacity and foundation settlement.
+        </p>
+        <p class="library-meta">
+          Author: Braja M. Das
+        </p>
+        <a href="https://www.cengage.com/"
+           target="_blank" rel="noopener">
+          Cengage publisher website →
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">Steel Structures</span>
+        <h3>AISC Steel Construction Manual</h3>
+        <p>
+          A reference for steel member design,
+          structural connections, sections and steel buildings.
+        </p>
+        <a href="https://www.aisc.org/"
+           target="_blank" rel="noopener">
+          American Institute of Steel Construction →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-notice">
+    <h2>Expanding the AfghanCivil Library</h2>
+    <p>
+      Further publications from Kabul Polytechnic University,
+      Kabul University, Afghan engineering authors, construction
+      materials references, reinforced concrete design books,
+      labour productivity documents and practical field guides
+      will be added as their bibliographic details and publication
+      permissions are verified.
+    </p>
+    <p>
+      Sources whose publication details or authenticity have not
+      yet been verified will not be presented as confirmed official
+      references.
+    </p>
+  </section>
+
+  <div style="text-align:center; margin:35px 0;">
+    <a class="library-button" href="index.html">Back to Home</a>
+    <a class="library-button" href="tools.html">Engineering Calculators</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AfghanCivil | Technical Knowledge, Practical Experience, Quality Construction</p>
+    <p>Afghanistan's Civil Engineering Knowledge Hub</p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const searchInput = document.getElementById("library-search-input");
+  const categorySelect = document.getElementById("library-category");
+  const cards = Array.from(document.querySelectorAll(".library-card"));
+  const count = document.getElementById("library-count");
+  const emptyMessage = document.getElementById("library-empty");
+
+  function filterLibrary() {
+    const searchText = searchInput.value.trim().toLowerCase();
+    const selectedCategory = categorySelect.value;
+    let visibleCount = 0;
+
+    cards.forEach(function (card) {
+      const text = card.innerText.toLowerCase();
+      const category = card.dataset.category;
+
+      const matchesSearch = text.includes(searchText);
+      const matchesCategory =
+        selectedCategory === "all" || category === selectedCategory;
+
+      const visible = matchesSearch && matchesCategory;
+      card.style.display = visible ? "flex" : "none";
+
+      if (visible) visibleCount++;
+    });
+
+    count.textContent = "Resources displayed: " + visibleCount;
+    emptyMessage.style.display =
+      visibleCount === 0 ? "block" : "none";
+  }
+
+  searchInput.addEventListener("input", filterLibrary);
+  categorySelect.addEventListener("change", filterLibrary);
+  filterLibrary();
+});
+</script>
+
+<div id="library-empty">
+  No resources found. Please change your search term or category.
+</div>
+
+</body>
+</html>

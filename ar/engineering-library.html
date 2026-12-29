@@ -1,0 +1,902 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="المكتبة الهندسية الأفغانية؛ كتب الهندسة المدنية والإنشائية ومراجع الجامعات الأفغانية والخرسانة المسلحة والطرق وإدارة المشاريع.">
+  <title>المكتبة الهندسية الأفغانية | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .library-hero {
+      background: linear-gradient(135deg, #102D50, #17466B);
+      color: #fff;
+      padding: 42px 25px;
+      border-radius: 14px;
+      margin: 25px 0;
+      text-align: center;
+    }
+
+    .library-hero h1 {
+      color: #fff;
+      margin-bottom: 14px;
+    }
+
+    .library-hero p {
+      max-width: 850px;
+      margin: 0 auto;
+      line-height: 2;
+      color: #e8f1f8;
+    }
+
+    .library-intro,
+    .library-policy {
+      line-height: 2;
+      margin: 25px 0;
+    }
+
+    .library-search {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 12px;
+      margin: 25px 0;
+    }
+
+    .library-search input,
+    .library-search select {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ccd5df;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 15px;
+      background: white;
+    }
+
+    .library-section {
+      margin: 35px 0;
+    }
+
+    .library-section h2 {
+      color: #102D50;
+      border-right: 5px solid #078DAD;
+      padding-right: 12px;
+      margin-bottom: 18px;
+    }
+
+    .library-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin: 25px 0;
+    }
+
+    .library-card {
+      background: #fff;
+      border: 1px solid #dce4eb;
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 3px 12px rgba(16,45,80,0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .library-card h3 {
+      color: #102D50;
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .library-card p {
+      line-height: 1.9;
+      margin: 0;
+      color: #465568;
+    }
+
+    .library-meta {
+      color: #64748b;
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .library-card a {
+      display: inline-block;
+      color: #078DAD;
+      font-weight: 700;
+      text-decoration: none;
+      margin-top: auto;
+      padding-top: 8px;
+    }
+
+    .library-card a:hover {
+      color: #102D50;
+      text-decoration: underline;
+    }
+
+    .library-tag {
+      display: inline-block;
+      background: #eaf4f8;
+      color: #17466B;
+      padding: 4px 9px;
+      border-radius: 20px;
+      font-size: 12px;
+      width: fit-content;
+    }
+
+    .library-note {
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      border-radius: 8px;
+      padding: 18px;
+      margin: 25px 0;
+      line-height: 2;
+    }
+
+    #library-count {
+      color: #17466B;
+      font-weight: bold;
+      margin: 10px 0 20px;
+    }
+
+    #library-empty {
+      display: none;
+      padding: 20px;
+      background: #f2f5f8;
+      border-radius: 8px;
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .library-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 25px 0;
+    }
+
+    .library-actions a {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 8px;
+      background: #102D50;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .library-actions a:hover {
+      background: #078DAD;
+    }
+
+    @media (max-width: 650px) {
+      .library-search {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="tools.html">الأدوات الحسابية</a>
+      <a href="../project-organization/index.html">تنظيم المشاريع</a>
+      <a href="engineering-library.html">المكتبة الهندسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">اتصل بنا</a>
+
+      <div class="language-selector">
+        <label for="language-select">اللغة:</label>
+        <select id="language-select"
+                aria-label="اختيار اللغة"
+                onchange="if(this.value) window.location.href=this.value;">
+          <option value="../engineering-library.html">دری</option>
+          <option value="../en/engineering-library.html" lang="en" dir="ltr">English</option>
+          <option value="engineering-library.html" selected>العربية</option>
+        </select>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="library-hero">
+    <h1>المكتبة الهندسية الأفغانية</h1>
+    <p>
+      مكتبة علمية وفنية متخصصة في الهندسة المدنية والإنشائية،
+      تضم المراجع الجامعية والكتب الهندسية والأدلة الفنية
+      والمصادر العملية المرتبطة بمشاريع البناء في أفغانستان.
+    </p>
+    <p>
+      تهدف المكتبة إلى دعم الطلاب والمهندسين والمحاضرين
+      والفنيين من خلال تنظيم مصادر المعرفة الهندسية
+      وتسهيل الوصول إليها.
+    </p>
+  </section>
+
+  <section class="library-note">
+    <strong>حقوق النشر:</strong>
+    هذه الصفحة فهرس للمراجع الهندسية. إن إدراج أي كتاب
+    لا يعني أن AfghanCivil تملك حقوق نشره أو إعادة توزيعه.
+    لا يتم توفير التحميل إلا عندما تسمح حقوق النشر بذلك.
+  </section>
+
+  <section class="library-intro">
+    <h2>عن المكتبة</h2>
+    <p>
+      تركز المكتبة على المصادر العلمية والتعليمية المرتبطة
+      بالجامعات الأفغانية، وخاصة جامعة كابول بوليتكنيك
+      وجامعة كابول والجامعات الهندسية الأخرى.
+    </p>
+    <p>
+      كما تشمل مراجع الخرسانة المسلحة ومواد البناء والطرق
+      والمساحة وحصر الكميات وإدارة المشاريع وتنظيم مواقع العمل
+      والمعايير والمواصفات الفنية والمراجع الهندسية الدولية.
+    </p>
+  </section>
+
+  <section>
+    <h2>البحث في المكتبة</h2>
+
+    <div class="library-search">
+      <input type="search"
+             id="library-search-input"
+             placeholder="ابحث باسم الكتاب أو المؤلف أو الموضوع..."
+             aria-label="البحث في المكتبة">
+
+      <select id="library-category" aria-label="تصنيف المصادر">
+        <option value="all">جميع التصنيفات</option>
+        <option value="university">الجامعات الأفغانية</option>
+        <option value="concrete">الخرسانة المسلحة والمنشآت</option>
+        <option value="construction">البناء ومواد البناء والطرق</option>
+        <option value="management">إدارة وتنظيم المشاريع</option>
+        <option value="quantity">حصر الكميات وإنتاجية العمل</option>
+        <option value="standards">المعايير وأكواد البناء</option>
+        <option value="english">المراجع الهندسية الدولية</option>
+      </select>
+    </div>
+
+    <p id="library-count" aria-live="polite"></p>
+    <div id="library-empty">
+      لم يتم العثور على مصادر. يرجى تغيير كلمة البحث أو التصنيف.
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>1. الجامعات الأفغانية والمنشورات الأكاديمية</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">مورد جامعي رسمي</span>
+        <h3>مكتبة جامعة كابول بوليتكنيك</h3>
+        <p>
+          معلومات عن المكتبة المركزية والموارد العلمية
+          والأكاديمية والهندسية في الجامعة.
+        </p>
+        <p class="library-meta">
+          المؤسسة: جامعة كابول بوليتكنيك
+        </p>
+        <a href="https://kpu.edu.af/index.php/en/library-kabul-polytechnic-university"
+           target="_blank" rel="noopener">
+          زيارة صفحة المكتبة الرسمية ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">كتاب جامعي أفغاني</span>
+        <h3>تشييد المباني: المبادئ والمواد والأنظمة</h3>
+        <p>
+          مرجع تعليمي يتناول مبادئ البناء ومواد التشييد
+          وأنظمة المباني وطرق التنفيذ.
+        </p>
+        <p class="library-meta">
+          المترجم: الأستاذ المساعد المهندس أمان الله فقيري<br>
+          كلية البناء، جامعة كابول بوليتكنيك<br>
+          الطبعة الأولى: 2017 / 1396
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/10/Building-ConstructionDipl-Eng-Amanullah-Faqiri.pdf"
+           target="_blank" rel="noopener">
+          الاطلاع على ملف الكتاب PDF ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">مرجع أكاديمي أفغاني</span>
+        <h3>التحليل الإنشائي – المجلد الثالث</h3>
+        <p>
+          مرجع أكاديمي يتناول التحليل الإنشائي وسلوك
+          الأنظمة والعناصر الإنشائية.
+        </p>
+        <p class="library-meta">
+          المؤلفان: حفيظ الله وردك وزرجون بها<br>
+          كلية الهندسة، جامعة شيخ زايد<br>
+          سنة النشر: 2021 / 1400
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/11/2021-11-04-Structural-Analysis-Hafiz-wardak-III.pdf"
+           target="_blank" rel="noopener">
+          الاطلاع على المرجع ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">مرجع هندسي أفغاني</span>
+        <h3>ميكانيكا المواد – المجلدان الأول والثاني</h3>
+        <p>
+          يتناول مقاومة المواد والخواص الميكانيكية
+          والإجهاد والانفعال وتحليل العناصر الهندسية.
+        </p>
+        <p class="library-meta">
+          المؤلفان: حفيظ الله وردك وزرجون بها
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          البحث في مكتبة eCampus Afghanistan ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">مرجع جامعي</span>
+        <h3>تشييد المباني – الجزء الأول والثاني</h3>
+        <p>
+          مصادر تعليمية حول مواد البناء ومكونات المباني
+          وأساليب التنفيذ والتفاصيل الإنشائية.
+        </p>
+        <p class="library-meta">
+          المؤلف: أسد الله ملکزاي
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          البحث في eCampus Afghanistan ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="university">
+        <span class="library-tag">فهرس هندسي أفغاني</span>
+        <h3>الكتب الهندسية في أفغانستان</h3>
+        <p>
+          فهرس للكتب والمنشورات الأكاديمية والفنية
+          في مختلف التخصصات الهندسية.
+        </p>
+        <a href="https://ecampus-afghanistan.org/engineering/"
+           target="_blank" rel="noopener">
+          تصفح المصادر الهندسية ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>2. الخرسانة المسلحة والهندسة الإنشائية</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">الخرسانة المسلحة</span>
+        <h3>تصميم المنشآت الخرسانية المسلحة – الجزء الأول</h3>
+        <p>
+          مبادئ تصميم العناصر الخرسانية المسلحة
+          والحسابات الأساسية للهندسة الإنشائية.
+        </p>
+        <p class="library-meta">
+          المؤلف: الأستاذ المهندس عباد الرحمن مومند<br>
+          كلية الهندسة، جامعة ننغرهار<br>
+          سنة النشر: 2018
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/10/Reinforced-Conctate-Structure-Design-Eng-Ibad-ur-Rahman-Momand.pdf"
+           target="_blank" rel="noopener">
+          الاطلاع على الكتاب ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">الخرسانة المسلحة</span>
+        <h3>تصميم المنشآت الخرسانية المسلحة – المجلد الثاني</h3>
+        <p>
+          دراسات إضافية في تصميم المنشآت الخرسانية
+          وتحليل العناصر الإنشائية وحساباتها.
+        </p>
+        <p class="library-meta">
+          المؤلف: عباد الرحمن مومند<br>
+          سنة النشر: 2021
+        </p>
+        <a href="https://ecampus-afghanistan.org/wp-content/uploads/2021/10/Reinforced-Concrete-Structure-Design-II-Eng-Ibad-ur-Rahman-Momand.pdf"
+           target="_blank" rel="noopener">
+          الاطلاع على الكتاب ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">مرجع دولي</span>
+        <h3>الخرسانة المسلحة: الميكانيكا والتصميم</h3>
+        <p>
+          مرجع متخصص في تحليل الخرسانة المسلحة
+          وسلوك العناصر الإنشائية وتصميمها.
+        </p>
+        <p class="library-meta">
+          المؤلفان: James K. Wight وJames G. MacGregor
+        </p>
+        <a href="https://www.mheducation.com/"
+           target="_blank" rel="noopener">
+          موقع الناشر McGraw Hill ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">مرجع دولي</span>
+        <h3>تصميم الخرسانة المسلحة</h3>
+        <p>
+          مرجع تعليمي في تصميم الخرسانة المسلحة
+          وتحليل العناصر وتفاصيل حديد التسليح.
+        </p>
+        <p class="library-meta">
+          المؤلفان: Jack C. McCormac وRussell H. Brown
+        </p>
+        <a href="https://www.wiley.com/"
+           target="_blank" rel="noopener">
+          موقع الناشر Wiley ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="concrete">
+        <span class="library-tag">مجموعة المكتبة المحلية</span>
+        <h3>Design of Concrete Structures – الطبعة الثالثة عشرة</h3>
+        <p>
+          مرجع متخصص في تصميم المنشآت الخرسانية
+          وتحليل العناصر الخرسانية المسلحة.
+        </p>
+        <p class="library-meta">
+          المؤلفون: Arthur H. Nilson وDavid Darwin وCharles W. Dolan<br>
+          الطبعة: الثالثة عشرة<br>
+          الصيغة: ملف PDF ضمن مجموعة AfghanCivil المحلية
+        </p>
+        <a href="../books/design-concrete-structures-13e.pdf"
+           target="_blank" rel="noopener">
+          فتح ملف PDF المحلي ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>3. البناء ومواد البناء وتكنولوجيا التشييد والطرق</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">مواد البناء</span>
+        <h3>دليل مواد البناء</h3>
+        <p>
+          مرجع مقترح لدراسة مواد البناء وخصائصها
+          ومواصفاتها واستخداماتها في المشاريع.
+        </p>
+        <p class="library-meta">
+          المؤلف المنسوب إليه: محمد الدين شريفي<br>
+          بيانات النشر: تحتاج إلى التحقق
+        </p>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">تكنولوجيا البناء</span>
+        <h3>الطرق الحديثة في البناء</h3>
+        <p>
+          أساليب التنفيذ والتقنيات المستخدمة
+          في مشاريع البناء الحديثة.
+        </p>
+        <p class="library-meta">
+          المؤلف: الدكتور المهندس محمد عمر تيموري
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          البحث في eCampus Afghanistan ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">الخدمات الفنية للمباني</span>
+        <h3>التجهيزات والمرافق الفنية للمباني</h3>
+        <p>
+          إمدادات المياه والصرف الصحي والتدفئة والتهوية
+          وتكييف الهواء والتجهيزات الفنية للمباني.
+        </p>
+        <p class="library-meta">
+          المؤلف: الدكتور المهندس محمد عمر تيموري
+        </p>
+        <a href="https://ecampus-afghanistan.org/"
+           target="_blank" rel="noopener">
+          زيارة eCampus Afghanistan ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">الهندسة الجيوتقنية</span>
+        <h3>هندسة الأساسات</h3>
+        <p>
+          قدرة تحمل التربة والهبوط والمبادئ الأساسية
+          لاختيار أنواع الأساسات.
+        </p>
+        <a href="https://ecampus-afghanistan.org/engineering/"
+           target="_blank" rel="noopener">
+          البحث في المراجع الهندسية ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">هندسة الطرق</span>
+        <h3>التصميم الهندسي للطرق السريعة</h3>
+        <p>
+          مسار الطريق والمنحنيات والميل الطولي والعرضي
+          ومبادئ التصميم الهندسي للطرق.
+        </p>
+        <a href="https://ecampus-afghanistan.org/engineering/"
+           target="_blank" rel="noopener">
+          البحث في المصادر الهندسية ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">خبرة ميدانية أفغانية</span>
+        <h3>أنواع رصف الطرق وطرق تنفيذها</h3>
+        <p>
+          وثيقة فنية مجمعة اعتماداً على الخبرات العملية
+          لمهندسي المواقع في مشاريع الطرق بأفغانستان.
+        </p>
+        <p class="library-meta">
+          المؤلف: غير محدد؛ عمل تجميعي<br>
+          اللغة: الدارية<br>
+          الصيغة: مستند Word
+        </p>
+        <a href="../books/afghanistan-road-pavement-types.docx"
+           target="_blank" rel="noopener">
+          فتح مستند Word المحلي ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="construction">
+        <span class="library-tag">منشور هندسي أفغاني</span>
+        <h3>دليل مهندسي البناء والمهندسين – لوكرخان دراني</h3>
+        <p>
+          مرجع هندسي أفغاني ممسوح ضوئياً ومنسوب إلى
+          لوكرخان دراني. يجب تأكيد العنوان الكامل
+          وبيانات النشر من غلاف النسخة الأصلية.
+        </p>
+        <p class="library-meta">
+          المؤلف: لوكرخان دراني<br>
+          الصيغة: ملف PDF ممسوح ضوئياً<br>
+          بيانات النشر: تحتاج إلى التحقق
+        </p>
+        <a href="../books/logarkhan-darani.pdf"
+           target="_blank" rel="noopener">
+          فتح ملف PDF المحلي ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>4. إدارة المشاريع وتنظيم العمل وحصر الكميات وإنتاجية العمال</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="management">
+        <span class="library-tag">إدارة الإنشاءات</span>
+        <h3>تنظيم وإدارة مشاريع البناء</h3>
+        <p>
+          تنظيم المشاريع ومسؤوليات العاملين وإدارة الموقع
+          وتخطيط الموارد وتنسيق الأنشطة الإنشائية.
+        </p>
+        <p class="library-meta">
+          مرتبط بالدراسات الهندسية في جامعة كابول بوليتكنيك
+        </p>
+        <a href="https://kpu.edu.af/"
+           target="_blank" rel="noopener">
+          جامعة كابول بوليتكنيك ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="management">
+        <span class="library-tag">إدارة المشاريع</span>
+        <h3>إدارة مشاريع البناء</h3>
+        <p>
+          تخطيط المشاريع والجدولة وإدارة الموارد
+          ومراقبة تقدم الأعمال الإنشائية.
+        </p>
+        <a href="https://www.pmi.org/"
+           target="_blank" rel="noopener">
+          معهد إدارة المشاريع PMI ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="quantity">
+        <span class="library-tag">إنتاجية العمل في أفغانستان</span>
+        <h3>لائحة إنتاجية العمل في أفغانستان</h3>
+        <p>
+          وثيقة تتعلق بإنتاجية العمال ومقادير العمل
+          المنفذ في الأنشطة الإنشائية.
+        </p>
+        <p class="library-meta">
+          الصيغة: مستند Word<br>
+          سنة النشر والجهة المصدرة: تحتاجان إلى التحقق<br>
+          السريان القانوني الحالي: غير مؤكد
+        </p>
+        <a href="../books/layeha-taqat-kar.docx"
+           target="_blank" rel="noopener">
+          فتح مستند Word المحلي ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="quantity">
+        <span class="library-tag">حصر الكميات</span>
+        <h3>حصر الكميات وتقدير التكاليف</h3>
+        <p>
+          قياس الكميات وجداول الكميات وتحليل الأسعار
+          وتقدير تكاليف الأعمال الإنشائية.
+        </p>
+        <a href="https://www.rics.org/"
+           target="_blank" rel="noopener">
+          المصادر المهنية RICS ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>5. المعايير وأكواد البناء والمواصفات الفنية</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">المعايير الوطنية الأفغانية</span>
+        <h3>المعايير الوطنية في أفغانستان</h3>
+        <p>
+          معلومات رسمية عن المعايير الوطنية
+          ومتطلبات الجودة الفنية.
+        </p>
+        <a href="https://www.asqa.gov.af/index.php/dr/faq"
+           target="_blank" rel="noopener">
+          هيئة المعايير الوطنية الأفغانية ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">كود البناء</span>
+        <h3>كود البناء الأفغاني</h3>
+        <p>
+          معلومات عن كود البناء في أفغانستان
+          وعلاقته بالمراجع والمعايير الدولية.
+        </p>
+        <a href="https://www.iccsafe.org/products-and-services/global-services/countries/afghanistan/"
+           target="_blank" rel="noopener">
+          معلومات كود البناء ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">معيار دولي</span>
+        <h3>ACI 318</h3>
+        <p>
+          متطلبات كود تصميم الخرسانة الإنشائية
+          والخرسانة المسلحة.
+        </p>
+        <a href="https://www.concrete.org/"
+           target="_blank" rel="noopener">
+          المعهد الأمريكي للخرسانة ACI ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="standards">
+        <span class="library-tag">معايير المواد</span>
+        <h3>معايير ASTM</h3>
+        <p>
+          طرق الفحص والمواصفات الفنية لمواد البناء،
+          بما في ذلك الخرسانة والحديد والإسمنت.
+        </p>
+        <a href="https://www.astm.org/"
+           target="_blank" rel="noopener">
+          مؤسسة ASTM الدولية ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-section">
+    <h2>6. المراجع الهندسية الدولية</h2>
+
+    <div class="library-grid">
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">تشييد المباني</span>
+        <h3>Fundamentals of Building Construction</h3>
+        <p>
+          مرجع شامل لمواد البناء وأنظمة المباني
+          ومكوناتها وطرق تنفيذ الأعمال الإنشائية.
+        </p>
+        <p class="library-meta">
+          المؤلفان: Edward Allen وJoseph Iano
+        </p>
+        <a href="https://www.wiley.com/"
+           target="_blank" rel="noopener">
+          موقع الناشر Wiley ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">مقاومة المواد</span>
+        <h3>Mechanics of Materials</h3>
+        <p>
+          المفاهيم الأساسية للإجهاد والانفعال
+          والانحناء والالتواء والسلوك الميكانيكي للمواد.
+        </p>
+        <a href="https://www.mheducation.com/"
+           target="_blank" rel="noopener">
+          مراجع McGraw Hill ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">التحليل الإنشائي</span>
+        <h3>Structural Analysis</h3>
+        <p>
+          تحليل الجمالونات والجسور والإطارات
+          والمنشآت المحددة وغير المحددة استاتيكياً.
+        </p>
+        <p class="library-meta">
+          المؤلف: Aslam Kassimali
+        </p>
+        <a href="https://www.cengage.com/"
+           target="_blank" rel="noopener">
+          موقع الناشر Cengage ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">مواد البناء</span>
+        <h3>Materials of Construction</h3>
+        <p>
+          خصائص مواد البناء وفحوصاتها
+          وتطبيقاتها في المشاريع الهندسية.
+        </p>
+        <a href="https://www.pearson.com/"
+           target="_blank" rel="noopener">
+          موقع الناشر Pearson ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">الهندسة الجيوتقنية</span>
+        <h3>Principles of Geotechnical Engineering</h3>
+        <p>
+          خصائص التربة والنفاذية والانضغاط
+          ومقاومة القص وقدرة التحمل وهبوط الأساسات.
+        </p>
+        <p class="library-meta">
+          المؤلف: Braja M. Das
+        </p>
+        <a href="https://www.cengage.com/"
+           target="_blank" rel="noopener">
+          موقع الناشر Cengage ←
+        </a>
+      </article>
+
+      <article class="library-card" data-category="english">
+        <span class="library-tag">المنشآت الفولاذية</span>
+        <h3>AISC Steel Construction Manual</h3>
+        <p>
+          مرجع لتصميم العناصر الفولاذية والوصلات
+          والمقاطع والمنشآت الفولاذية.
+        </p>
+        <a href="https://www.aisc.org/"
+           target="_blank" rel="noopener">
+          المعهد الأمريكي للإنشاءات الفولاذية ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="library-note">
+    <h2>تطوير المكتبة الهندسية الأفغانية</h2>
+    <p>
+      ستتم إضافة المزيد من الكتب والمنشورات الصادرة عن
+      جامعة كابول بوليتكنيك وجامعة كابول والجامعات الأفغانية
+      الأخرى، إضافة إلى مراجع مواد البناء والخرسانة المسلحة
+      والطرق وإدارة المشاريع وإنتاجية العمل.
+    </p>
+    <p>
+      لا تُعرض المصادر التي لم يتم التحقق من بيانات نشرها
+      أو أصالتها على أنها مراجع رسمية مؤكدة.
+      كما يجب التحقق من صلاحية اللوائح والمعايير قبل
+      استخدامها في الحسابات أو التنفيذ.
+    </p>
+  </section>
+
+  <section class="library-policy">
+    <h2>سياسة اختيار المصادر ونشرها</h2>
+    <ul>
+      <li>مراجعة المصداقية العلمية والفنية للمصدر قدر الإمكان.</li>
+      <li>ذكر اسم المؤلف والناشر وسنة النشر والجهة المصدرة عند توفرها.</li>
+      <li>توضيح ما إذا كانت المعايير قديمة أو استُبدلت بإصدارات أحدث.</li>
+      <li>عدم تقديم القيم والجداول غير الموثقة على أنها معايير أفغانية رسمية.</li>
+      <li>احترام حقوق النشر وأذونات إعادة التوزيع.</li>
+      <li>عند عدم السماح بإعادة نشر المصدر، يُعرض رابطه إلى الجهة الأصلية فقط.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>التواصل مع المكتبة</h2>
+    <p>
+      يمكن للمحاضرين والمهندسين والطلاب والمؤسسات التعليمية
+      اقتراح الكتب والمراجع العلمية والفنية لمراجعتها
+      وإمكانية إضافتها إلى المكتبة.
+    </p>
+
+    <div class="library-actions">
+      <a href="contact.html">التواصل مع AfghanCivil</a>
+      <a href="index.html">العودة إلى الصفحة الرئيسية</a>
+      <a href="tools.html">الأدوات الحسابية الهندسية</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AfghanCivil | الموسوعة الأفغانية للهندسة المدنية والإنشائية</p>
+    <p>المعرفة الفنية، الخبرة العملية، البناء وفق المعايير</p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const searchInput = document.getElementById("library-search-input");
+  const categorySelect = document.getElementById("library-category");
+  const cards = Array.from(document.querySelectorAll(".library-card"));
+  const count = document.getElementById("library-count");
+  const emptyMessage = document.getElementById("library-empty");
+
+  function filterLibrary() {
+    const searchText = searchInput.value.trim().toLowerCase();
+    const selectedCategory = categorySelect.value;
+    let visibleCount = 0;
+
+    cards.forEach(function (card) {
+      const text = card.innerText.toLowerCase();
+      const category = card.dataset.category;
+
+      const matchesSearch = text.includes(searchText);
+      const matchesCategory =
+        selectedCategory === "all" || category === selectedCategory;
+
+      const visible = matchesSearch && matchesCategory;
+      card.style.display = visible ? "flex" : "none";
+
+      if (visible) {
+        visibleCount++;
+      }
+    });
+
+    count.textContent = "عدد المصادر المعروضة: " + visibleCount;
+    emptyMessage.style.display =
+      visibleCount === 0 ? "block" : "none";
+  }
+
+  searchInput.addEventListener("input", filterLibrary);
+  categorySelect.addEventListener("change", filterLibrary);
+
+  filterLibrary();
+});
+</script>
+
+</body>
+</html>

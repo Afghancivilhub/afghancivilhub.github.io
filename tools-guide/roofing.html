@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبه مساحت سقف شیب‌دار، طول شیب، تعداد ورق‌های پوششی و مقدار مواد مورد نیاز در ساختمان.">
+  <title>تشریحات محاسبه پوشش سقف | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 1.9;
+    }
+    .guide-section {
+      background: #fff;
+      padding: 22px;
+      margin: 20px 0;
+      border-radius: 12px;
+      box-shadow: 0 2px 9px rgba(0,0,0,.07);
+    }
+    .guide-section h2 {
+      color: #102D50;
+      border-bottom: 2px solid #078DAD;
+      padding-bottom: 8px;
+    }
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #F2F5F8;
+      padding: 14px;
+      margin: 12px 0;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 1.08rem;
+      overflow-x: auto;
+    }
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #d8e0e8;
+      padding: 10px;
+      text-align: center;
+    }
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+    .guide-diagram {
+      text-align: center;
+      margin: 18px auto;
+      max-width: 650px;
+    }
+    .guide-diagram svg {
+      width: 100%;
+      height: auto;
+    }
+    .guide-note {
+      background: #fff6df;
+      border-right: 4px solid #D5A33B;
+      padding: 13px;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin: 15px 0;
+    }
+    .guide-image {
+      display: block;
+      width: 100%;
+      max-width: 620px;
+      height: auto;
+      margin: 18px auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <h1>دانشنامه انجنیری ساختمانی افغانستان</h1>
+    <p>مرکز آموزش و تشریحات محاسباتی</p>
+  </div>
+</header>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+
+  <h1>۲۶. تشریحات محاسبهٔ پوشش سقف</h1>
+
+  <p>
+    محاسبهٔ پوشش سقف یکی از مراحل مهم برآورد مواد ساختمانی است.
+    در این محاسبه، مساحت واقعی سقف، طول شیب، تعداد ورق‌های پوششی،
+    مقدار کاشی یا سایر مواد و ضایعات احتمالی تعیین می‌گردد.
+  </p>
+
+  <div class="guide-section">
+    <h2>۱. شناخت شکل سقف</h2>
+
+    <p>
+      سقف ساختمان می‌تواند مسطح، یک‌شیبه یا دوشیبه باشد.
+      در سقف‌های شیب‌دار، مساحت سطح پوشش با مساحت افقی پلان
+      یکسان نیست؛ زیرا سطح سقف به دلیل شیب، طول بیشتری دارد.
+    </p>
+
+    <img
+      class="guide-image"
+      src="../assets/roofing-guide-photo.png"
+      alt="نمونه پوشش ورق فلزی سقف شیب‌دار"
+      loading="lazy"
+    >
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 650 300" role="img" aria-label="مقطع یک سقف دوشیبه">
+        <line x1="90" y1="235" x2="560" y2="235"
+              stroke="#102D50" stroke-width="3"/>
+        <path d="M115 225 L325 65 L535 225"
+              fill="none" stroke="#078DAD" stroke-width="7"
+              stroke-linejoin="round"/>
+        <line x1="325" y1="65" x2="325" y2="235"
+              stroke="#D5A33B" stroke-width="2"
+              stroke-dasharray="7 5"/>
+        <line x1="325" y1="235" x2="115" y2="235"
+              stroke="#D5A33B" stroke-width="2"
+              stroke-dasharray="5 5"/>
+        <text x="325" y="45" text-anchor="middle"
+              font-size="17" fill="#102D50">خط‌الرأس سقف</text>
+        <text x="210" y="135" text-anchor="middle"
+              font-size="16" fill="#078DAD">سطح شیب‌دار</text>
+        <text x="210" y="260" text-anchor="middle"
+              font-size="15" fill="#102D50">دهانهٔ افقی</text>
+        <text x="342" y="155" font-size="15" fill="#D5A33B">ارتفاع</text>
+        <text x="325" y="285" text-anchor="middle"
+              font-size="14" fill="#555">مقطع نمونهٔ سقف دوشیبه</text>
+      </svg>
+    </div>
+
+    <p>
+      در سقف دوشیبه، دو سطح پوششی از دو طرف به خط‌الرأس
+      سقف می‌رسند. برای محاسبهٔ مساحت، هر سطح جداگانه
+      اندازه‌گیری شده و سپس با هم جمع می‌شوند.
+    </p>
+  </div>
+
+  <div class="guide-section">
+    <h2>۲. محاسبهٔ طول شیب سقف</h2>
+
+    <p>
+      اگر ارتفاع شیب و فاصلهٔ افقی آن معلوم باشد، طول واقعی
+      شیب با استفاده از قضیهٔ فیثاغورس محاسبه می‌شود.
+    </p>
+
+    <div class="formula">
+      Ls = √(H² + R²)
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامت</th>
+        <th>تشریح</th>
+        <th>واحد</th>
+      </tr>
+      <tr>
+        <td>Ls</td>
+        <td>طول واقعی سطح شیب‌دار</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>H</td>
+        <td>ارتفاع شیب سقف</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>R</td>
+        <td>فاصلهٔ افقی از لبه تا خط‌الرأس</td>
+        <td>متر</td>
+      </tr>
+    </table>
+
+    <h3>مثال عددی</h3>
+
+    <p>
+      فرض کنید در یک سقف دوشیبه:
+    </p>
+    <ul>
+      <li>طول خط‌الرأس = ۱۰ متر</li>
+      <li>نیم‌دهانهٔ افقی = ۴ متر</li>
+      <li>ارتفاع شیب = ۱٫۵ متر</li>
+    </ul>
+
+    <div class="formula">
+      Ls = √(4² + 1.5²)
+    </div>
+    <div class="formula">
+      Ls = √18.25 = 4.272 m
+    </div>
+
+    <p>
+      بنابراین طول واقعی هر طرف سقف تقریباً ۴٫۲۷۲ متر است.
+    </p>
+  </div>
+
+  <div class="guide-section">
+    <h2>۳. محاسبهٔ مساحت واقعی سقف دوشیبه</h2>
+
+    <p>
+      مساحت هر طرف سقف از حاصل‌ضرب طول خط‌الرأس در طول
+      واقعی شیب به دست می‌آید.
+    </p>
+
+    <div class="formula">
+      A₁ = L × Ls
+    </div>
+
+    <p>مساحت مجموع دو طرف سقف:</p>
+
+    <div class="formula">
+      At = 2 × L × Ls
+    </div>
+
+    <h3>حل مثال</h3>
+
+    <div class="formula">
+      A₁ = 10 × 4.272 = 42.72 m²
+    </div>
+    <div class="formula">
+      At = 2 × 42.72 = 85.44 m²
+    </div>
+
+    <p>
+      مساحت مجموع پوشش سقف تقریباً ۸۵٫۴۴ متر مربع می‌باشد.
+    </p>
+
+    <div class="guide-note">
+      اگر پیش‌آمدگی سقف در اطراف ساختمان وجود داشته باشد،
+      اندازه‌های مربوط به پیش‌آمدگی نیز باید در طول و عرض
+      سطح پوشش در نظر گرفته شوند.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۴. محاسبهٔ سقف یک‌شیبه</h2>
+
+    <p>
+      در سقف یک‌شیبه نیز ابتدا طول واقعی سطح شیب‌دار محاسبه
+      می‌شود و سپس در طول ساختمان ضرب می‌گردد.
+    </p>
+
+    <div class="formula">
+      Ls = √(H² + R²)
+    </div>
+    <div class="formula">
+      A = L × Ls
+    </div>
+
+    <p>
+      در این فرمول، L طول ساختمان، R فاصلهٔ افقی و H ارتفاع
+      اختلاف دو لبهٔ سقف است.
+    </p>
+  </div>
+
+  <div class="guide-section">
+    <h2>۵. محاسبهٔ تعداد ورق‌های پوششی</h2>
+
+    <p>
+      برای محاسبهٔ تعداد ورق‌ها باید عرض و طول مؤثر پوشش
+      هر ورق معلوم باشد. اندازهٔ مؤثر با اندازهٔ کامل ورق
+      فرق دارد؛ زیرا بخشی از ورق در محل اتصال با ورق دیگر
+      هم‌پوشانی می‌کند.
+    </p>
+
+    <div class="formula">
+      Aeff = Weff × Leff
+    </div>
+    <div class="formula">
+      N = At / Aeff
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامت</th>
+        <th>تشریح</th>
+      </tr>
+      <tr>
+        <td>Weff</td>
+        <td>عرض مؤثر ورق پس از هم‌پوشانی جانبی</td>
+      </tr>
+      <tr>
+        <td>Leff</td>
+        <td>طول مؤثر پوشش ورق پس از هم‌پوشانی انتهایی</td>
+      </tr>
+      <tr>
+        <td>Aeff</td>
+        <td>مساحت مؤثر پوشش یک ورق</td>
+      </tr>
+      <tr>
+        <td>N</td>
+        <td>تعداد نظری ورق‌ها</td>
+      </tr>
+    </table>
+
+    <h3>مثال عددی</h3>
+
+    <p>
+      اگر مساحت سقف ۸۵٫۴۴ متر مربع و عرض مؤثر هر ورق
+      ۰٫۹ متر و طول مؤثر آن ۲ متر باشد:
+    </p>
+
+    <div class="formula">
+      Aeff = 0.9 × 2 = 1.8 m²
+    </div>
+    <div class="formula">
+      N = 85.44 / 1.8 = 47.47
+    </div>
+
+    <p>
+      تعداد نظری ورق‌ها پس از گرد کردن به عدد کامل،
+      ۴۸ ورق می‌شود.
+    </p>
+  </div>
+
+  <div class="guide-section">
+    <h2>۶. محاسبهٔ ضایعات ورق</h2>
+
+    <p>
+      هنگام نصب ورق‌ها ممکن است به دلیل برش، شکل سقف،
+      پیش‌آمدگی‌ها و شکستگی، مقداری ضایعات به وجود آید.
+      برای برآورد ابتدایی می‌توان فیصدی ضایعات را اضافه کرد.
+    </p>
+
+    <div class="formula">
+      Ntotal = N × (1 + W / 100)
+    </div>
+
+    <p>اگر ضایعات فرضی ۵ فیصد باشد:</p>
+
+    <div class="formula">
+      Ntotal = 48 × 1.05 = 50.4
+    </div>
+
+    <p>
+      مقدار تهیهٔ ورق باید به عدد کامل بالاتر گرد شود؛
+      در این مثال ۵۱ ورق لازم است.
+    </p>
+
+    <div class="guide-note">
+      فیصدی ضایعات ثابت و عمومی نیست. مقدار واقعی آن به
+      شکل سقف، اندازهٔ ورق، تعداد برش‌ها و شیوهٔ نصب
+      وابسته می‌باشد.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۷. محاسبهٔ تعداد کاشی سقف</h2>
+
+    <p>
+      اگر پوشش سقف از کاشی ساخته شود، تعداد کاشی‌ها با
+      استفاده از مصرف کاشی در هر متر مربع محاسبه می‌شود.
+    </p>
+
+    <div class="formula">
+      N = At × C
+    </div>
+
+    <p>
+      در این رابطه، C تعداد کاشی مورد نیاز در هر متر مربع
+      مطابق اندازه و شکل کاشی است.
+    </p>
+
+    <p>
+      اگر مصرف کاشی ۱۲ عدد در هر متر مربع و مساحت سقف
+      ۸۵٫۴۴ متر مربع باشد:
+    </p>
+
+    <div class="formula">
+      N = 85.44 × 12 = 1025.28
+    </div>
+
+    <p>
+      تعداد نظری ۱۰۲۶ کاشی است. ضایعات و کاشی‌های اضافی
+      باید جداگانه مطابق نقشهٔ سقف و شیوهٔ نصب در نظر گرفته شود.
+    </p>
+  </div>
+
+  <div class="guide-section">
+    <h2>۸. سایر مواد مورد نیاز سقف</h2>
+
+    <p>
+      در برآورد کامل سقف، تنها ورق یا کاشی محاسبه نمی‌شود.
+      اجزای دیگر نیز باید به صورت جداگانه در جدول احجام
+      و برآورد درج گردند.
+    </p>
+
+    <table class="guide-table">
+      <tr>
+        <th>جزء ساختمانی</th>
+        <th>روش معمول برآورد</th>
+      </tr>
+      <tr>
+        <td>ورق یا کاشی پوششی</td>
+        <td>متر مربع یا تعداد</td>
+      </tr>
+      <tr>
+        <td>تیرک‌های سقف</td>
+        <td>متر طول یا حجم</td>
+      </tr>
+      <tr>
+        <td>خرپا</td>
+        <td>تعداد یا وزن</td>
+      </tr>
+      <tr>
+        <td>پیچ و واشر</td>
+        <td>تعداد</td>
+      </tr>
+      <tr>
+        <td>عایق حرارتی</td>
+        <td>متر مربع</td>
+      </tr>
+      <tr>
+        <td>عایق رطوبتی</td>
+        <td>متر مربع</td>
+      </tr>
+      <tr>
+        <td>آبرو و لولهٔ باران</td>
+        <td>متر طول یا تعداد</td>
+      </tr>
+      <tr>
+        <td>ورق خط‌الرأس و کناره‌ها</td>
+        <td>متر طول</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="guide-section">
+    <h2>۹. نکات مهم انجنیری و اجرایی</h2>
+
+    <ul>
+      <li>
+        در محاسبهٔ سقف شیب‌دار، مساحت واقعی سطح سقف را
+        به جای مساحت افقی پلان استفاده کنید.
+      </li>
+      <li>
+        هم‌پوشانی جانبی و انتهایی ورق‌ها باید مطابق مشخصات
+        تولیدکننده و شرایط اقلیمی تعیین گردد.
+      </li>
+      <li>
+        جهت نصب ورق‌ها، شیب سقف و مسیر تخلیهٔ آب باران
+        باید با هم سازگار باشند.
+      </li>
+      <li>
+        پیش‌آمدگی‌ها، شکستگی‌ها، کناره‌ها و اطراف دودکش
+        یا بازشوها باید جداگانه اندازه‌گیری شوند.
+      </li>
+      <li>
+        فاصلهٔ تیرک‌ها و ظرفیت خرپا باید مطابق محاسبات
+        سازه‌ای و بارهای واردشده تعیین گردد.
+      </li>
+      <li>
+        وزن پوشش، برف، باد و سایر بارهای واردشده باید
+        در طراحی سازهٔ سقف در نظر گرفته شوند.
+      </li>
+      <li>
+        برای سقف فلزی، پیچ‌ها، واشرهای آب‌بندی و اتصالات
+        باید مناسب نوع ورق و سیستم نصب باشند.
+      </li>
+    </ul>
+  </div>
+
+  <div class="guide-section">
+    <h2>۱۰. معیارها و مراجع تخنیکی</h2>
+
+    <p>
+      برای طراحی و اجرای سقف باید از نقشه‌های تأییدشده،
+      مشخصات تخنیکی پروژه و مقررات ساختمانی قابل تطبیق
+      استفاده شود.
+    </p>
+
+    <ul>
+      <li>IBC – International Building Code، در صورت تعیین در پروژه.</li>
+      <li>ASCE 7 – بارهای وارد بر ساختمان، در صورت تعیین در پروژه.</li>
+      <li>مشخصات تخنیکی تولیدکنندهٔ ورق‌ها و سیستم پوشش سقف.</li>
+      <li>نقشه‌های سازه‌ای و معماری تأییدشدهٔ پروژه.</li>
+    </ul>
+
+    <div class="guide-note">
+      هیچ فاصلهٔ تیرک، ضخامت ورق یا اندازهٔ عضو سازه‌ای
+      نباید تنها بر اساس این مثال‌های آموزشی انتخاب شود.
+      طراحی نهایی باید توسط انجنیر مسئول انجام گردد.
+    </div>
+  </div>
+
+  <div class="guide-section">
+    <h2>۱۱. محدودیت‌های محاسبه</h2>
+
+    <p>
+      محاسبات این صفحه برای برآورد ابتدایی مقدار مواد
+      و آموزش روش اندازه‌گیری است. این محاسبات جایگزین
+      طراحی سازه‌ای سقف، بررسی بار باد و برف، محاسبهٔ
+      اتصالات، بررسی آب‌بندی و نقشه‌های اجرایی نمی‌باشد.
+    </p>
+
+    <p>
+      در سقف‌های پیچیده، دارای چندین شیب، شکستگی،
+      نورگیر و بازشو، سطح پوشش باید از روی نقشه‌های
+      دقیق یا مدل هندسی پروژه محاسبه شود.
+    </p>
+  </div>
+
+  <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>دانشنامه انجنیری ساختمانی افغانستان | AfghanCivil</p>
+    <p>دانش فنی، تجربه عملی، ساخت‌وساز معیاری</p>
+  </div>
+</footer>
+
+</body>
+</html>

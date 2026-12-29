@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبه مساحت قالب‌بندی ستون، گادر، سلب و تهداب کانکریتی همراه با فرمول، شکل و مثال عملی.">
+  <title>آموزش محاسبهٔ قالب‌بندی کانکریت | AfghanCivil</title>
+
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      padding: 15px;
+      margin: 15px 0;
+      font-size: 1.12rem;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      background: #f8fafc;
+      border: 1px solid #e1e7ed;
+      border-radius: 10px;
+      padding: 12px;
+      margin: 18px 0;
+      text-align: center;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      max-width: 650px;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+    .guide-back:hover {
+      background: #078DAD;
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">
+    ← بازگشت به ابزارهای محاسباتی
+  </a>
+
+  <header class="guide-section">
+    <h1>آموزش محاسبهٔ مساحت قالب‌بندی کانکریت</h1>
+
+    <p>
+      قالب‌بندی یکی از مراحل مهم اجرای ساختمان‌های کانکریتی است.
+      قالب باید شکل، ابعاد و موقعیت عضو ساختمانی را تا زمان کسب
+      مقاومت کافی کانکریت حفظ کند.
+    </p>
+
+    <p>
+      در این درس، روش محاسبهٔ مساحت سطح تماس قالب با کانکریت تازه
+      برای ستون، گادر، سلب و تهداب تشریح می‌شود.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. مفهوم مساحت قالب‌بندی</h2>
+
+    <p>
+      مساحت قالب‌بندی عبارت از مجموع مساحت سطوحی است که برای نگهداری
+      کانکریت تازه قالب‌بندی می‌شوند. این مقدار معمولاً بر حسب متر مربع
+      محاسبه می‌گردد.
+    </p>
+
+    <p>
+      در محاسبات احجام، باید سطح واقعی تماس قالب با کانکریت در نظر
+      گرفته شود؛ نه تمام سطح ظاهری عضو ساختمانی.
+    </p>
+
+    <div class="guide-diagram">
+      <h3>نمای تشریحی قالب‌بندی یک ستون</h3>
+
+      <svg viewBox="0 0 620 330" role="img"
+           aria-label="ستون کانکریتی با چهار طرف قالب‌بندی">
+
+        <polygon points="190,90 390,90 455,45 255,45"
+                 fill="#dce6ef" stroke="#52677b" stroke-width="2"/>
+        <polygon points="390,90 455,45 455,255 390,300"
+                 fill="#a9bacb" stroke="#52677b" stroke-width="2"/>
+        <polygon points="190,90 390,90 390,300 190,300"
+                 fill="#d2dce5" stroke="#52677b" stroke-width="2"/>
+
+        <g stroke="#078DAD" stroke-width="4" fill="none">
+          <path d="M190 90 L190 300"/>
+          <path d="M390 90 L390 300"/>
+          <path d="M455 45 L455 255"/>
+          <path d="M255 45 L455 45"/>
+        </g>
+
+        <g fill="#102D50" font-size="16">
+          <text x="280" y="195" text-anchor="middle">سطح قالب</text>
+          <text x="480" y="145">قالب جانبی</text>
+          <text x="310" y="25" text-anchor="middle">ستون</text>
+        </g>
+      </svg>
+
+      <p>
+        <small>
+          شکل مفهومی است؛ قالب‌بندی واقعی باید بر اساس نقشهٔ اجرایی
+          و سیستم قالب مورد استفاده تنظیم شود.
+        </small>
+      </p>
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. قالب‌بندی ستون مستطیلی</h2>
+
+    <p>
+      در یک ستون مستطیلی که چهار طرف آن قالب‌بندی می‌شود،
+      مساحت قالب برابر مجموع مساحت چهار سطح جانبی است.
+    </p>
+
+    <div class="formula">
+      A = 2 × (b + d) × H
+    </div>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>علامت</th>
+          <th>تشریح</th>
+          <th>واحد</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>b</td>
+          <td>عرض ستون</td>
+          <td>متر</td>
+        </tr>
+        <tr>
+          <td>d</td>
+          <td>عمق ستون</td>
+          <td>متر</td>
+        </tr>
+        <tr>
+          <td>H</td>
+          <td>ارتفاع قالب‌بندی</td>
+          <td>متر</td>
+        </tr>
+        <tr>
+          <td>A</td>
+          <td>مساحت مجموع قالب</td>
+          <td>متر مربع</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p><strong>مثال:</strong> ستون دارای عرض ۰٫۳۰ متر، عمق ۰٫۴۰ متر و ارتفاع ۳ متر است.</p>
+
+    <div class="formula">
+      A = 2 × (0.30 + 0.40) × 3
+    </div>
+
+    <div class="formula">
+      A = 4.20 m²
+    </div>
+
+    <p>
+      اگر چهار طرف ستون قالب‌بندی شود، مساحت قالب مورد نیاز
+      ۴٫۲۰ متر مربع است.
+    </p>
+
+    <div class="guide-note">
+      اگر یک طرف ستون در برابر دیوار یا سطح دیگری قرار داشته باشد
+      و قالب نیاز نباشد، مساحت همان طرف از محاسبه حذف می‌شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. قالب‌بندی گادر کانکریتی</h2>
+
+    <p>
+      در گادر معمولی که بالای آن با سلب یک‌جا ریخته می‌شود،
+      قالب‌بندی معمولاً شامل دو سطح جانبی و سطح زیرین است.
+    </p>
+
+    <div class="formula">
+      A = (2d + b) × L
+    </div>
+
+    <p>در این رابطه:</p>
+
+    <ul>
+      <li>b: عرض گادر.</li>
+      <li>d: عمق گادر از زیر سلب تا زیر گادر.</li>
+      <li>L: طول گادر.</li>
+    </ul>
+
+    <div class="guide-diagram">
+      <h3>نمای مقطع قالب‌بندی گادر</h3>
+
+      <svg viewBox="0 0 620 300" role="img"
+           aria-label="مقطع گادر با دو طرف و قسمت زیرین قالب">
+
+        <rect x="155" y="35" width="310" height="55"
+              fill="#d7e1e9" stroke="#52677b" stroke-width="2"/>
+
+        <rect x="220" y="90" width="180" height="155"
+              fill="#c8d3dd" stroke="#52677b" stroke-width="2"/>
+
+        <g stroke="#078DAD" stroke-width="5" fill="none">
+          <path d="M220 90 L220 245"/>
+          <path d="M400 90 L400 245"/>
+          <path d="M220 245 L400 245"/>
+        </g>
+
+        <g fill="#102D50" font-size="16" text-anchor="middle">
+          <text x="310" y="65">سلب</text>
+          <text x="310" y="170">گادر</text>
+          <text x="310" y="278">قالب زیرین</text>
+        </g>
+
+        <g fill="#078DAD" font-size="14">
+          <text x="130" y="165">قالب جانبی</text>
+          <text x="415" y="165">قالب جانبی</text>
+        </g>
+      </svg>
+    </div>
+
+    <p>
+      <strong>مثال:</strong> طول گادر ۵ متر، عرض ۰٫۳۰ متر و عمق
+      ۰٫۵۰ متر باشد:
+    </p>
+
+    <div class="formula">
+      A = (2 × 0.50 + 0.30) × 5
+    </div>
+
+    <div class="formula">
+      A = 6.50 m²
+    </div>
+
+    <div class="guide-note">
+      اگر عمق گادر در نقشه از سطح بالایی سلب تا زیر گادر اندازه‌گیری
+      شده باشد، برای این فرمول باید ضخامت سلب از عمق عمومی گادر
+      تفریق شود. در غیر آن، مساحت قالب بیش از مقدار واقعی محاسبه می‌شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. قالب‌بندی سلب کانکریتی</h2>
+
+    <p>
+      در سلب معمولی که روی تیرها یا دیوارها تکیه دارد، سطح زیرین
+      کانکریت قالب‌بندی می‌شود.
+    </p>
+
+    <div class="formula">
+      A = L × W
+    </div>
+
+    <p>
+      اگر طول سلب ۶ متر و عرض آن ۴ متر باشد:
+    </p>
+
+    <div class="formula">
+      A = 6 × 4 = 24 m²
+    </div>
+
+    <div class="guide-note">
+      در این محاسبه، قالب زیر سلب در نظر گرفته شده است.
+      قالب لبه‌ها، بازشوها و بخش‌های خاص باید مطابق روش اندازه‌گیری
+      پروژه جداگانه بررسی شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. قالب‌بندی تهداب</h2>
+
+    <p>
+      در تهداب مستطیلی که چهار طرف آن قالب‌بندی شود،
+      مساحت قالب برابر مجموع مساحت چهار سطح جانبی است.
+    </p>
+
+    <div class="formula">
+      A = 2 × (L + W) × H
+    </div>
+
+    <p>که در آن:</p>
+
+    <ul>
+      <li>L: طول تهداب.</li>
+      <li>W: عرض تهداب.</li>
+      <li>H: ارتفاع تهداب.</li>
+    </ul>
+
+    <p><strong>مثال:</strong> تهدابی با طول ۲ متر، عرض ۱٫۵ متر و ارتفاع ۰٫۶ متر:</p>
+
+    <div class="formula">
+      A = 2 × (2 + 1.5) × 0.6
+    </div>
+
+    <div class="formula">
+      A = 4.20 m²
+    </div>
+
+    <div class="guide-note">
+      اگر تهداب مستقیماً روی زمین ریخته شود و دیوارهٔ خاک نقش قالب
+      را داشته باشد، ممکن است قالب‌بندی جانبی لازم نباشد.
+      این موضوع باید مطابق روش اجرایی و کیفیت خاک بررسی شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. جمع مساحت قالب‌بندی چند عضو</h2>
+
+    <p>
+      در یک پروژه ممکن است چند ستون، گادر و سلب وجود داشته باشد.
+      برای محاسبهٔ مجموع مساحت قالب، مساحت هر عضو محاسبه و سپس
+      با هم جمع می‌شود.
+    </p>
+
+    <div class="formula">
+      A<sub>total</sub> = A<sub>columns</sub> +
+      A<sub>beams</sub> + A<sub>slabs</sub> +
+      A<sub>foundations</sub>
+    </div>
+
+    <p><strong>مثال برآورد:</strong></p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>عضو</th>
+          <th>تعداد</th>
+          <th>مساحت هر عضو</th>
+          <th>مجموع</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ستون</td>
+          <td>۴</td>
+          <td>۴٫۲۰ m²</td>
+          <td>۱۶٫۸۰ m²</td>
+        </tr>
+        <tr>
+          <td>گادر</td>
+          <td>۲</td>
+          <td>۶٫۵۰ m²</td>
+          <td>۱۳٫۰۰ m²</td>
+        </tr>
+        <tr>
+          <td>سلب</td>
+          <td>۱</td>
+          <td>۲۴٫۰۰ m²</td>
+          <td>۲۴٫۰۰ m²</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="formula">
+      A<sub>total</sub> = 16.80 + 13 + 24
+    </div>
+
+    <div class="formula">
+      A<sub>total</sub> = 53.80 m²
+    </div>
+
+    <div class="guide-note">
+      این جمع صرفاً نمونهٔ آموزشی است. در برآورد واقعی باید سطوح
+      مشترک و قسمت‌هایی که قالب جداگانه برای آن‌ها لازم نیست،
+      مطابق روش اندازه‌گیری پروژه بررسی شوند تا مساحت دوباره‌شماری نشود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. نکات اجرایی قالب‌بندی</h2>
+
+    <ul>
+      <li>قالب باید ابعاد و شکل دقیق عضو را حفظ کند.</li>
+      <li>اتصال‌های قالب باید در برابر فشار کانکریت تازه مقاوم باشند.</li>
+      <li>درزهای قالب باید تا حد مناسب بسته باشند تا شیرهٔ کانکریت خارج نشود.</li>
+      <li>پایه‌ها و مهارها باید از نظر پایداری بررسی شوند.</li>
+      <li>سطح داخلی قالب باید پیش از ریختن کانکریت پاک باشد.</li>
+      <li>مواد رهاساز قالب باید به شکل مناسب استفاده شوند.</li>
+      <li>بازکردن قالب باید مطابق مقاومت کانکریت و دستور مسئول تخنیکی انجام شود.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. تفاوت مساحت قالب و مقدار مواد قالب</h2>
+
+    <p>
+      مساحت قالب‌بندی بر حسب متر مربع محاسبه می‌شود؛ اما مقدار
+      تخته، فلز، پایه و سایر وسایل مورد نیاز به نوع سیستم قالب،
+      اندازهٔ قطعات، تعداد دفعات استفاده و روش حمایوی وابسته است.
+    </p>
+
+    <p>
+      بنابراین، مساحت قالب به‌تنهایی مقدار دقیق خرید تخته یا فلز
+      را تعیین نمی‌کند. برای برآورد خرید باید نقشهٔ چیدمان قالب
+      و مشخصات سیستم مورد استفاده تهیه شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. معیارها و مشخصات تخنیکی</h2>
+
+    <ul>
+      <li>نقشه‌های اجرایی و ابعاد اعضای کانکریتی.</li>
+      <li>مشخصات تخنیکی سیستم قالب‌بندی.</li>
+      <li>ضوابط ایمنی و پایداری قالب و پایه‌های حمایوی.</li>
+      <li>معیارهای اجرایی کانکریت که در اسناد قرارداد پروژه مشخص شده‌اند.</li>
+      <li>معیارهای ACI یا سایر مراجع معتبر، در صورت ذکر در مشخصات پروژه.</li>
+    </ul>
+
+    <p>
+      طراحی قالب و پایه‌های حمایوی باید فشار کانکریت تازه،
+      بار کارگران، وسایل و شرایط اجرایی را در نظر بگیرد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. محدودیت‌های محاسبه</h2>
+
+    <p>
+      فرمول‌های این درس برای برآورد ابتدایی مساحت سطوح قالب‌بندی
+      استفاده می‌شوند. این فرمول‌ها طراحی سازه‌ای قالب، ضخامت تخته،
+      فاصلهٔ پایه‌ها، مهارها و ظرفیت تحمل فشار را محاسبه نمی‌کنند.
+    </p>
+
+    <p>
+      طراحی و نصب قالب باید توسط افراد مسلکی و مطابق نقشه،
+      مشخصات تخنیکی و مقررات ایمنی پروژه انجام شود.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    ← بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+</body>
+</html>

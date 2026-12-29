@@ -1,0 +1,639 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبه ابتدایی بار سرمایشی، گرمایشی، ظرفیت کولر و مقدار هوای مورد نیاز ساختمان در دانشنامه انجنیری ساختمانی افغانستان.">
+  <title>آموزش محاسبه سیستم HVAC | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      margin: 25px 0;
+      padding: 22px;
+      background: #fff;
+      border: 1px solid #e1e6eb;
+      border-radius: 12px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      padding: 15px;
+      margin: 15px 0;
+      background: #F2F5F8;
+      border-right: 4px solid #078DAD;
+      border-radius: 7px;
+      font-size: 18px;
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce2e8;
+      padding: 9px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-table tr:nth-child(even) {
+      background: #F2F5F8;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 18px 0;
+      border-radius: 7px;
+    }
+
+    .guide-diagram {
+      width: 100%;
+      max-width: 650px;
+      margin: 20px auto;
+      display: block;
+    }
+
+    .guide-container input {
+      display: block;
+      width: 100%;
+      max-width: 350px;
+      padding: 11px;
+      margin: 8px 0 15px;
+      border: 1px solid #b9c5d0;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    .guide-container button {
+      cursor: pointer;
+      padding: 11px 22px;
+      border: none;
+      border-radius: 6px;
+    }
+
+    .guide-result {
+      margin-top: 15px;
+      padding: 14px;
+      background: #eaf5f8;
+      border-right: 4px solid #078DAD;
+      border-radius: 6px;
+      font-weight: bold;
+      min-height: 25px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      margin: 20px 0;
+      padding: 10px 18px;
+      background: #102D50;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .guide-back:hover {
+      background: #078DAD;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 10px;
+      }
+
+      .guide-section {
+        padding: 14px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">
+    بازگشت به ابزارهای محاسباتی
+  </a>
+
+  <header class="guide-section">
+    <h1>آموزش محاسبه سیستم‌های گرمایش، تهویه و تهویهٔ مطبوع (HVAC)</h1>
+
+    <p>
+      سیستم‌های HVAC برای تأمین شرایط مناسب حرارتی و کیفیت هوای داخل
+      ساختمان استفاده می‌شوند. این سیستم‌ها می‌توانند شامل کولر،
+      سیستم گرمایش، تهویه، کانال‌های هوا، فیلترها و تجهیزات کنترول باشند.
+    </p>
+
+    <p>
+      پیش از انتخاب کولر یا سیستم گرمایش باید بار حرارتی ساختمان،
+      مساحت اتاق‌ها، ارتفاع سقف، تعداد افراد، وسایل برقی، تابش آفتاب،
+      عایق‌کاری و هوای تازه مورد نیاز بررسی شود.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. مفهوم بار سرمایشی و گرمایشی</h2>
+
+    <p>
+      بار سرمایشی مقدار گرمایی است که باید از فضای داخل ساختمان
+      خارج شود تا درجه حرارت مورد نظر حفظ گردد.
+      بار گرمایشی مقدار گرمایی است که در فصل سرد باید به فضا اضافه شود.
+    </p>
+
+    <p>بار سرمایشی معمولاً از دو بخش تشکیل می‌شود:</p>
+
+    <ul>
+      <li>
+        بار محسوس (Sensible Load): گرمایی که باعث تغییر درجه حرارت هوا می‌شود.
+      </li>
+      <li>
+        بار نهان (Latent Load): گرمای مربوط به رطوبت و بخار آب موجود در هوا.
+      </li>
+    </ul>
+
+    <div class="formula">
+      Q total = Q sensible + Q latent
+    </div>
+
+    <div class="guide-note">
+      محاسبه دقیق بار سرمایشی تنها با مساحت اتاق ممکن نیست.
+      شرایط اقلیمی، جهت پنجره‌ها، عایق‌کاری، سایه، نفوذ هوا و تعداد
+      افراد نیز در نتیجه تأثیر دارند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. عوامل مؤثر بر بار سرمایشی ساختمان</h2>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>عامل</th>
+          <th>توضیح</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>مساحت اتاق</td>
+          <td>مساحت کف و ابعاد فضای مورد نظر</td>
+        </tr>
+        <tr>
+          <td>ارتفاع سقف</td>
+          <td>حجم هوای داخل اتاق</td>
+        </tr>
+        <tr>
+          <td>تعداد افراد</td>
+          <td>گرمای محسوس و نهان بدن انسان</td>
+        </tr>
+        <tr>
+          <td>پنجره‌ها</td>
+          <td>انتقال گرما و تابش مستقیم آفتاب</td>
+        </tr>
+        <tr>
+          <td>دیوار و سقف</td>
+          <td>نوع مصالح، ضخامت و عایق‌کاری</td>
+        </tr>
+        <tr>
+          <td>وسایل برقی</td>
+          <td>گرمای تولیدشده توسط چراغ‌ها و تجهیزات</td>
+        </tr>
+        <tr>
+          <td>هوای تازه</td>
+          <td>بار ناشی از تهویه و نفوذ هوای بیرون</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. برآورد ابتدایی ظرفیت سرمایشی از روی مساحت</h2>
+
+    <p>
+      برای برآورد ابتدایی می‌توان مساحت اتاق را در یک ضریب تقریبی
+      بار سرمایشی ضرب کرد. این ضریب باید با توجه به شرایط اقلیمی،
+      ارتفاع سقف، نوع ساختمان و میزان تابش آفتاب انتخاب شود.
+    </p>
+
+    <div class="formula">
+      Q = A × C
+    </div>
+
+    <p>در این رابطه:</p>
+
+    <ul>
+      <li>Q = بار سرمایشی ابتدایی بر حسب وات</li>
+      <li>A = مساحت کف اتاق بر حسب متر مربع</li>
+      <li>C = ضریب فرضی بار سرمایشی بر حسب W/m²</li>
+    </ul>
+
+    <h3>مثال آموزشی</h3>
+
+    <p>
+      یک اتاق دارای طول ۶ متر و عرض ۵ متر است.
+      برای این مثال، ضریب فرضی ۱۲۰ وات بر متر مربع در نظر گرفته می‌شود.
+    </p>
+
+    <div class="formula">
+      A = 6 × 5 = 30 m²
+    </div>
+
+    <div class="formula">
+      Q = 30 × 120 = 3600 W
+    </div>
+
+    <p>
+      بنابراین بار سرمایشی ابتدایی این مثال ۳۶۰۰ وات یا ۳٫۶ کیلووات است.
+    </p>
+
+    <div class="guide-note">
+      ضریب ۱۲۰ وات بر متر مربع فقط برای نمایش روش محاسبه انتخاب شده
+      است و معیار عمومی برای تمام ساختمان‌ها نیست.
+      در ساختمان‌های دارای پنجره بزرگ، سقف گرم، عایق ضعیف یا تابش
+      شدید آفتاب ممکن است بار سرمایشی بیشتر باشد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. تبدیل ظرفیت سرمایشی به تن تبرید</h2>
+
+    <p>
+      ظرفیت کولرها و دستگاه‌های سرمایشی گاهی با واحد تن تبرید (TR)
+      بیان می‌شود.
+    </p>
+
+    <div class="formula">
+      1 TR ≈ 3.517 kW ≈ 3517 W
+    </div>
+
+    <p>برای تبدیل کیلووات به تن تبرید:</p>
+
+    <div class="formula">
+      TR = Q (kW) ÷ 3.517
+    </div>
+
+    <h3>ادامه مثال قبلی</h3>
+
+    <div class="formula">
+      TR = 3.6 ÷ 3.517 ≈ 1.02 TR
+    </div>
+
+    <p>
+      ظرفیت محاسبه‌شده تقریباً ۱٫۰۲ تن تبرید است.
+      انتخاب دستگاه نهایی باید بر اساس محاسبه کامل بار و ظرفیت
+      واقعی دستگاه در شرایط کاری محل انجام شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. گرمای تولیدشده توسط افراد و وسایل</h2>
+
+    <p>
+      افراد، چراغ‌ها و وسایل برقی در داخل ساختمان گرما تولید می‌کنند.
+      این گرما باید در محاسبه بار سرمایشی در نظر گرفته شود.
+    </p>
+
+    <p>
+      بار افراد از دو بخش محسوس و نهان تشکیل می‌شود.
+      مقدار آن به فعالیت افراد، درجه حرارت و رطوبت محیط بستگی دارد.
+    </p>
+
+    <div class="formula">
+      Q internal = Q people + Q lighting + Q equipment
+    </div>
+
+    <p>
+      اگر از روش مساحت استفاده می‌کنید، باید مشخص باشد که ضریب
+      W/m² شامل بار داخلی است یا خیر. اگر این ضریب قبلاً بار افراد
+      و وسایل را شامل شده باشد، افزودن دوباره آن‌ها باعث محاسبه
+      تکراری می‌شود.
+    </p>
+
+    <div class="guide-note">
+      برای محاسبه دقیق، بار چراغ‌ها و تجهیزات از مشخصات واقعی آن‌ها
+      به دست می‌آید. بار افراد باید با در نظر گرفتن فعالیت و سهم
+      محسوس و نهان محاسبه شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبه مقدار هوای مورد نیاز برای سرمایش</h2>
+
+    <p>
+      برای انتقال گرمای محسوس توسط هوا می‌توان از رابطه حرارتی
+      زیر استفاده کرد:
+    </p>
+
+    <div class="formula">
+      Qs = ρ × cp × V̇ × ΔT
+    </div>
+
+    <p>که در آن:</p>
+
+    <ul>
+      <li>Qs = بار محسوس بر حسب وات</li>
+      <li>ρ = چگالی هوا، تقریباً ۱٫۲ کیلوگرام بر متر مکعب</li>
+      <li>cp = ظرفیت حرارتی ویژه هوا، تقریباً ۱۰۰۵ ژول بر کیلوگرام کلوین</li>
+      <li>V̇ = مقدار جریان حجمی هوا بر حسب متر مکعب در ثانیه</li>
+      <li>ΔT = تفاوت درجه حرارت هوای اتاق و هوای رفت</li>
+    </ul>
+
+    <h3>مثال آموزشی</h3>
+
+    <p>
+      اگر بار محسوس ۳۶۰۰ وات و تفاوت درجه حرارت ۱۰ درجه سانتی‌گراد باشد:
+    </p>
+
+    <div class="formula">
+      V̇ = 3600 ÷ (1.2 × 1005 × 10)
+    </div>
+
+    <div class="formula">
+      V̇ ≈ 0.299 m³/s
+    </div>
+
+    <p>
+      تبدیل به لیتر در ثانیه:
+    </p>
+
+    <div class="formula">
+      0.299 × 1000 ≈ 299 L/s
+    </div>
+
+    <div class="guide-note">
+      این محاسبه فقط مقدار هوای لازم برای انتقال بار محسوس فرض‌شده
+      را نشان می‌دهد. مقدار هوای تازه مورد نیاز افراد و تهویه عمومی
+      ساختمان باید جداگانه بررسی شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. تشریح مسیر جریان هوا در اتاق</h2>
+
+    <svg class="guide-diagram"
+         viewBox="0 0 650 340"
+         xmlns="http://www.w3.org/2000/svg"
+         role="img"
+         aria-label="نمودار ساده جریان هوای رفت و برگشت در اتاق">
+
+      <rect x="65" y="35" width="520" height="260"
+            fill="#F2F5F8" stroke="#102D50" stroke-width="4"/>
+
+      <rect x="100" y="55" width="150" height="35"
+            rx="5" fill="#078DAD"/>
+      <text x="175" y="78" fill="white"
+            text-anchor="middle" font-size="16">هوای رفت</text>
+
+      <path d="M175 90 V165"
+            stroke="#078DAD" stroke-width="5"
+            fill="none"/>
+      <path d="M160 150 L175 170 L190 150"
+            stroke="#078DAD" stroke-width="5"
+            fill="none"/>
+
+      <rect x="400" y="55" width="150" height="35"
+            rx="5" fill="#D5A33B"/>
+      <text x="475" y="78" fill="#102D50"
+            text-anchor="middle" font-size="16">هوای برگشت</text>
+
+      <path d="M475 165 V95"
+            stroke="#D5A33B" stroke-width="5"
+            fill="none"/>
+      <path d="M460 110 L475 90 L490 110"
+            stroke="#D5A33B" stroke-width="5"
+            fill="none"/>
+
+      <path d="M230 190 Q325 245 420 190"
+            stroke="#078DAD" stroke-width="4"
+            stroke-dasharray="8 7" fill="none"/>
+
+      <rect x="250" y="255" width="150" height="25"
+            rx="4" fill="#102D50"/>
+      <text x="325" y="273" fill="white"
+            font-size="13" text-anchor="middle">فضای داخل اتاق</text>
+    </svg>
+
+    <p>
+      هوای سرد از دریچه رفت وارد اتاق می‌شود و پس از جذب گرما،
+      از مسیر برگشت به دستگاه بازمی‌گردد. محل دریچه‌ها باید به گونه‌ای
+      تعیین شود که جریان هوا به شکل مناسب در اتاق پخش گردد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. برآورد ابتدایی بار گرمایشی</h2>
+
+    <p>
+      در فصل سرد، گرما از طریق دیوارها، سقف، کف، پنجره‌ها و نفوذ
+      هوای بیرون از ساختمان خارج می‌شود. سیستم گرمایش باید این
+      اتلاف حرارت را جبران کند.
+    </p>
+
+    <p>برای انتقال حرارت از اجزای ساختمان:</p>
+
+    <div class="formula">
+      Q = U × A × ΔT
+    </div>
+
+    <ul>
+      <li>Q = اتلاف حرارت بر حسب وات</li>
+      <li>U = ضریب انتقال حرارت بر حسب W/m²K</li>
+      <li>A = مساحت سطح بر حسب متر مربع</li>
+      <li>ΔT = تفاوت درجه حرارت داخل و بیرون بر حسب کلوین</li>
+    </ul>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر مساحت یک دیوار ۲۰ متر مربع، ضریب انتقال حرارت آن
+      ۱٫۵ وات بر متر مربع کلوین و تفاوت درجه حرارت ۲۰ کلوین باشد:
+    </p>
+
+    <div class="formula">
+      Q = 1.5 × 20 × 20 = 600 W
+    </div>
+
+    <p>
+      اتلاف حرارت این دیوار ۶۰۰ وات است.
+    </p>
+
+    <div class="guide-note">
+      برای محاسبه بار گرمایشی کامل، اتلاف تمام دیوارها، سقف، کف،
+      پنجره‌ها، دروازه‌ها و هوای نفوذی باید جمع شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. ماشین‌حساب ابتدایی ظرفیت سرمایشی</h2>
+
+    <p>
+      در این ماشین‌حساب می‌توانید مساحت اتاق و ضریب فرضی بار سرمایشی
+      را وارد کنید. نتیجه فقط برای برآورد ابتدایی است.
+    </p>
+
+    <label for="hvac-area">مساحت اتاق (متر مربع):</label>
+    <input type="number" id="hvac-area" min="0.1"
+           step="0.1" value="30">
+
+    <label for="hvac-factor">
+      ضریب فرضی بار سرمایشی (وات بر متر مربع):
+    </label>
+    <input type="number" id="hvac-factor" min="1"
+           step="1" value="120">
+
+    <button type="button" class="btn btn-primary"
+            onclick="calculateHVACGuide()">
+      محاسبه ظرفیت ابتدایی
+    </button>
+
+    <div class="guide-result" id="hvac-guide-result"
+         aria-live="polite">
+      نتیجه محاسبه در این بخش نمایش داده می‌شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. نکات مهم در نصب و اجرای سیستم HVAC</h2>
+
+    <ul>
+      <li>ظرفیت دستگاه را تنها بر اساس مساحت اتاق انتخاب نکنید.</li>
+      <li>عایق‌کاری سقف و دیوارها در کاهش بار سرمایشی و گرمایشی مؤثر است.</li>
+      <li>جهت پنجره و تابش مستقیم آفتاب را بررسی کنید.</li>
+      <li>فیلتر هوا باید به صورت منظم پاک‌کاری یا تعویض شود.</li>
+      <li>مسیر تخلیه آب تقطیرشده باید شیب مناسب داشته باشد.</li>
+      <li>برای ورود هوای تازه، نیاز تهویه ساختمان بررسی شود.</li>
+      <li>محل نصب واحد بیرونی باید دارای فضای مناسب برای جریان هوا باشد.</li>
+      <li>لوله‌های مبرد باید مطابق مشخصات سازنده نصب و عایق شوند.</li>
+      <li>تأسیسات برقی دستگاه باید با ظرفیت و مشخصات آن هماهنگ باشد.</li>
+      <li>از انتخاب بیش از حد بزرگ یا کوچک دستگاه خودداری کنید.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۱. معیارها و مراجع تخنیکی</h2>
+
+    <ul>
+      <li>
+        ASHRAE Handbook – Fundamentals:
+        مبانی محاسبه بار حرارتی، انتقال حرارت و شرایط هوای داخل.
+      </li>
+      <li>
+        ASHRAE Standard 62.1:
+        تهویه قابل قبول برای ساختمان‌های غیرمسکونی.
+      </li>
+      <li>
+        ASHRAE Standard 62.2:
+        تهویه و کیفیت هوای داخل ساختمان‌های مسکونی.
+      </li>
+      <li>
+        دستورالعمل‌های نصب و بهره‌برداری سازندگان تجهیزات HVAC.
+      </li>
+    </ul>
+
+    <div class="guide-note">
+      معیار مناسب باید با نوع ساختمان، مقررات محلی و مشخصات پروژه
+      تطبیق داده شود. استفاده از یک معیار بدون بررسی شرایط پروژه
+      کافی نیست.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۲. محدودیت محاسبات</h2>
+
+    <p>
+      محاسبات این صفحه برای آموزش و برآورد ابتدایی است.
+      طراحی نهایی سیستم HVAC باید با محاسبه کامل بار محسوس و نهان،
+      انتقال حرارت اجزای ساختمان، نفوذ و تهویه هوا، شرایط اقلیمی،
+      ظرفیت واقعی تجهیزات و مشخصات سازنده انجام شود.
+    </p>
+
+    <p>
+      انتخاب نهایی ظرفیت دستگاه، کانال‌ها، پایپ‌های مبرد، تجهیزات
+      کنترول و سیستم تخلیه باید توسط انجینر یا متخصص واجد صلاحیت
+      بررسی گردد.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+<script>
+function calculateHVACGuide() {
+  const areaInput = document.getElementById("hvac-area");
+  const factorInput = document.getElementById("hvac-factor");
+  const result = document.getElementById("hvac-guide-result");
+
+  if (!areaInput || !factorInput || !result) return;
+
+  const area = Number(areaInput.value);
+  const factor = Number(factorInput.value);
+
+  if (
+    !Number.isFinite(area) ||
+    !Number.isFinite(factor) ||
+    area <= 0 ||
+    factor <= 0
+  ) {
+    result.textContent =
+      "لطفاً مساحت و ضریب معتبر و بزرگ‌تر از صفر وارد کنید.";
+    return;
+  }
+
+  if (area > 10000 || factor > 1000) {
+    result.textContent =
+      "مقدار واردشده بسیار بزرگ است؛ لطفاً ارقام را بررسی کنید.";
+    return;
+  }
+
+  const watts = area * factor;
+  const kilowatts = watts / 1000;
+  const tons = kilowatts / 3.517;
+
+  result.textContent =
+    "بار سرمایشی ابتدایی: " +
+    watts.toLocaleString("en-US", {
+      maximumFractionDigits: 1
+    }) +
+    " وات | " +
+    kilowatts.toFixed(2) +
+    " کیلووات | تقریباً " +
+    tons.toFixed(2) +
+    " تن تبرید";
+}
+</script>
+
+</body>
+</html>

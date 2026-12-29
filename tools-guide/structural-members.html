@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشریحات محاسبهٔ اعضای ساختمانی | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      padding: 14px;
+      margin: 14px 0;
+      border-radius: 7px;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      text-align: center;
+      margin: 20px auto;
+      max-width: 700px;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff6df;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 7px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 9px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 12px;
+      }
+
+      .guide-section {
+        padding: 15px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">← بازگشت به ابزارهای محاسباتی</a>
+
+  <header class="guide-section">
+    <h1>تشریحات محاسبهٔ اعضای ساختمانی</h1>
+    <p>
+      اعضای اصلی یک ساختمان کانکریتی مسلح شامل تهداب‌ها،
+      ستون‌ها، تیرها و سلب‌ها می‌باشند. برای برآورد مقدار کار،
+      باید حجم کانکریت، سطح قالب‌بندی و وزن سیخ گول
+      هر عضو جداگانه محاسبه شود.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. معرفی اعضای اصلی ساختمان</h2>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 700 390" xmlns="http://www.w3.org/2000/svg">
+        <rect x="115" y="65" width="470" height="35"
+              fill="#aab7c4" stroke="#102D50" stroke-width="2"/>
+        <rect x="160" y="100" width="42" height="205"
+              fill="#b8c5ce" stroke="#102D50" stroke-width="2"/>
+        <rect x="500" y="100" width="42" height="205"
+              fill="#b8c5ce" stroke="#102D50" stroke-width="2"/>
+        <rect x="140" y="305" width="80" height="35"
+              fill="#9aa9b5" stroke="#102D50" stroke-width="2"/>
+        <rect x="480" y="305" width="80" height="35"
+              fill="#9aa9b5" stroke="#102D50" stroke-width="2"/>
+        <rect x="190" y="100" width="310" height="35"
+              fill="#8fa5b6" stroke="#102D50" stroke-width="2"/>
+
+        <g font-size="16" fill="#102D50">
+          <text x="350" y="45" text-anchor="middle">سلب</text>
+          <text x="350" y="125" text-anchor="middle">تیر</text>
+          <text x="135" y="215" text-anchor="middle">ستون</text>
+          <text x="565" y="215" text-anchor="middle">ستون</text>
+          <text x="180" y="365" text-anchor="middle">تهداب</text>
+          <text x="520" y="365" text-anchor="middle">تهداب</text>
+        </g>
+      </svg>
+    </div>
+
+    <p>
+      هر عضو شکل هندسی و روش اندازه‌گیری مخصوص خود را دارد.
+      در محاسبهٔ مجموع کانکریت، باید از دوباره‌شماری بخش‌های
+      مشترک میان اعضا جلوگیری شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبهٔ حجم کانکریت ستون</h2>
+
+    <p>
+      برای ستون مستطیلی، حجم از حاصل‌ضرب عرض، طول و ارتفاع
+      در تعداد ستون‌ها به دست می‌آید.
+    </p>
+
+    <div class="formula">
+      V column = b × d × h × N
+    </div>
+
+    <p>
+      مثال: ابعاد ستون ۰٫۳۰ × ۰٫۴۰ متر، ارتفاع ۳ متر
+      و تعداد ستون‌ها ۶ عدد است.
+    </p>
+
+    <div class="formula">
+      V = 0.30 × 0.40 × 3 × 6
+      <br>
+      V = 2.16 m³
+    </div>
+
+    <div class="guide-note">
+      در صورتی که ستون با تیر یا سلب یک‌جا کانکریت‌ریزی شود،
+      حدود اندازه‌گیری باید مطابق روش متره و اسناد پروژه
+      تعیین گردد تا حجم مشترک دوباره محاسبه نشود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ حجم کانکریت تیر</h2>
+
+    <p>
+      برای تیر مستطیلی، حجم از حاصل‌ضرب عرض، ارتفاع و طول
+      در تعداد تیرها به دست می‌آید.
+    </p>
+
+    <div class="formula">
+      V beam = b × h × L × N
+    </div>
+
+    <p>
+      مثال: عرض تیر ۰٫۲۵ متر، ارتفاع آن ۰٫۴۵ متر،
+      طول هر تیر ۵ متر و تعداد تیرها ۴ عدد است.
+    </p>
+
+    <div class="formula">
+      V = 0.25 × 0.45 × 5 × 4
+      <br>
+      V = 2.25 m³
+    </div>
+
+    <div class="guide-note">
+      اگر تیر با سلب یک‌جا کانکریت‌ریزی شود و ارتفاع تیر
+      از روی سلب تا زیر تیر اندازه‌گیری شده باشد،
+      برای جلوگیری از دوباره‌شماری باید حجم بخش مشترک
+      مطابق روش متره کم شود. در این مثال، ارتفاع کامل تیر
+      فرض شده است.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبهٔ حجم کانکریت سلب</h2>
+
+    <p>
+      برای سلب مستطیلی با ضخامت ثابت:
+    </p>
+
+    <div class="formula">
+      V slab = L × W × t
+    </div>
+
+    <p>
+      مثال: طول سلب ۸ متر، عرض ۶ متر و ضخامت آن ۰٫۱۵ متر است.
+    </p>
+
+    <div class="formula">
+      V = 8 × 6 × 0.15
+      <br>
+      V = 7.2 m³
+    </div>
+
+    <p>
+      اگر سلب دارای بازشو باشد، حجم بازشوهای قابل کسر
+      مطابق نقشه و روش متره از حجم عمومی منفی می‌شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبهٔ حجم کانکریت تهداب</h2>
+
+    <p>
+      برای تهداب منفرد مستطیلی:
+    </p>
+
+    <div class="formula">
+      V footing = L × W × T × N
+    </div>
+
+    <p>
+      مثال: طول تهداب ۲ متر، عرض آن ۱٫۵ متر،
+      ضخامت آن ۰٫۴ متر و تعداد آن ۴ عدد است.
+    </p>
+
+    <div class="formula">
+      V = 2 × 1.5 × 0.4 × 4
+      <br>
+      V = 4.8 m³
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبهٔ مساحت قالب‌بندی</h2>
+
+    <p>
+      مساحت قالب‌بندی به سطحی گفته می‌شود که قالب با کانکریت
+      در تماس قرار می‌گیرد. سطوحی که با زمین یا عضو دیگر
+      تماس مستقیم دارند، ممکن است به قالب جداگانه نیاز نداشته باشند.
+    </p>
+
+    <h3>الف: قالب‌بندی ستون</h3>
+
+    <div class="formula">
+      A column = 2 × (b + d) × h × N
+    </div>
+
+    <h3>ب: قالب‌بندی تیر</h3>
+
+    <div class="formula">
+      A beam = (2h + b) × L × N
+    </div>
+
+    <p>
+      این رابطه برای دو طرف جان تیر و سطح زیرین آن است.
+      اگر تیر با سلب یک‌جا قالب‌بندی شود، سطح مشترک
+      نباید دوباره محاسبه گردد.
+    </p>
+
+    <h3>ج: قالب‌بندی زیر سلب</h3>
+
+    <div class="formula">
+      A slab = L × W
+    </div>
+
+    <h3>د: قالب‌بندی اطراف تهداب</h3>
+
+    <div class="formula">
+      A footing = 2 × (L + W) × H × N
+    </div>
+
+    <div class="guide-note">
+      در تهداب‌هایی که مستقیماً در برابر دیوارهٔ خاک‌برداری
+      کانکریت‌ریزی می‌شوند، ممکن است اطراف آن‌ها به قالب
+      جداگانه نیاز نداشته باشد. تصمیم نهایی مطابق روش اجرا
+      و مشخصات پروژه گرفته می‌شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. برآورد وزن سیخ گول اعضای ساختمانی</h2>
+
+    <p>
+      برای برآورد ابتدایی وزن سیخ گول، قطر سیخ و طول مجموعی
+      آن در نظر گرفته می‌شود.
+    </p>
+
+    <div class="formula">
+      w = d² ÷ 162
+      <br>
+      W = (d² ÷ 162) × L × N
+    </div>
+
+    <p>
+      در این رابطه، قطر سیخ به میلی‌متر، طول به متر،
+      وزن یک متر سیخ به کیلوگرام در متر و وزن مجموعی
+      به کیلوگرام است.
+    </p>
+
+    <table class="guide-table">
+      <tr>
+        <th>قطر سیخ (mm)</th>
+        <th>وزن تقریبی (kg/m)</th>
+      </tr>
+      <tr><td>۸</td><td>۰٫۳۹۵</td></tr>
+      <tr><td>۱۰</td><td>۰٫۶۱۷</td></tr>
+      <tr><td>۱۲</td><td>۰٫۸۸۹</td></tr>
+      <tr><td>۱۴</td><td>۱٫۲۱۰</td></tr>
+      <tr><td>۱۶</td><td>۱٫۵۸۰</td></tr>
+      <tr><td>۲۰</td><td>۲٫۴۶۹</td></tr>
+      <tr><td>۲۵</td><td>۳٫۸۵۸</td></tr>
+    </table>
+
+    <div class="guide-note">
+      این رابطه برای برآورد وزن نظری سیخ گول است.
+      برای وزن سفارش و پرداخت، مشخصات محصول و اسناد
+      تأییدشدهٔ پروژه نیز باید بررسی شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. جدول خلاصهٔ محاسبات</h2>
+
+    <table class="guide-table">
+      <tr>
+        <th>عضو</th>
+        <th>محاسبهٔ حجم</th>
+        <th>واحد</th>
+      </tr>
+      <tr>
+        <td>ستون</td>
+        <td>b × d × h × N</td>
+        <td>متر مکعب</td>
+      </tr>
+      <tr>
+        <td>تیر</td>
+        <td>b × h × L × N</td>
+        <td>متر مکعب</td>
+      </tr>
+      <tr>
+        <td>سلب</td>
+        <td>L × W × t</td>
+        <td>متر مکعب</td>
+      </tr>
+      <tr>
+        <td>تهداب</td>
+        <td>L × W × T × N</td>
+        <td>متر مکعب</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. نکات مهم اجرایی و کنترول کیفیت</h2>
+
+    <ul>
+      <li>ابعاد اعضا باید از نقشه‌های سازه‌ای تأییدشده گرفته شوند.</li>
+      <li>قطر، تعداد و فاصلهٔ سیخ‌های گول باید مطابق نقشه باشد.</li>
+      <li>طول وصله، قلاب، خم و طول مهاری در برآورد سیخ گول لحاظ شود.</li>
+      <li>پوشش کانکریتی سیخ‌ها مطابق نقشه و مشخصات پروژه کنترول گردد.</li>
+      <li>قالب‌ها باید از نگاه استحکام، شاقول و تراز بررسی شوند.</li>
+      <li>پیش از کانکریت‌ریزی، سیخ‌بندی و قالب‌بندی تأیید شود.</li>
+      <li>کانکریت‌ریزی، تراکم و عمل‌آوری مطابق روش اجرایی انجام شود.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. مراجع و معیارهای تخنیکی</h2>
+
+    <ul>
+      <li>نقشه‌های سازه‌ای و جزئیات تأییدشدهٔ پروژه.</li>
+      <li>مشخصات تخنیکی و شرایط قرارداد.</li>
+      <li>معیارهای ملی افغانستان، در صورت موجود بودن و قابل تطبیق بودن.</li>
+      <li>معیارهای ACI، ASTM یا سایر معیارها، در صورتی که در اسناد پروژه ذکر شده باشند.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۱. محدودیت محاسبات</h2>
+
+    <p>
+      این محاسبات برای برآورد ابتدایی مقدار کانکریت،
+      قالب‌بندی و سیخ گول است. طراحی سازه، تعیین ابعاد،
+      تعداد سیخ‌ها و جزئیات تقویتی باید توسط انجینر مسئول
+      و مطابق محاسبات و نقشه‌های تأییدشده انجام شود.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">← بازگشت به ابزارهای محاسباتی</a>
+
+</main>
+
+</body>
+</html>

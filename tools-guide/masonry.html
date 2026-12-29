@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشریحات محاسبه خشت‌کاری و بلاک‌کاری | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      padding: 14px;
+      margin: 14px 0;
+      border-radius: 7px;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      text-align: center;
+      margin: 20px auto;
+      max-width: 650px;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff6df;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 7px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 9px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+    .guide-container img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: 18px auto;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 12px;
+      }
+
+      .guide-section {
+        padding: 15px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">← بازگشت به ابزارهای محاسباتی</a>
+
+  <header class="guide-section">
+    <h1>تشریحات محاسبهٔ خشت‌کاری و بلاک‌کاری ساختمان</h1>
+    <p>
+      خشت‌کاری و بلاک‌کاری از فعالیت‌های مهم ساختمانی هستند.
+      برای برآورد درست مواد، باید مساحت خالص دیوار، ضخامت،
+      اندازهٔ خشت یا بلاک و اندازهٔ بندها در نظر گرفته شود.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. محاسبهٔ مساحت خالص دیوار</h2>
+
+    <p>
+      نخست مساحت عمومی دیوار محاسبه می‌شود. سپس مساحت دروازه‌ها،
+      کلکین‌ها و سایر بازشوها از آن منفی می‌گردد.
+    </p>
+
+    <div class="formula">
+      A gross = L × H
+      <br>
+      A net = A gross − A openings
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامه</th>
+        <th>تشریح</th>
+        <th>واحد</th>
+      </tr>
+      <tr>
+        <td>L</td>
+        <td>طول دیوار</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>H</td>
+        <td>ارتفاع دیوار</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>A gross</td>
+        <td>مساحت عمومی دیوار</td>
+        <td>متر مربع</td>
+      </tr>
+      <tr>
+        <td>A net</td>
+        <td>مساحت خالص دیوار</td>
+        <td>متر مربع</td>
+      </tr>
+    </table>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 650 330" xmlns="http://www.w3.org/2000/svg">
+        <rect x="85" y="55" width="470" height="220"
+              fill="#dce7ed" stroke="#102D50" stroke-width="3"/>
+
+        <rect x="245" y="145" width="90" height="130"
+              fill="#fff" stroke="#078DAD" stroke-width="3"/>
+
+        <rect x="395" y="95" width="95" height="75"
+              fill="#fff" stroke="#078DAD" stroke-width="3"/>
+
+        <line x1="85" y1="35" x2="555" y2="35"
+              stroke="#102D50" stroke-width="2"/>
+        <text x="320" y="25" font-size="16"
+              text-anchor="middle" fill="#102D50">طول دیوار</text>
+
+        <text x="290" y="215" font-size="14"
+              text-anchor="middle" fill="#102D50">دروازه</text>
+
+        <text x="442" y="137" font-size="13"
+              text-anchor="middle" fill="#102D50">کلکین</text>
+
+        <text x="320" y="305" font-size="15"
+              text-anchor="middle" fill="#102D50">بازشوها از مساحت عمومی منفی می‌شوند</text>
+      </svg>
+    </div>
+
+    <h3>مثال عددی</h3>
+    <p>
+      طول دیوار ۵ متر و ارتفاع آن ۳ متر است.
+      یک دروازه به اندازهٔ ۱ × ۲٫۱ متر و یک کلکین
+      به اندازهٔ ۱٫۲ × ۱ متر دارد.
+    </p>
+
+    <div class="formula">
+      A gross = 5 × 3 = 15 m²
+      <br>
+      A openings = (1 × 2.1) + (1.2 × 1) = 3.3 m²
+      <br>
+      A net = 15 − 3.3 = 11.7 m²
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبهٔ حجم خشت‌کاری یا بلاک‌کاری</h2>
+
+    <p>
+      برای برآورد حجم دیوار، مساحت خالص در ضخامت دیوار ضرب می‌شود.
+      ضخامت باید به متر تبدیل شده باشد.
+    </p>
+
+    <div class="formula">
+      V = A net × T
+    </div>
+
+    <p>
+      اگر مساحت خالص دیوار ۱۱٫۷ متر مربع و ضخامت آن ۰٫۲۰ متر باشد:
+    </p>
+
+    <div class="formula">
+      V = 11.7 × 0.20 = 2.34 m³
+    </div>
+
+    <div class="guide-note">
+      <strong>نکته:</strong>
+      حجم دیوار برای برآورد عمومی کار مفید است؛ اما حجم واقعی خشت،
+      بلاک و ملات باید مطابق نوع مصالح و روش اندازه‌گیری قرارداد
+      جداگانه محاسبه شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ تعداد خشت</h2>
+
+    <p>
+      برای محاسبهٔ تعداد خشت، باید اندازهٔ رویهٔ خشت و ضخامت
+      بندهای افقی و عمودی در نظر گرفته شود.
+    </p>
+
+    <div class="formula">
+      A module = (Lb + Jv) × (Hb + Jh)
+      <br>
+      N = A net ÷ A module
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامه</th>
+        <th>تشریح</th>
+      </tr>
+      <tr>
+        <td>Lb</td>
+        <td>طول رویهٔ خشت</td>
+      </tr>
+      <tr>
+        <td>Hb</td>
+        <td>ارتفاع رویهٔ خشت</td>
+      </tr>
+      <tr>
+        <td>Jv</td>
+        <td>ضخامت بند عمودی</td>
+      </tr>
+      <tr>
+        <td>Jh</td>
+        <td>ضخامت بند افقی</td>
+      </tr>
+      <tr>
+        <td>N</td>
+        <td>تعداد تقریبی خشت</td>
+      </tr>
+    </table>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 650 260" xmlns="http://www.w3.org/2000/svg">
+        <rect x="65" y="40" width="520" height="170"
+              fill="#f2f5f8" stroke="#102D50" stroke-width="2"/>
+
+        <g fill="#c87943" stroke="#713d27" stroke-width="2">
+          <rect x="70" y="45" width="125" height="65"/>
+          <rect x="200" y="45" width="125" height="65"/>
+          <rect x="330" y="45" width="125" height="65"/>
+          <rect x="460" y="45" width="120" height="65"/>
+
+          <rect x="135" y="115" width="125" height="65"/>
+          <rect x="265" y="115" width="125" height="65"/>
+          <rect x="395" y="115" width="125" height="65"/>
+        </g>
+
+        <text x="325" y="235" text-anchor="middle"
+              font-size="15" fill="#102D50">
+          چیدمان خشت‌ها با بندهای افقی و عمودی
+        </text>
+      </svg>
+    </div>
+
+    <h3>مثال محاسبهٔ تعداد خشت</h3>
+
+    <p>
+      فرض شود اندازهٔ رویهٔ خشت ۲۰ × ۱۰ سانتی‌متر و ضخامت
+      هر بند ۱ سانتی‌متر باشد. مساحت خالص دیوار ۱۱٫۷ متر مربع است.
+    </p>
+
+    <p>ابتدا اندازه‌ها به متر تبدیل می‌شوند:</p>
+
+    <div class="formula">
+      A module = (0.20 + 0.01) × (0.10 + 0.01)
+      <br>
+      A module = 0.0231 m²
+      <br>
+      N = 11.7 ÷ 0.0231 ≈ 507 خشت
+    </div>
+
+    <p>
+      اگر ۵ فیصد ضایعات در نظر گرفته شود:
+    </p>
+
+    <div class="formula">
+      N total = 507 × 1.05 ≈ 533 خشت
+    </div>
+
+    <div class="guide-note">
+      این مثال برای دیوار یک‌خشته و با همان جهت قرارگیری خشت
+      محاسبه شده است. در دیوارهای ضخیم‌تر، نوع چیدمان و تعداد
+      خشت‌ها باید مطابق نقشه و جزئیات اجرایی تعیین شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبهٔ تعداد بلاک</h2>
+
+    <p>
+      در بلاک‌کاری نیز تعداد بلاک از تقسیم مساحت خالص دیوار
+      بر مساحت پوشش یک بلاک همراه با بندها به دست می‌آید.
+    </p>
+
+    <div class="formula">
+      A block module = (Lb + Jv) × (Hb + Jh)
+      <br>
+      N block = A net ÷ A block module
+    </div>
+
+    <p>
+      برای مثال، اگر اندازهٔ رویهٔ بلاک ۴۰ × ۲۰ سانتی‌متر و
+      ضخامت بندها ۱ سانتی‌متر باشد:
+    </p>
+
+    <div class="formula">
+      A block module = (0.40 + 0.01) × (0.20 + 0.01)
+      <br>
+      A block module = 0.0861 m²
+      <br>
+      N block = 11.7 ÷ 0.0861 ≈ 136 بلاک
+    </div>
+
+    <p>
+      با افزودن ۵ فیصد ضایعات:
+    </p>
+
+    <div class="formula">
+      136 × 1.05 ≈ 143 بلاک
+    </div>
+
+    <div class="guide-note">
+      این روش تعداد بلاک را بر اساس مساحت رویه محاسبه می‌کند.
+      برای محاسبهٔ حجم واقعی مواد سازندهٔ بلاک توخالی،
+      نباید تمام حجم بیرونی بلاک را حجم مواد جامد حساب کرد؛
+      زیرا داخل بلاک دارای فضای خالی است.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبهٔ ملات و بندها</h2>
+
+    <p>
+      مقدار ملات به اندازهٔ خشت یا بلاک، ضخامت بندها،
+      نوع چیدمان و شکل فضای خالی بلاک وابسته است.
+    </p>
+
+    <ul>
+      <li>در خشت‌کاری، بندهای افقی و عمودی در مقدار ملات تأثیر دارند.</li>
+      <li>در بلاک‌کاری، نوع بلاک و این‌که بندها کامل یا محدود پر می‌شوند، مهم است.</li>
+      <li>برای بلاک توخالی، مقدار ملات باید مطابق شکل واقعی بلاک و روش اجرایی برآورد شود.</li>
+      <li>در صورت موجود بودن مشخصات تولیدکننده یا مقدار مصرف تأییدشده، همان معلومات مبنا قرار گیرد.</li>
+    </ul>
+
+    <div class="guide-note">
+      برای محاسبهٔ دقیق ملات بلاک توخالی، استفاده از یک فیصدی ثابت
+      بدون دانستن شکل و تعداد حفره‌ها می‌تواند نتیجهٔ نادرست بدهد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. نکات مهم اجرایی و کنترول کیفیت</h2>
+
+    <ul>
+      <li>پیش از آغاز کار، اندازه و نوع خشت یا بلاک با مشخصات پروژه مطابقت داده شود.</li>
+      <li>دیوار باید مطابق نقشه، ضخامت و موقعیت تعیین‌شده اعمار گردد.</li>
+      <li>بندهای افقی و عمودی باید مطابق مشخصات اجرایی منظم باشند.</li>
+      <li>شاقول بودن، هم‌سطح بودن و راستای دیوار به صورت دوامدار کنترول شود.</li>
+      <li>اطراف دروازه‌ها و کلکین‌ها مطابق جزئیات نقشه اجرا گردد.</li>
+      <li>اتصال دیوار به ستون و سایر اعضای ساختمانی مطابق جزئیات تأییدشده انجام شود.</li>
+      <li>مصالح شکسته و غیرقابل استفاده از مقدار قابل مصرف جدا گردد.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. مراجع و معیارهای تخنیکی</h2>
+
+    <p>
+      برای تعیین کیفیت خشت، بلاک، ملات و روش اجرای دیوار،
+      اسناد زیر باید بررسی شوند:
+    </p>
+
+    <ul>
+      <li>نقشه‌های ساختمانی و جزئیات تأییدشدهٔ پروژه.</li>
+      <li>مشخصات تخنیکی و شرایط قرارداد.</li>
+      <li>معیارهای ملی افغانستان، در صورت موجود بودن و قابل تطبیق بودن.</li>
+      <li>معیارهای ASTM یا سایر معیارهای بین‌المللی، در صورتی که در اسناد پروژه ذکر شده باشند.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. محدودیت محاسبات</h2>
+
+    <p>
+      محاسبات این صفحه برای برآورد ابتدایی مقدار مصالح و
+      اندازه‌گیری کار ساختمانی است. این محاسبات جایگزین نقشه‌های
+      تأییدشده، مشخصات تخنیکی، آزمایش مصالح یا هدایت انجینر
+      مسئول پروژه نمی‌باشد.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">← بازگشت به ابزارهای محاسباتی</a>
+
+</main>
+
+</body>
+</html>

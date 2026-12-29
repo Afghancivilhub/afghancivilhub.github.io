@@ -1,0 +1,438 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشریحات محاسبهٔ سرک‌سازی | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      padding: 14px;
+      margin: 14px 0;
+      border-radius: 7px;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      text-align: center;
+      margin: 20px auto;
+      max-width: 700px;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff6df;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 7px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 9px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 12px;
+      }
+
+      .guide-section {
+        padding: 15px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">← بازگشت به ابزارهای محاسباتی</a>
+
+  <header class="guide-section">
+    <h1>تشریحات محاسبهٔ سرک‌سازی</h1>
+    <p>
+      در سرک‌سازی، مقدار خاک‌برداری، خاک‌ریزی، جغل‌اندازی،
+      اساس‌سازی و قیراندازی باید با دقت محاسبه شود.
+      این محاسبات برای برآورد ابتدایی مقدار کار و مواد
+      مورد استفاده قرار می‌گیرند.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. اجزای عمومی مقطع سرک</h2>
+
+    <p>
+      یک سرک معمولاً از بستر آماده‌شده، طبقهٔ تحتانی اساس،
+      طبقهٔ اساس و طبقهٔ رویه تشکیل می‌شود. تعداد و ضخامت
+      طبقات به طرح، ترافیک، نوع خاک و مشخصات پروژه وابسته است.
+    </p>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 700 390" xmlns="http://www.w3.org/2000/svg">
+        <rect x="100" y="45" width="500" height="55"
+              fill="#30363d" stroke="#102D50" stroke-width="2"/>
+        <rect x="100" y="100" width="500" height="65"
+              fill="#b7b7b7" stroke="#102D50" stroke-width="2"/>
+        <rect x="100" y="165" width="500" height="75"
+              fill="#d5b47a" stroke="#102D50" stroke-width="2"/>
+        <rect x="100" y="240" width="500" height="75"
+              fill="#c5a16b" stroke="#102D50" stroke-width="2"/>
+        <rect x="100" y="315" width="500" height="25"
+              fill="#8a9b76" stroke="#102D50" stroke-width="2"/>
+
+        <g font-size="16" fill="#102D50" text-anchor="middle">
+          <text x="350" y="80" fill="#fff">طبقهٔ رویه</text>
+          <text x="350" y="140">طبقهٔ اساس</text>
+          <text x="350" y="210">طبقهٔ تحتانی اساس</text>
+          <text x="350" y="285">خاک‌ریزی و بستر سرک</text>
+          <text x="350" y="365">خاک طبیعی آماده‌شده</text>
+        </g>
+
+        <g stroke="#102D50" stroke-width="1.5">
+          <line x1="610" y1="45" x2="640" y2="45"/>
+          <line x1="610" y1="100" x2="640" y2="100"/>
+          <line x1="610" y1="165" x2="640" y2="165"/>
+          <line x1="610" y1="240" x2="640" y2="240"/>
+          <line x1="610" y1="315" x2="640" y2="315"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="guide-note">
+      این شکل یک مقطع تشریحی عمومی است. در همهٔ سرک‌ها
+      تمام این طبقات به شکل یکسان وجود ندارند؛ طرح مصوب
+      پروژه تعیین‌کننده است.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبهٔ مساحت مسیر سرک</h2>
+
+    <p>
+      اگر عرض سرک در تمام طول ثابت باشد، مساحت سطح سرک
+      از حاصل‌ضرب طول در عرض به دست می‌آید.
+    </p>
+
+    <div class="formula">
+      A = L × W
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامه</th>
+        <th>تشریح</th>
+        <th>واحد</th>
+      </tr>
+      <tr>
+        <td>L</td>
+        <td>طول سرک</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>W</td>
+        <td>عرض سرک</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>A</td>
+        <td>مساحت سطح سرک</td>
+        <td>متر مربع</td>
+      </tr>
+    </table>
+
+    <h3>مثال عددی</h3>
+
+    <p>
+      طول یک مسیر ۱۰۰۰ متر و عرض آن ۷ متر است.
+    </p>
+
+    <div class="formula">
+      A = 1000 × 7 = 7000 m²
+    </div>
+
+    <p>
+      اگر عرض سرک در بخش‌های مختلف تغییر کند،
+      هر بخش جداگانه محاسبه و سپس جمع می‌شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ حجم طبقات سرک</h2>
+
+    <p>
+      برای یک طبقه با ضخامت ثابت، حجم از ضرب مساحت
+      در ضخامت به دست می‌آید.
+    </p>
+
+    <div class="formula">
+      V = L × W × T
+    </div>
+
+    <p>
+      اگر طول سرک ۱۰۰۰ متر، عرض ۷ متر و ضخامت طبقهٔ جغل
+      ۰٫۱۵ متر باشد:
+    </p>
+
+    <div class="formula">
+      V = 1000 × 7 × 0.15
+      <br>
+      V = 1050 m³
+    </div>
+
+    <p>
+      برای طبقهٔ اساس با ضخامت ۰٫۲۰ متر:
+    </p>
+
+    <div class="formula">
+      V = 1000 × 7 × 0.20
+      <br>
+      V = 1400 m³
+    </div>
+
+    <div class="guide-note">
+      ضخامت در این محاسبه، ضخامت نهایی و متراکم‌شدهٔ طبقه است.
+      برای تعیین مقدار مواد انتقالی به کارگاه، باید ضریب تراکم
+      و وضعیت مواد مطابق نتایج آزمایش و مشخصات پروژه در نظر گرفته شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبهٔ خاک‌برداری و خاک‌ریزی</h2>
+
+    <p>
+      در مسیرهایی که عرض و عمق خاک‌برداری ثابت باشد،
+      حجم خاک‌برداری از رابطهٔ زیر محاسبه می‌شود:
+    </p>
+
+    <div class="formula">
+      V = L × W × D
+    </div>
+
+    <p>
+      اگر طول مسیر ۱۰۰ متر، عرض ۸ متر و عمق متوسط خاک‌برداری
+      ۰٫۵ متر باشد:
+    </p>
+
+    <div class="formula">
+      V = 100 × 8 × 0.5 = 400 m³
+    </div>
+
+    <h3>محاسبه در مقاطع مختلف</h3>
+
+    <p>
+      اگر مساحت مقطع خاک‌برداری در ابتدا و انتهای یک بخش
+      متفاوت باشد، می‌توان از روش مساحت متوسط مقاطع استفاده کرد:
+    </p>
+
+    <div class="formula">
+      V = ((A1 + A2) ÷ 2) × L
+    </div>
+
+    <p>
+      فرض شود مساحت مقطع اول ۱۲ متر مربع، مساحت مقطع دوم
+      ۱۸ متر مربع و فاصلهٔ میان آن‌ها ۲۰ متر باشد:
+    </p>
+
+    <div class="formula">
+      V = ((12 + 18) ÷ 2) × 20
+      <br>
+      V = 300 m³
+    </div>
+
+    <div class="guide-note">
+      در مسیرهای طولانی و دارای تغییرات زیاد سطح زمین،
+      محاسبه باید بر اساس مقاطع عرضی متعدد انجام شود.
+      روش مساحت متوسط مقاطع برای برآورد ابتدایی است؛
+      در پروژه‌های دقیق ممکن است روش‌های پیشرفته‌تر لازم باشد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبهٔ مقدار قیراندازی</h2>
+
+    <p>
+      در محاسبهٔ مقدار قیر یا مواد پوششی، مساحت سطح و نرخ
+      پاشش تعیین‌شده در مشخصات پروژه در نظر گرفته می‌شود.
+    </p>
+
+    <div class="formula">
+      Q = A × R
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامه</th>
+        <th>تشریح</th>
+      </tr>
+      <tr>
+        <td>Q</td>
+        <td>مقدار مواد قیری</td>
+      </tr>
+      <tr>
+        <td>A</td>
+        <td>مساحت سطح به متر مربع</td>
+      </tr>
+      <tr>
+        <td>R</td>
+        <td>نرخ پاشش به لیتر در متر مربع</td>
+      </tr>
+    </table>
+
+    <h3>مثال آموزشی</h3>
+
+    <p>
+      اگر مساحت سطح ۷۰۰۰ متر مربع و نرخ فرضی پاشش
+      ۰٫۸ لیتر در متر مربع باشد:
+    </p>
+
+    <div class="formula">
+      Q = 7000 × 0.8
+      <br>
+      Q = 5600 litres
+    </div>
+
+    <div class="guide-note">
+      نرخ پاشش ۰٫۸ لیتر در این مثال صرفاً فرض آموزشی است.
+      نرخ واقعی باید بر اساس نوع عملیات، نوع مواد قیری،
+      وضعیت سطح و مشخصات تخنیکی پروژه تعیین شود.
+      برای مواد امولسیونی، مقدار مواد باقی‌ماندهٔ قیر
+      با مقدار محلول پاشیده‌شده یکسان نیست.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبهٔ وزن مخلوط آسفالتی</h2>
+
+    <p>
+      اگر حجم مخلوط آسفالتی و وزن مخصوص حجمی مخلوط متراکم‌شده
+      معلوم باشد، وزن آن از رابطهٔ زیر به دست می‌آید:
+    </p>
+
+    <div class="formula">
+      M = V × ρ
+    </div>
+
+    <p>
+      فرض شود حجم لایهٔ آسفالتی ۷۰۰ متر مکعب و وزن مخصوص
+      حجمی آن ۲٫۴ تن در متر مکعب باشد:
+    </p>
+
+    <div class="formula">
+      M = 700 × 2.4
+      <br>
+      M = 1680 tonnes
+    </div>
+
+    <div class="guide-note">
+      وزن مخصوص ۲٫۴ تن در متر مکعب فقط فرض این مثال است.
+      مقدار واقعی باید از طرح مخلوط آسفالتی و نتایج آزمایش
+      تعیین شود. برای مقدار تولید و انتقال، ضایعات و شرایط
+      اجرایی نیز جداگانه بررسی گردد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. نکات مهم اجرایی و کنترول کیفیت</h2>
+
+    <ul>
+      <li>بستر سرک باید مطابق تراز و شیب طرح آماده شود.</li>
+      <li>مواد خاک‌ریزی باید از نظر نوع، رطوبت و قابلیت تراکم بررسی شوند.</li>
+      <li>تراکم هر طبقه مطابق مشخصات پروژه و نتایج آزمایش کنترول گردد.</li>
+      <li>ضخامت طبقات پس از تراکم اندازه‌گیری و ثبت شود.</li>
+      <li>مواد جغل و اساس باید از نگاه دانه‌بندی و کیفیت بررسی شوند.</li>
+      <li>در قیراندازی، درجه حرارت، نرخ پاشش و یکنواختی اجرا کنترول شود.</li>
+      <li>در آسفالت‌ریزی، دما، ضخامت، تراکم و همواری سطح بررسی گردد.</li>
+      <li>آب‌روها و سیستم زهکشی سرک باید مطابق نقشه اجرا شوند.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. مراجع و معیارهای تخنیکی</h2>
+
+    <ul>
+      <li>نقشه‌های مسیر، پروفایل طولی و مقاطع عرضی تأییدشده.</li>
+      <li>مشخصات تخنیکی پروژه و شرایط قرارداد.</li>
+      <li>نتایج آزمایش خاک، دانه‌بندی، تراکم و طرح مخلوط آسفالتی.</li>
+      <li>معیارهای وزارت فواید عامه و معیارهای ملی افغانستان، در صورت تطبیق.</li>
+      <li>معیارهای AASHTO یا ASTM، در صورتی که در اسناد پروژه ذکر شده باشند.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. محدودیت محاسبات</h2>
+
+    <p>
+      محاسبات این صفحه برای برآورد ابتدایی مقدار کار و مواد است.
+      طراحی ضخامت طبقات سرک، تعیین نوع مصالح، نرخ قیراندازی،
+      تراکم مورد نیاز و ظرفیت باربری باید بر اساس بررسی‌های
+      تخنیکی، آزمایش‌ها و نقشه‌های تأییدشده انجام شود.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">← بازگشت به ابزارهای محاسباتی</a>
+
+</main>
+
+</body>
+</html>

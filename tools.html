@@ -1,0 +1,2052 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ابزارهای محاسباتی انجنیری ساختمانی افغانستان؛ محاسبه کانکریت، سیخ‌گول، مساحت و تبدیل واحدها.">
+  <title>ابزارهای محاسباتی انجنیری | AfghanCivil</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+
+<!-- Header -->
+  <header class="site-header">
+    <div class="container">
+
+      <div class="header-inner">
+
+        <a class="logo" href="index.html">
+          <span class="logo-text">AfghanCivil</span>
+          <span class="logo-subtitle">
+            دانشنامه انجنیری ساختمانی افغانستان
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="منوی اصلی">
+
+          <a href="index.html">صفحه اصلی</a>
+          <a href="#topics">موضوعات انجنیری</a>
+          <a href="#project-organization">تکنالوژی و سازماندهی پروژه</a>
+          <a href="#tools">ابزارهای محاسباتی</a>
+          <a href="projects.html">پروژه‌ها</a>
+          
+<a href="engineering-library.html">کتابخانه انجنیری</a>
+
+          <a href="about.html">درباره ما</a>
+          <a href="contact.html">ارتباط با ما</a>
+
+          
+<div class="language-selector">
+
+  <label for="language-select">زبان:</label>
+
+  <select id="language-select"
+          aria-label="انتخاب زبان"
+          onchange="if(this.value) window.location.href=this.value;">
+
+    <option value="index.html" selected>دری</option>
+
+    <option value="en/index.html" lang="en" dir="ltr">
+      English
+    </option>
+
+    <option value="ar/index.html" lang="ar" dir="rtl">
+      العربية
+    </option>
+
+  </select>
+
+</div>
+
+
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="container">
+      <h1 style="direction: rtl; text-align: right;">
+  ابزارهای محاسباتی انجنیری
+</h1>
+      <p>
+        ابزارهای مقدماتی برای محاسبه احجام، مساحت‌ها،
+        وزن سیخ‌گول و تبدیل واحدهای ساختمانی.
+      </p>
+    </div>
+  </section>
+  <section class="section section-light">
+  <div class="container">
+
+    <div class="section-heading" style="text-align: right;">
+  <h2>انتخاب بخش مورد نظر</h2>
+  <p>
+    لطفاً یکی از بخش‌های زیر را برای استفاده از ابزارها
+    یا مطالعهٔ آموزش‌های تخنیکی انتخاب کنید.
+  </p>
+</div>
+
+    <div class="content-grid">
+
+      <div class="content-card">
+        <h3>۱. ابزارهای محاسباتی انجنیری</h3>
+        <p>
+          استفاده از ۳۴ ابزار محاسباتی برای احجام،
+          مساحت‌ها، وزن سیخ‌گول، مواد ساختمانی و
+          سایر محاسبات انجنیری.
+        </p>
+        <a href="#calculators" class="btn btn-primary">
+          ورود به ابزارهای محاسباتی
+        </a>
+      </div>
+
+      <div class="content-card">
+        <h3>۲. مرکز آموزش و تشریحات محاسباتی</h3>
+        <p>
+          مطالعهٔ فورمول‌ها، روش‌های محاسبه،
+          مثال‌های عملی و نکات تخنیکی مربوط به
+          ۳۴ ابزار محاسباتی.
+        </p>
+        <a href="#education-center" class="btn btn-primary">
+          ورود به مرکز آموزش
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <section class="section" id="calculators">
+    <div class="container">
+
+      <div class="section-heading">
+        <h2>ابزارهای محاسباتی</h2>
+        <p>
+          معلومات مورد نیاز را وارد کنید و دکمه محاسبه
+          را فشار دهید تا نتیجه نمایش داده شود.
+        </p>
+      </div>
+
+      <div class="tools-grid">
+
+<!-- ابزار ۱: حجم کانکریت -->
+<article class="card calculator-card" data-calc="concrete">
+          <h3>۱. محاسبه حجم کانکریت</h3>
+          <p>محاسبه حجم کانکریت برای یک یا چند عضو مستطیلی.</p>
+
+          <label for="concrete-length">طول (متر)</label>
+          <input id="concrete-length" type="number" min="0" step="any" placeholder="مثلاً 5">
+
+          <label for="concrete-width">عرض (متر)</label>
+          <input id="concrete-width" type="number" min="0" step="any" placeholder="مثلاً 3">
+
+          <label for="concrete-height">ضخامت یا ارتفاع (متر)</label>
+          <input id="concrete-height" type="number" min="0" step="any" placeholder="مثلاً 0.2">
+
+          <label for="concrete-quantity">تعداد اعضا</label>
+          <input id="concrete-quantity" type="number" min="1" step="1" value="1">
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="concrete">محاسبه حجم</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="concrete-result" aria-live="polite">
+            نتیجه محاسبه در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+
+<!-- ابزار ۲: وزن سیخ گول -->
+<article class="card calculator-card" data-calc="steel">
+          <h3>۲. محاسبه وزن سیخ‌گول</h3>
+          <p>محاسبه وزن تقریبی سیخ‌گول بر اساس قطر و طول.</p>
+
+          <label for="steel-diameter">قطر سیخ‌گول (ملی‌متر)</label>
+          <input id="steel-diameter" type="number" min="0" step="any" placeholder="مثلاً 16">
+
+          <label for="steel-length">طول هر سیخ (متر)</label>
+          <input id="steel-length" type="number" min="0" step="any" placeholder="مثلاً 12">
+
+          <label for="steel-quantity">تعداد سیخ‌ها</label>
+          <input id="steel-quantity" type="number" min="1" step="1" value="1">
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="steel">محاسبه وزن</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="steel-result" aria-live="polite">
+            نتیجه محاسبه در این بخش نمایش داده می‌شود.
+          </div>
+
+        </article>
+
+<!-- ابزار ۳: مساحت مستطیل -->
+<article class="card calculator-card" data-calc="area">
+          <h3>۳. محاسبه مساحت مستطیل</h3>
+          <p>محاسبه مساحت یک ساحه مستطیلی.</p>
+
+          <label for="area-length">طول (متر)</label>
+          <input id="area-length" type="number" min="0" step="any" placeholder="مثلاً 10">
+
+          <label for="area-width">عرض (متر)</label>
+          <input id="area-width" type="number" min="0" step="any" placeholder="مثلاً 8">
+
+                    <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="area">محاسبه مساحت</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="area-result" aria-live="polite">
+            نتیجه محاسبه در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+
+<!-- ابزار ۴: تبدیل واحد -->
+<article class="card calculator-card" data-calc="unit">
+          <h3>۴. تبدیل واحد طول</h3>
+          <p>تبدیل واحدهای ملی‌متر، سانتی‌متر، متر و کیلومتر.</p>
+
+          <label for="unit-value">مقدار</label>
+          <input id="unit-value" type="number" min="0" step="any" placeholder="مقدار را وارد کنید">
+
+          <label for="unit-from">واحد مبدأ</label>
+          <select id="unit-from">
+            <option value="mm">ملی‌متر (mm)</option>
+            <option value="cm">سانتی‌متر (cm)</option>
+            <option value="m" selected>متر (m)</option>
+            <option value="km">کیلومتر (km)</option>
+          </select>
+
+          <label for="unit-to">واحد مقصد</label>
+          <select id="unit-to">
+            <option value="mm">ملی‌متر (mm)</option>
+            <option value="cm">سانتی‌متر (cm)</option>
+            <option value="m">متر (m)</option>
+            <option value="km">کیلومتر (km)</option>
+          </select>
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="unit">تبدیل واحد</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="unit-result" aria-live="polite">
+            نتیجه تبدیل واحد در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+        
+<!-- ابزار ۵: حجم خاک‌برداری -->
+<article class="card calculator-card" data-calc="excavation">
+          <h3>۵. محاسبه حجم خاک‌برداری</h3>
+          <p>محاسبه حجم خاک‌برداری برای گودال یا ترانشه مستطیلی.</p>
+
+          <label for="exc-length">طول (متر)</label>
+          <input id="exc-length" type="number" min="0" step="any" placeholder="مثلاً 10">
+
+          <label for="exc-width">عرض (متر)</label>
+          <input id="exc-width" type="number" min="0" step="any" placeholder="مثلاً 5">
+
+          <label for="exc-depth">عمق (متر)</label>
+          <input id="exc-depth" type="number" min="0" step="any" placeholder="مثلاً 2">
+
+          <label for="exc-quantity">تعداد گودال‌ها</label>
+          <input id="exc-quantity" type="number" min="1" step="1" value="1">
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="excavation">محاسبه حجم</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="exc-result" aria-live="polite">
+            نتیجه محاسبه در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+
+<!-- ابزار ۶: محاسبه شیب -->
+<article class="card calculator-card" data-calc="slope">
+          <h3>۶. محاسبه شیب به فیصدی</h3>
+          <p>محاسبه فیصدی شیب بر اساس تفاوت ارتفاع و فاصله افقی.</p>
+
+          <label for="slope-rise">تفاوت ارتفاع (متر)</label>
+          <input id="slope-rise" type="number" min="0" step="any" placeholder="مثلاً 2">
+
+          <label for="slope-run">فاصله افقی (متر)</label>
+          <input id="slope-run" type="number" min="0" step="any" placeholder="مثلاً 20">
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="slope">محاسبه شیب</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="slope-result" aria-live="polite">
+            نتیجه محاسبه در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+
+<!-- ابزار ۷: تعداد خشت یا بلاک -->
+<article class="card calculator-card" data-calc="brick">
+          <h3>۷. محاسبه تعداد خشت یا بلاک دیوار</h3>
+          <p>برآورد تعداد واحدهای دیوارچینی با درنظرگرفتن بازشوها و ضایعات.</p>
+
+          <label for="brick-wall-length">طول دیوار (متر)</label>
+          <input id="brick-wall-length" type="number" min="0" step="any" placeholder="مثلاً 6">
+
+          <label for="brick-wall-height">ارتفاع دیوار (متر)</label>
+          <input id="brick-wall-height" type="number" min="0" step="any" placeholder="مثلاً 3">
+
+          <label for="brick-opening-area">مجموع مساحت دروازه و کلکین (متر مربع)</label>
+          <input id="brick-opening-area" type="number" min="0" step="any" value="0">
+
+          <label for="brick-unit-length">طول خشت یا بلاک (سانتی‌متر)</label>
+          <input id="brick-unit-length" type="number" min="0" step="any" placeholder="مثلاً 40">
+
+          <label for="brick-unit-height">ارتفاع خشت یا بلاک (سانتی‌متر)</label>
+          <input id="brick-unit-height" type="number" min="0" step="any" placeholder="مثلاً 20">
+
+          <label for="brick-joint">ضخامت درز ملات (سانتی‌متر)</label>
+          <input id="brick-joint" type="number" min="0" step="any" value="1">
+
+          <label for="brick-waste">فیصدی ضایعات (%)</label>
+          <input id="brick-waste" type="number" min="0" max="100" step="any" value="5">
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="brick">محاسبه تعداد</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="brick-result" aria-live="polite">
+            نتیجه محاسبه در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+
+<!-- ابزار ۸: برآورد مصالح کانکریت -->
+<article class="card calculator-card" data-calc="mix">
+          <h3>۸. برآورد مصالح کانکریت</h3>
+          <p>محاسبه تقریبی سمنت، ریگ و جغل بر اساس نسبت حجمی مخلوط.</p>
+
+          <label for="mix-volume">حجم کانکریت (متر مکعب)</label>
+          <input id="mix-volume" type="number" min="0" step="any" placeholder="مثلاً 1">
+
+          <label for="mix-cement">سهم سمنت در نسبت مخلوط</label>
+          <input id="mix-cement" type="number" min="0" step="any" value="1">
+
+          <label for="mix-sand">سهم ریگ در نسبت مخلوط</label>
+          <input id="mix-sand" type="number" min="0" step="any" value="2">
+
+          <label for="mix-gravel">سهم جغل در نسبت مخلوط</label>
+          <input id="mix-gravel" type="number" min="0" step="any" value="4">
+
+          <label for="mix-dry-factor">ضریب حجم خشک</label>
+          <input id="mix-dry-factor" type="number" min="0" step="any" value="1.54">
+
+          <label for="mix-bag-weight">وزن هر بوری سمنت (کیلوگرام)</label>
+          <input id="mix-bag-weight" type="number" min="0" step="any" value="50">
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="mix">محاسبه مصالح</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="mix-result" aria-live="polite">
+            نتیجه محاسبه در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+        
+        
+<!-- ابزار ۹: پوشش دیوار -->
+<article class="card calculator-card" data-calc="wall-cover">
+          <h3>۹. محاسبه پوشش دیوار</h3>
+          <p>محاسبه مساحت و حجم پوشش دیوار بر اساس طول، ارتفاع و ضخامت.</p>
+
+          <label for="wc-length">طول دیوار (متر)</label>
+          <input id="wc-length" type="number" min="0" step="any" placeholder="مثلاً 8">
+
+          <label for="wc-height">ارتفاع دیوار (متر)</label>
+          <input id="wc-height" type="number" min="0" step="any" placeholder="مثلاً 3">
+
+          <label for="wc-thickness">ضخامت پوشش (ملی‌متر)</label>
+          <input id="wc-thickness" type="number" min="0" step="any" placeholder="مثلاً 15">
+
+          <label for="wc-openings">مجموع مساحت بازشوها (متر مربع)</label>
+          <input id="wc-openings" type="number" min="0" step="any" value="0">
+
+          <label for="wc-sides">تعداد سطوح پوشش</label>
+          <select id="wc-sides">
+            <option value="1">یک سطح</option>
+            <option value="2">دو سطح</option>
+          </select>
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="wall-cover">محاسبه پوشش</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="wc-result" aria-live="polite">
+            نتیجه محاسبه در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+
+<!-- ابزار ۱۰: قالب‌بندی -->
+<article class="card calculator-card" data-calc="formwork">
+          <h3>۱۰. محاسبه مساحت قالب‌بندی</h3>
+          <p>محاسبه تقریبی قالب‌بندی ستون، تیر و سلب.</p>
+
+          <h4>ستون</h4>
+          <label for="fw-col-width">عرض ستون (متر)</label>
+          <input id="fw-col-width" type="number" min="0" step="any" placeholder="مثلاً 0.3">
+
+          <label for="fw-col-depth">عمق ستون (متر)</label>
+          <input id="fw-col-depth" type="number" min="0" step="any" placeholder="مثلاً 0.4">
+
+          <label for="fw-col-height">ارتفاع ستون (متر)</label>
+          <input id="fw-col-height" type="number" min="0" step="any" placeholder="مثلاً 3">
+
+          <label for="fw-col-count">تعداد ستون</label>
+          <input id="fw-col-count" type="number" min="1" step="1" value="1">
+
+          <h4>تیر</h4>
+          <label for="fw-beam-width">عرض تیر (متر)</label>
+          <input id="fw-beam-width" type="number" min="0" step="any" placeholder="مثلاً 0.25">
+
+          <label for="fw-beam-depth">عمق تیر (متر)</label>
+          <input id="fw-beam-depth" type="number" min="0" step="any" placeholder="مثلاً 0.5">
+
+          <label for="fw-beam-length">طول تیر (متر)</label>
+          <input id="fw-beam-length" type="number" min="0" step="any" placeholder="مثلاً 5">
+
+          <label for="fw-beam-count">تعداد تیر</label>
+          <input id="fw-beam-count" type="number" min="1" step="1" value="1">
+
+          <h4>سلب</h4>
+          <label for="fw-slab-length">طول سلب (متر)</label>
+          <input id="fw-slab-length" type="number" min="0" step="any" placeholder="مثلاً 5">
+
+          <label for="fw-slab-width">عرض سلب (متر)</label>
+          <input id="fw-slab-width" type="number" min="0" step="any" placeholder="مثلاً 4">
+
+          <label for="fw-slab-count">تعداد سلب</label>
+          <input id="fw-slab-count" type="number" min="1" step="1" value="1">
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="formwork">محاسبه قالب‌بندی</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="formwork-result" aria-live="polite">
+            نتیجه محاسبه در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+
+<!-- ابزار ۱۱: جدول مقادیر کار BOQ -->
+<article class="card calculator-card" data-calc="boq">
+          <h3>۱۱. جدول مقادیر کار (BOQ)</h3>
+          <p>محاسبه مقدار، نرخ و قیمت مجموعی سه قلم کاری.</p>
+
+          <h4>قلم اول</h4>
+          <label for="boq-desc-1">شرح کار</label>
+          <input id="boq-desc-1" type="text" placeholder="مثلاً خاک‌برداری">
+
+          <label for="boq-unit-1">واحد</label>
+          <input id="boq-unit-1" type="text" placeholder="m³">
+
+          <label for="boq-qty-1">مقدار</label>
+          <input id="boq-qty-1" type="number" min="0" step="any" placeholder="100">
+
+          <label for="boq-rate-1">نرخ واحد (AFN)</label>
+          <input id="boq-rate-1" type="number" min="0" step="any" placeholder="200">
+
+          <h4>قلم دوم</h4>
+          <label for="boq-desc-2">شرح کار</label>
+          <input id="boq-desc-2" type="text" placeholder="مثلاً کانکریت‌ریزی">
+
+          <label for="boq-unit-2">واحد</label>
+          <input id="boq-unit-2" type="text" placeholder="m³">
+
+          <label for="boq-qty-2">مقدار</label>
+          <input id="boq-qty-2" type="number" min="0" step="any" placeholder="20">
+
+          <label for="boq-rate-2">نرخ واحد (AFN)</label>
+          <input id="boq-rate-2" type="number" min="0" step="any" placeholder="5000">
+
+          <h4>قلم سوم</h4>
+          <label for="boq-desc-3">شرح کار</label>
+          <input id="boq-desc-3" type="text" placeholder="مثلاً سیخ‌گول">
+
+          <label for="boq-unit-3">واحد</label>
+          <input id="boq-unit-3" type="text" placeholder="kg">
+
+          <label for="boq-qty-3">مقدار</label>
+          <input id="boq-qty-3" type="number" min="0" step="any" placeholder="1500">
+
+          <label for="boq-rate-3">نرخ واحد (AFN)</label>
+          <input id="boq-rate-3" type="number" min="0" step="any" placeholder="80">
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="boq">محاسبه BOQ</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+          </div>
+
+          <div class="result" id="boq-result" aria-live="polite">
+            نتیجه جدول مقادیر کار در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+
+<!-- ابزار ۱۲: جدول برش و خم سیخ‌گول BBS -->
+<article class="card calculator-card" data-calc="bbs">
+          <h3>۱۲. جدول برش و خم سیخ‌گول (BBS)</h3>
+          <p>محاسبه طول مجموعی و وزن تقریبی سیخ‌گول برای پنج ردیف.</p>
+
+          <div class="notice">
+            <p>قطر به ملی‌متر و طول برش هر سیخ به متر وارد شود. طول برش باید با درنظرگرفتن قلاب‌ها و خم‌ها از نقشه تعیین گردد.</p>
+          </div>
+
+          <h4>ردیف اول</h4>
+          <label for="bbs-mark-1">علامت سیخ</label>
+          <input id="bbs-mark-1" type="text" placeholder="B1">
+          <label for="bbs-shape-1">شکل یا توضیح</label>
+          <input id="bbs-shape-1" type="text" placeholder="مستقیم">
+          <label for="bbs-diameter-1">قطر (ملی‌متر)</label>
+          <input id="bbs-diameter-1" type="number" min="0" step="any">
+          <label for="bbs-length-1">طول برش (متر)</label>
+          <input id="bbs-length-1" type="number" min="0" step="any">
+          <label for="bbs-quantity-1">تعداد</label>
+          <input id="bbs-quantity-1" type="number" min="1" step="1">
+
+          <h4>ردیف دوم</h4>
+          <label for="bbs-mark-2">علامت سیخ</label>
+          <input id="bbs-mark-2" type="text">
+          <label for="bbs-shape-2">شکل یا توضیح</label>
+          <input id="bbs-shape-2" type="text">
+          <label for="bbs-diameter-2">قطر (ملی‌متر)</label>
+          <input id="bbs-diameter-2" type="number" min="0" step="any">
+          <label for="bbs-length-2">طول برش (متر)</label>
+          <input id="bbs-length-2" type="number" min="0" step="any">
+          <label for="bbs-quantity-2">تعداد</label>
+          <input id="bbs-quantity-2" type="number" min="1" step="1">
+
+          <h4>ردیف سوم</h4>
+          <label for="bbs-mark-3">علامت سیخ</label>
+          <input id="bbs-mark-3" type="text">
+          <label for="bbs-shape-3">شکل یا توضیح</label>
+          <input id="bbs-shape-3" type="text">
+          <label for="bbs-diameter-3">قطر (ملی‌متر)</label>
+          <input id="bbs-diameter-3" type="number" min="0" step="any">
+          <label for="bbs-length-3">طول برش (متر)</label>
+          <input id="bbs-length-3" type="number" min="0" step="any">
+          <label for="bbs-quantity-3">تعداد</label>
+          <input id="bbs-quantity-3" type="number" min="1" step="1">
+
+          <h4>ردیف چهارم</h4>
+          <label for="bbs-mark-4">علامت سیخ</label>
+          <input id="bbs-mark-4" type="text">
+          <label for="bbs-shape-4">شکل یا توضیح</label>
+          <input id="bbs-shape-4" type="text">
+          <label for="bbs-diameter-4">قطر (ملی‌متر)</label>
+          <input id="bbs-diameter-4" type="number" min="0" step="any">
+          <label for="bbs-length-4">طول برش (متر)</label>
+          <input id="bbs-length-4" type="number" min="0" step="any">
+          <label for="bbs-quantity-4">تعداد</label>
+          <input id="bbs-quantity-4" type="number" min="1" step="1">
+
+          <h4>ردیف پنجم</h4>
+          <label for="bbs-mark-5">علامت سیخ</label>
+          <input id="bbs-mark-5" type="text">
+          <label for="bbs-shape-5">شکل یا توضیح</label>
+          <input id="bbs-shape-5" type="text">
+          <label for="bbs-diameter-5">قطر (ملی‌متر)</label>
+          <input id="bbs-diameter-5" type="number" min="0" step="any">
+          <label for="bbs-length-5">طول برش (متر)</label>
+          <input id="bbs-length-5" type="number" min="0" step="any">
+          <label for="bbs-quantity-5">تعداد</label>
+          <input id="bbs-quantity-5" type="number" min="1" step="1">
+
+          <div class="calculator-actions">
+            <button class="btn btn-primary" type="button" data-calc="bbs">محاسبه BBS</button>
+            <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+            <button class="btn btn-secondary" type="button" onclick="window.print()">چاپ جدول</button>
+          </div>
+
+          <div class="result" id="bbs-result" aria-live="polite">
+            جدول برش و خم در این بخش نمایش داده می‌شود.
+          </div>
+        </article>
+
+<!-- ابزار ۱۳: متره کانکریت اجزای ساختمان -->
+<article class="card calculator-card" data-calc="structural-concrete">
+      <h2>۱۳. متره کانکریت اجزای ساختمان</h2>
+      <p>حجم کانکریت تهداب، ستون، تیر و سلب را جداگانه و مجموعی محاسبه کنید.</p>
+
+      <h3>تهداب</h3>
+      <label>طول (متر)</label>
+      <input id="scf-foundation-l" type="number" step="any" value="0">
+      <label>عرض (متر)</label>
+      <input id="scf-foundation-w" type="number" step="any" value="0">
+      <label>ضخامت (متر)</label>
+      <input id="scf-foundation-h" type="number" step="any" value="0">
+      <label>تعداد</label>
+      <input id="scf-foundation-n" type="number" value="0">
+
+      <h3>ستون</h3>
+      <label>طول یا بُعد اول (متر)</label>
+      <input id="scf-column-l" type="number" step="any" value="0">
+      <label>عرض یا بُعد دوم (متر)</label>
+      <input id="scf-column-w" type="number" step="any" value="0">
+      <label>ارتفاع (متر)</label>
+      <input id="scf-column-h" type="number" step="any" value="0">
+      <label>تعداد</label>
+      <input id="scf-column-n" type="number" value="0">
+
+      <h3>تیر</h3>
+      <label>عرض (متر)</label>
+      <input id="scf-beam-l" type="number" step="any" value="0">
+      <label>ارتفاع (متر)</label>
+      <input id="scf-beam-w" type="number" step="any" value="0">
+      <label>طول (متر)</label>
+      <input id="scf-beam-h" type="number" step="any" value="0">
+      <label>تعداد</label>
+      <input id="scf-beam-n" type="number" value="0">
+
+      <h3>سلب</h3>
+      <label>طول (متر)</label>
+      <input id="scf-slab-l" type="number" step="any" value="0">
+      <label>عرض (متر)</label>
+      <input id="scf-slab-w" type="number" step="any" value="0">
+      <label>ضخامت (متر)</label>
+      <input id="scf-slab-h" type="number" step="any" value="0">
+      <label>تعداد</label>
+      <input id="scf-slab-n" type="number" value="0">
+
+      <button type="button" class="btn btn-primary" data-calc="structural-concrete">محاسبه حجم کانکریت</button>
+      <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+      <div id="structural-concrete-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+      </div>
+    </article>
+
+<!-- ابزار ۱۴: تحلیل نرخ واحد -->
+<article class="card calculator-card" data-calc="rate-analysis">
+  <h2>۱۴. تحلیل نرخ واحد کار</h2>
+  <p>مصارف مواد، کارگر، تجهیزات و انتقال را جمع کرده و مصارف اضافی و مفاد را محاسبه کنید.</p>
+
+  <label>شرح کار</label>
+  <input id="ra-description" type="text" placeholder="مثلاً یک متر مکعب کانکریت">
+  <label>واحد</label>
+  <input id="ra-unit" type="text" placeholder="مثلاً m³">
+
+  <label>مصارف مواد (افغانی)</label>
+  <input id="ra-materials" type="number" step="any" value="0">
+  <label>مصارف کارگر (افغانی)</label>
+  <input id="ra-labour" type="number" step="any" value="0">
+  <label>مصارف تجهیزات (افغانی)</label>
+  <input id="ra-equipment" type="number" step="any" value="0">
+  <label>مصارف انتقال (افغانی)</label>
+  <input id="ra-transport" type="number" step="any" value="0">
+  <label>مصارف اضافی (فیصدی)</label>
+  <input id="ra-overhead" type="number" step="any" value="0">
+  <label>مفاد (فیصدی)</label>
+  <input id="ra-profit" type="number" step="any" value="0">
+
+  <button type="button" class="btn btn-primary" data-calc="rate-analysis">تحلیل نرخ واحد</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="rate-analysis-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار ۱۵: احجام تهداب و خاک‌برداری -->
+<article class="card calculator-card" data-calc="foundation">
+  <h2>۱۵. احجام تهداب و خاک‌برداری</h2>
+  <p>حجم خاک‌برداری، کانکریت مگر، تهداب اصلی، خاک‌پرکنی و قالب‌بندی جانبی تهداب را محاسبه کنید.</p>
+
+  <h3>خاک‌برداری</h3>
+  <label>طول گودال (متر)</label>
+  <input id="fd-exc-length" type="number" step="any" value="0">
+  <label>عرض گودال (متر)</label>
+  <input id="fd-exc-width" type="number" step="any" value="0">
+  <label>عمق گودال (متر)</label>
+  <input id="fd-exc-depth" type="number" step="any" value="0">
+  <label>تعداد</label>
+  <input id="fd-exc-quantity" type="number" value="1">
+
+  <h3>کانکریت مگر</h3>
+  <label>طول (متر)</label>
+  <input id="fd-blind-length" type="number" step="any" value="0">
+  <label>عرض (متر)</label>
+  <input id="fd-blind-width" type="number" step="any" value="0">
+  <label>ضخامت (متر)</label>
+  <input id="fd-blind-thickness" type="number" step="any" value="0">
+  <label>تعداد</label>
+  <input id="fd-blind-quantity" type="number" value="1">
+
+  <h3>تهداب اصلی</h3>
+  <label>طول (متر)</label>
+  <input id="fd-foot-length" type="number" step="any" value="0">
+  <label>عرض (متر)</label>
+  <input id="fd-foot-width" type="number" step="any" value="0">
+  <label>ضخامت (متر)</label>
+  <input id="fd-foot-thickness" type="number" step="any" value="0">
+  <label>تعداد</label>
+  <input id="fd-foot-quantity" type="number" value="1">
+
+  <label>محاسبه قالب‌بندی جانبی</label>
+  <select id="fd-formwork-option">
+    <option value="yes">بلی</option>
+    <option value="no">نخیر</option>
+  </select>
+
+  <button type="button" class="btn btn-primary" data-calc="foundation">محاسبه احجام تهداب</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="fd-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار ۱۶: دیوارچینی و مصالح -->
+<article class="card calculator-card" data-calc="masonry">
+  <h2>۱۶. محاسبه دیوارچینی و مصالح</h2>
+  <p>مساحت و حجم دیوار، تعداد خشت یا بلاک، حجم ملات، سمنت و ریگ را برآورد کنید.</p>
+
+  <h3>ابعاد دیوار</h3>
+  <label>طول دیوار (متر)</label>
+  <input id="wm-length" type="number" step="any" value="0">
+  <label>ارتفاع دیوار (متر)</label>
+  <input id="wm-height" type="number" step="any" value="0">
+  <label>ضخامت دیوار (متر)</label>
+  <input id="wm-thickness" type="number" step="any" value="0">
+  <label>مجموع مساحت دروازه و کلکین (متر مربع)</label>
+  <input id="wm-opening-area" type="number" step="any" value="0">
+
+  <h3>ابعاد خشت یا بلاک</h3>
+  <label>طول واحد (سانتی‌متر)</label>
+  <input id="wm-unit-length" type="number" step="any" value="20">
+  <label>ارتفاع واحد (سانتی‌متر)</label>
+  <input id="wm-unit-height" type="number" step="any" value="10">
+  <label>عرض واحد (سانتی‌متر)</label>
+  <input id="wm-unit-width" type="number" step="any" value="10">
+  <label>ضخامت درز ملات (سانتی‌متر)</label>
+  <input id="wm-joint" type="number" step="any" value="1">
+
+  <h3>نسبت و ضریب مصالح</h3>
+  <label>نسبت سمنت</label>
+  <input id="wm-cement-ratio" type="number" step="any" value="1">
+  <label>نسبت ریگ</label>
+  <input id="wm-sand-ratio" type="number" step="any" value="5">
+  <label>ضریب حجم خشک ملات</label>
+  <input id="wm-dry-factor" type="number" step="any" value="1.33">
+  <label>ضایعات خشت یا بلاک (فیصدی)</label>
+  <input id="wm-waste" type="number" step="any" value="5">
+  <label>وزن هر بوری سمنت (کیلوگرام)</label>
+  <input id="wm-bag-weight" type="number" step="any" value="50">
+
+  <button type="button" class="btn btn-primary" data-calc="masonry">محاسبه دیوارچینی</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="wm-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار ۱۷: پلسترکاری و رنگ‌مالی -->
+<article class="card calculator-card" data-calc="plaster-paint">
+  <h2>۱۷. محاسبه پلسترکاری و رنگ‌مالی</h2>
+  <p>مساحت پلستر دیوار و سقف، حجم ملات، مقدار سمنت، ریگ و رنگ مورد نیاز را برآورد کنید.</p>
+
+  <h3>دیوار</h3>
+  <label>طول دیوار (متر)</label>
+  <input id="pc-wall-length" type="number" step="any" value="0">
+  <label>ارتفاع دیوار (متر)</label>
+  <input id="pc-wall-height" type="number" step="any" value="0">
+  <label>مجموع مساحت بازشوها (متر مربع)</label>
+  <input id="pc-wall-openings" type="number" step="any" value="0">
+
+  <h3>سقف</h3>
+  <label>طول سقف (متر)</label>
+  <input id="pc-ceiling-length" type="number" step="any" value="0">
+  <label>عرض سقف (متر)</label>
+  <input id="pc-ceiling-width" type="number" step="any" value="0">
+
+  <h3>ملات پلستر</h3>
+  <label>ضخامت پلستر (میلی‌متر)</label>
+  <input id="pc-plaster-thickness" type="number" step="any" value="15">
+  <label>نسبت سمنت</label>
+  <input id="pc-cement-ratio" type="number" step="any" value="1">
+  <label>نسبت ریگ</label>
+  <input id="pc-sand-ratio" type="number" step="any" value="4">
+  <label>ضریب حجم خشک ملات</label>
+  <input id="pc-dry-factor" type="number" step="any" value="1.33">
+
+  <h3>رنگ‌مالی</h3>
+  <label>تعداد قشرهای رنگ</label>
+  <input id="pc-paint-coats" type="number" value="2">
+  <label>پوشش هر لیتر رنگ (متر مربع)</label>
+  <input id="pc-paint-coverage" type="number" step="any" value="10">
+  <label>ضایعات رنگ (فیصدی)</label>
+  <input id="pc-waste" type="number" step="any" value="10">
+
+  <button type="button" class="btn btn-primary" data-calc="plaster-paint">محاسبه پلستر و رنگ</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="pc-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار ۱۸: احجام سرک و پیاده‌رو -->
+<article class="card calculator-card" data-calc="road">
+  <h2>۱۸. محاسبه احجام سرک و پیاده‌رو</h2>
+  <p>حجم خاک‌برداری، لایه‌های اساس و تحت‌اساس، فرش سرک، پیاده‌رو و جدول کنار سرک را محاسبه کنید.</p>
+
+  <h3>مشخصات سرک</h3>
+  <label>طول سرک (متر)</label>
+  <input id="rd-length" type="number" step="any" value="0">
+  <label>عرض سرک (متر)</label>
+  <input id="rd-width" type="number" step="any" value="0">
+  <label>عمق خاک‌برداری (متر)</label>
+  <input id="rd-exc-depth" type="number" step="any" value="0">
+
+  <h3>ضخامت لایه‌های سرک</h3>
+  <label>ضخامت لایه بستر (Subgrade) (متر)</label>
+  <input id="rd-subgrade" type="number" step="any" value="0">
+  <label>ضخامت تحت‌اساس (Subbase) (متر)</label>
+  <input id="rd-subbase" type="number" step="any" value="0">
+  <label>ضخامت اساس (Base) (متر)</label>
+  <input id="rd-base" type="number" step="any" value="0">
+  <label>ضخامت فرش سرک (متر)</label>
+  <input id="rd-pavement" type="number" step="any" value="0">
+
+  <h3>پیاده‌رو</h3>
+  <label>عرض هر پیاده‌رو (متر)</label>
+  <input id="rd-sidewalk-width" type="number" step="any" value="0">
+  <label>ضخامت پیاده‌رو (متر)</label>
+  <input id="rd-sidewalk-thickness" type="number" step="any" value="0">
+  <label>تعداد پیاده‌روها</label>
+  <input id="rd-sidewalk-count" type="number" value="2">
+
+  <h3>جدول کنار سرک</h3>
+  <label>طول مجموعی جدول (متر)</label>
+  <input id="rd-kerb-length" type="number" step="any" value="0">
+  <label>عرض جدول (متر)</label>
+  <input id="rd-kerb-width" type="number" step="any" value="0">
+  <label>ارتفاع جدول (متر)</label>
+  <input id="rd-kerb-height" type="number" step="any" value="0">
+
+  <button type="button" class="btn btn-primary" data-calc="road">محاسبه احجام سرک</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="rd-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار ۱۹: محاسبه اعضای سازه‌ای -->
+<article class="card calculator-card" data-calc="structural-members">
+  <h2>۱۹. محاسبه کانکریت، قالب‌بندی و سیخ گول اعضای سازه‌ای</h2>
+  <p>حجم کانکریت، مساحت تقریبی قالب‌بندی و وزن تقریبی سیخ گول ستون، تیر و سلب را محاسبه کنید.</p>
+
+  <h3>ستون</h3>
+  <label>عرض ستون (متر)</label>
+  <input id="st-col-width" type="number" step="any" value="0">
+  <label>عمق ستون (متر)</label>
+  <input id="st-col-depth" type="number" step="any" value="0">
+  <label>ارتفاع ستون (متر)</label>
+  <input id="st-col-height" type="number" step="any" value="0">
+  <label>تعداد ستون</label>
+  <input id="st-col-count" type="number" value="1">
+  <label>مقدار سیخ گول (کیلوگرام در هر متر مکعب کانکریت)</label>
+  <input id="st-col-steel" type="number" step="any" value="100">
+
+  <h3>تیر</h3>
+  <label>عرض تیر (متر)</label>
+  <input id="st-beam-width" type="number" step="any" value="0">
+  <label>عمق تیر (متر)</label>
+  <input id="st-beam-depth" type="number" step="any" value="0">
+  <label>طول تیر (متر)</label>
+  <input id="st-beam-length" type="number" step="any" value="0">
+  <label>تعداد تیر</label>
+  <input id="st-beam-count" type="number" value="1">
+  <label>مقدار سیخ گول (کیلوگرام در هر متر مکعب کانکریت)</label>
+  <input id="st-beam-steel" type="number" step="any" value="120">
+
+  <h3>سلب</h3>
+  <label>طول سلب (متر)</label>
+  <input id="st-slab-length" type="number" step="any" value="0">
+  <label>عرض سلب (متر)</label>
+  <input id="st-slab-width" type="number" step="any" value="0">
+  <label>ضخامت سلب (متر)</label>
+  <input id="st-slab-thickness" type="number" step="any" value="0">
+  <label>تعداد سلب</label>
+  <input id="st-slab-count" type="number" value="1">
+  <label>مقدار سیخ گول (کیلوگرام در هر متر مکعب کانکریت)</label>
+  <input id="st-slab-steel" type="number" step="any" value="100">
+
+  <button type="button" class="btn btn-primary" data-calc="structural-members">محاسبه اعضای سازه‌ای</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="st-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار ۲۰: دیوار استنادی کانکریتی -->
+<article class="card calculator-card" data-calc="retaining-wall">
+  <h2>۲۰. محاسبه دیوار استنادی کانکریتی</h2>
+  <p>حجم بدنه دیوار، تهداب، خاک‌برداری، خاک‌پرکنی، قالب‌بندی و وزن تقریبی سیخ گول را برآورد کنید.</p>
+
+  <h3>بدنه دیوار</h3>
+  <label>طول دیوار (متر)</label>
+  <input id="rw-length" type="number" step="any" value="0">
+  <label>ارتفاع دیوار (متر)</label>
+  <input id="rw-height" type="number" step="any" value="0">
+  <label>ضخامت بالای دیوار (متر)</label>
+  <input id="rw-top-thickness" type="number" step="any" value="0">
+  <label>ضخامت پایین دیوار (متر)</label>
+  <input id="rw-bottom-thickness" type="number" step="any" value="0">
+
+  <h3>تهداب دیوار</h3>
+  <label>عرض تهداب (متر)</label>
+  <input id="rw-base-width" type="number" step="any" value="0">
+  <label>ضخامت تهداب (متر)</label>
+  <input id="rw-base-thickness" type="number" step="any" value="0">
+
+  <h3>خاک‌برداری</h3>
+  <label>عرض گودال خاک‌برداری (متر)</label>
+  <input id="rw-exc-width" type="number" step="any" value="0">
+  <label>عمق گودال خاک‌برداری (متر)</label>
+  <input id="rw-exc-depth" type="number" step="any" value="0">
+
+  <h3>سیخ گول و قالب‌بندی</h3>
+  <label>مقدار سیخ گول (کیلوگرام در هر متر مکعب کانکریت)</label>
+  <input id="rw-steel-rate" type="number" step="any" value="100">
+  <label>محاسبه قالب‌بندی جانبی</label>
+  <select id="rw-formwork">
+    <option value="yes">بلی</option>
+    <option value="no">نخیر</option>
+  </select>
+
+  <button type="button" class="btn btn-primary" data-calc="retaining-wall">محاسبه دیوار استنادی</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="rw-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار ۲۱: پلچک یا آب‌گذر مستطیلی -->
+<article class="card calculator-card" data-calc="culvert">
+  <h2>۲۱. محاسبه پلچک یا آب‌گذر مستطیلی</h2>
+  <p>حجم کانکریت کف، سقف، دیوارهای جانبی و دیوارهای انتهایی آب‌گذر را برآورد کنید.</p>
+
+  <label>طول آب‌گذر (متر)</label>
+  <input id="cv-length" type="number" step="any" value="0">
+
+  <label>عرض خالص داخلی آب‌گذر (متر)</label>
+  <input id="cv-width" type="number" step="any" value="0">
+
+  <label>ارتفاع خالص داخلی آب‌گذر (متر)</label>
+  <input id="cv-height" type="number" step="any" value="0">
+
+  <label>ضخامت کف (متر)</label>
+  <input id="cv-base-thickness" type="number" step="any" value="0">
+
+  <label>ضخامت سقف (متر)</label>
+  <input id="cv-top-thickness" type="number" step="any" value="0">
+
+  <label>ضخامت هر دیوار جانبی (متر)</label>
+  <input id="cv-wall-thickness" type="number" step="any" value="0">
+
+  <label>ضخامت هر دیوار انتهایی (متر)</label>
+  <input id="cv-end-thickness" type="number" step="any" value="0">
+
+  <label>تعداد دیوارهای انتهایی</label>
+  <input id="cv-end-count" type="number" value="2">
+
+  <label>عرض گودال خاک‌برداری (متر)</label>
+  <input id="cv-exc-width" type="number" step="any" value="0">
+
+  <label>عمق گودال خاک‌برداری (متر)</label>
+  <input id="cv-exc-depth" type="number" step="any" value="0">
+
+  <label>مقدار سیخ گول (کیلوگرام در هر متر مکعب کانکریت)</label>
+  <input id="cv-steel-rate" type="number" step="any" value="100">
+
+  <button type="button" class="btn btn-primary" data-calc="culvert">محاسبه آب‌گذر</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="cv-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار ۲۲: کانال آبیاری و زهکشی -->
+<article class="card calculator-card" data-calc="canal">
+  <h2>۲۲. محاسبه کانال آبیاری و زهکشی</h2>
+  <p>احجام حفریات و کانکریت پوشش کف و دیواره‌های کانال مستطیلی یا ذوزنقه‌ای را محاسبه کنید.</p>
+
+  <label>طول کانال (متر)</label>
+  <input id="ch-length" type="number" step="any" value="0">
+
+  <label>شکل مقطع کانال</label>
+  <select id="ch-section-type">
+    <option value="trapezoid">ذوزنقه‌ای</option>
+    <option value="rectangular">مستطیلی</option>
+  </select>
+
+  <label>عرض کف داخلی کانال (متر)</label>
+  <input id="ch-bottom-width" type="number" step="any" value="0">
+
+  <label>ارتفاع داخلی کانال (متر)</label>
+  <input id="ch-height" type="number" step="any" value="0">
+
+  <label>شیب افقی هر طرف به ازای یک واحد ارتفاع (مثلاً ۱٫۵)</label>
+  <input id="ch-side-slope" type="number" step="any" value="1.5">
+
+  <label>ضخامت کف کانال (متر)</label>
+  <input id="ch-floor-thickness" type="number" step="any" value="0">
+
+  <label>ضخامت دیواره کانال (متر)</label>
+  <input id="ch-wall-thickness" type="number" step="any" value="0">
+
+  <label>اضافه‌عرض خاک‌برداری در هر طرف (متر)</label>
+  <input id="ch-exc-extra" type="number" step="any" value="0">
+
+  <label>اضافه‌عمق خاک‌برداری (متر)</label>
+  <input id="ch-exc-depth-extra" type="number" step="any" value="0">
+
+  <label>مقدار سیخ گول (کیلوگرام در هر متر مکعب کانکریت)</label>
+  <input id="ch-steel-rate" type="number" step="any" value="0">
+
+  <label>محاسبه مساحت تقریبی قالب‌بندی داخلی</label>
+  <select id="ch-formwork">
+    <option value="yes">بلی</option>
+    <option value="no">نخیر</option>
+  </select>
+
+  <button type="button" class="btn btn-primary" data-calc="canal">محاسبه کانال</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="ch-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار ۲۳: دیوار استنادی ثقلی -->
+<article class="card calculator-card" data-calc="gravity-wall">
+  <h2>۲۳. محاسبه دیوار استنادی ثقلی</h2>
+  <p>حجم دیوار ذوزنقه‌ای، مقدار تقریبی سنگ و ملات یا کانکریت، خاک‌برداری و خاک‌پرکنی را برآورد کنید.</p>
+
+  <label>طول دیوار (متر)</label>
+  <input id="gw-length" type="number" step="any" value="0">
+
+  <label>ارتفاع دیوار (متر)</label>
+  <input id="gw-height" type="number" step="any" value="0">
+
+  <label>عرض بالای دیوار (متر)</label>
+  <input id="gw-top-width" type="number" step="any" value="0">
+
+  <label>عرض پایین دیوار (متر)</label>
+  <input id="gw-bottom-width" type="number" step="any" value="0">
+
+  <label>نوع مصالح دیوار</label>
+  <select id="gw-material">
+    <option value="stone">سنگ‌کاری با ملات</option>
+    <option value="concrete">کانکریت</option>
+  </select>
+
+  <label>فیصدی ملات در حجم دیوار سنگی</label>
+  <input id="gw-mortar" type="number" step="any" value="30">
+
+  <label>ضریب ضایعات تهیه سنگ</label>
+  <input id="gw-stone-factor" type="number" step="any" value="1.05">
+
+  <label>عرض گودال خاک‌برداری (متر)</label>
+  <input id="gw-exc-width" type="number" step="any" value="0">
+
+  <label>عمق گودال خاک‌برداری (متر)</label>
+  <input id="gw-exc-depth" type="number" step="any" value="0">
+
+  <label>محاسبه مساحت تقریبی قالب‌بندی</label>
+  <select id="gw-formwork">
+    <option value="yes">بلی</option>
+    <option value="no">نخیر</option>
+  </select>
+
+  <button type="button" class="btn btn-primary" data-calc="gravity-wall">محاسبه دیوار ثقلی</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="gw-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار ۲۴: پلکان کانکریتی -->
+<article class="card calculator-card" data-calc="staircase">
+  <h2>۲۴. محاسبه پلکان کانکریتی</h2>
+  <p>حجم کانکریت، طول شیب پلکان، مساحت تقریبی قالب‌بندی و وزن تخمینی سیخ گول یک پرواز مستقیم زینه را محاسبه کنید.</p>
+
+  <label>ارتفاع مجموعی پلکان (متر)</label>
+  <input id="sc-total-rise" type="number" step="any" value="0">
+
+  <label>تعداد پله‌های عمودی (Risers)</label>
+  <input id="sc-riser-count" type="number" value="0">
+
+  <label>عمق هر کف پله (متر)</label>
+  <input id="sc-tread-depth" type="number" step="any" value="0">
+
+  <label>عرض پلکان (متر)</label>
+  <input id="sc-width" type="number" step="any" value="0">
+
+  <label>ضخامت دال مایل پلکان (متر)</label>
+  <input id="sc-waist-thickness" type="number" step="any" value="0">
+
+  <label>مقدار سیخ گول (کیلوگرام در هر متر مکعب کانکریت)</label>
+  <input id="sc-steel-rate" type="number" step="any" value="100">
+
+  <button type="button" class="btn btn-primary" data-calc="staircase">محاسبه پلکان</button>
+  <button type="button" class="secondary-btn" onclick="clearCalculator(this)">پاک‌کردن</button>
+  <div id="sc-result" class="result" aria-live="polite">نتیجه محاسبه در اینجا نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار 25: دیوار خشت و بلاک پیشرفته -->
+<article class="card calculator-card" data-calc="advanced-masonry">
+  <h3>۲۵. محاسبهٔ پیشرفتهٔ دیوار خشت و بلاک</h3>
+  <p>برآورد تعداد واحدهای دیوارچینی، ملات، سمنت و ریگ.</p>
+
+  <label for="amw-length">طول دیوار (متر)</label>
+  <input id="amw-length" type="number" min="0" step="any" value="10">
+
+  <label for="amw-height">ارتفاع دیوار (متر)</label>
+  <input id="amw-height" type="number" min="0" step="any" value="3">
+
+  <label for="amw-thickness">ضخامت دیوار (متر)</label>
+  <input id="amw-thickness" type="number" min="0" step="any" value="0.20">
+
+  <label for="amw-opening-area">مجموع مساحت دروازه‌ها و کلکین‌ها (متر مربع)</label>
+  <input id="amw-opening-area" type="number" min="0" step="any" value="2">
+
+  <label for="amw-unit-length">طول خشت یا بلاک (متر)</label>
+  <input id="amw-unit-length" type="number" min="0" step="any" value="0.40">
+
+  <label for="amw-unit-height">ارتفاع خشت یا بلاک (متر)</label>
+  <input id="amw-unit-height" type="number" min="0" step="any" value="0.20">
+
+  <label for="amw-unit-width">عرض خشت یا بلاک (متر)</label>
+  <input id="amw-unit-width" type="number" min="0" step="any" value="0.20">
+
+  <label for="amw-joint">ضخامت بند ملات (متر)</label>
+  <input id="amw-joint" type="number" min="0" step="any" value="0.01">
+
+  <label for="amw-cement-ratio">نسبت سمنت در ملات</label>
+  <input id="amw-cement-ratio" type="number" min="0" step="any" value="1">
+
+  <label for="amw-sand-ratio">نسبت ریگ در ملات</label>
+  <input id="amw-sand-ratio" type="number" min="0" step="any" value="4">
+
+  <label for="amw-dry-factor">ضریب حجم خشک ملات</label>
+  <input id="amw-dry-factor" type="number" min="0" step="any" value="1.33">
+
+  <label for="amw-waste">فیصدی ضایعات خشت یا بلاک</label>
+  <input id="amw-waste" type="number" min="0" step="any" value="5">
+
+  <label for="amw-bag-weight">وزن هر بوجی سمنت (کیلوگرام)</label>
+  <input id="amw-bag-weight" type="number" min="0" step="any" value="50">
+
+  <button type="button" class="calculate-btn">محاسبه</button>
+  <button type="button" class="clear-btn" onclick="clearCalculator(this)">پاک کردن</button>
+  <div id="amw-result" class="result" aria-live="polite">نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار 26: پوشش بام -->
+<article class="calculator-card" data-calc="roofing">
+  <h3>۲۶. محاسبهٔ مساحت و پوشش بام</h3>
+  <p>برآورد مساحت بام شیب‌دار و تعداد ورق‌های پوششی.</p>
+
+  <label for="rf-type">نوع بام</label>
+  <select id="rf-type">
+    <option value="gable">دوطرفه (شیروانی)</option>
+    <option value="shed">یک‌طرفه</option>
+  </select>
+
+  <label for="rf-length">طول بام (متر)</label>
+  <input id="rf-length" type="number" min="0" step="any" value="10">
+
+  <label for="rf-width">عرض افقی بام (متر)</label>
+  <input id="rf-width" type="number" min="0" step="any" value="8">
+
+  <label for="rf-rise">ارتفاع خیز بام از لبه تا خط‌الرأس (متر)</label>
+  <input id="rf-rise" type="number" min="0" step="any" value="2">
+
+  <label for="rf-cover-width">عرض پوشش مؤثر هر ورق (متر)</label>
+  <input id="rf-cover-width" type="number" min="0" step="any" value="0.90">
+
+  <label for="rf-cover-length">طول پوشش مؤثر هر ورق (متر)</label>
+  <input id="rf-cover-length" type="number" min="0" step="any" value="5">
+
+  <label for="rf-waste">فیصدی ضایعات و ذخیره</label>
+  <input id="rf-waste" type="number" min="0" step="any" value="5">
+
+  <button type="button" class="calculate-btn">محاسبه</button>
+  <button type="button" class="clear-btn" onclick="clearCalculator(this)">پاک کردن</button>
+  <div id="rf-result" class="result" aria-live="polite">نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار 27: سیستم آب‌رسانی -->
+<article class="calculator-card" data-calc="water-supply">
+  <h3>۲۷. محاسبهٔ سیستم آب‌رسانی ساختمان</h3>
+  <p>برآورد مصرف آب، ظرفیت تانکر و قطر نظری پایپ.</p>
+
+  <label for="ws-people">تعداد استفاده‌کنندگان</label>
+  <input id="ws-people" type="number" min="1" step="1" value="6">
+
+  <label for="ws-consumption">مصرف روزانهٔ هر نفر (لیتر)</label>
+  <input id="ws-consumption" type="number" min="0" step="any" value="120">
+
+  <label for="ws-reserve-days">روزهای ذخیرهٔ آب</label>
+  <input id="ws-reserve-days" type="number" min="0" step="any" value="2">
+
+  
+  <label for="ws-tank-type">نوع تانکر آب</label>
+  <select id="ws-tank-type">
+    <option value="cylinder">استوانه‌ای</option>
+    <option value="rectangular">مستطیلی</option>
+    <option value="cube">مکعبی</option>
+  </select>
+
+  <div id="ws-cylinder-fields">
+    <label for="ws-tank-diameter">قطر داخلی تانکر (متر)</label>
+    <input id="ws-tank-diameter" type="number" min="0" step="any" value="1.8">
+
+  <div id="ws-rectangular-fields" hidden>
+    <label for="ws-tank-length">طول داخلی تانکر (متر)</label>
+    <input id="ws-tank-length" type="number" min="0" step="any" value="2">
+
+    <label for="ws-tank-width">عرض داخلی تانکر (متر)</label>
+    <input id="ws-tank-width" type="number" min="0" step="any" value="1.5">
+
+    <label for="ws-rect-height">ارتفاع مؤثر آب (متر)</label>
+    <input id="ws-rect-height" type="number" min="0" step="any" value="1.5">
+  </div>
+
+  <div id="ws-cube-fields" hidden>
+    <label for="ws-cube-side">طول هر ضلع داخلی تانکر مکعبی (متر)</label>
+    <input id="ws-cube-side" type="number" min="0" step="any" value="1.5">
+  </div>
+
+  <label for="ws-tank-height">ارتفاع مؤثر آب در تانکر (متر)</label>
+  <input id="ws-tank-height" type="number" min="0" step="any" value="1.5">
+
+  <label for="ws-supply-hours">مدت تأمین آب در شبانه‌روز (ساعت)</label>
+  <input id="ws-supply-hours" type="number" min="0" step="any" value="4">
+
+  <label for="ws-peak-factor">ضریب جریان اوج</label>
+  <input id="ws-peak-factor" type="number" min="0" step="any" value="2">
+
+  <label for="ws-water-velocity">سرعت فرضی آب در پایپ (متر در ثانیه)</label>
+  <input id="ws-water-velocity" type="number" min="0" step="any" value="1">
+
+  
+  <button type="button" class="calculate-btn">محاسبه</button>
+  <button type="button" class="clear-btn" onclick="clearCalculator(this)">پاک کردن</button>
+  <div id="ws-result" class="result" aria-live="polite">نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار 28: فاضلاب و سپتیک مقدماتی -->
+<article class="calculator-card" data-calc="drainage-septic">
+  <h3>۲۸. محاسبهٔ فاضلاب و سپتیک مقدماتی</h3>
+  <p>برآورد فاضلاب روزانه، حجم تانکر، چاه جذبی و پایپ فاضلاب.</p>
+
+  <label for="dr-people">تعداد استفاده‌کنندگان</label>
+  <input id="dr-people" type="number" min="1" step="1" value="6">
+
+  <label for="dr-water-use">مصرف آب هر نفر در روز (لیتر)</label>
+  <input id="dr-water-use" type="number" min="0" step="any" value="120">
+
+  <label for="dr-waste-factor">ضریب تبدیل آب مصرفی به فاضلاب</label>
+  <input id="dr-waste-factor" type="number" min="0" max="1" step="any" value="0.8">
+
+  <label for="dr-septic-length">طول داخلی تانکر سپتیک (متر)</label>
+  <input id="dr-septic-length" type="number" min="0" step="any" value="3">
+
+  <label for="dr-septic-width">عرض داخلی تانکر سپتیک (متر)</label>
+  <input id="dr-septic-width" type="number" min="0" step="any" value="1.5">
+
+  <label for="dr-septic-depth">عمق مؤثر مایع در تانکر (متر)</label>
+  <input id="dr-septic-depth" type="number" min="0" step="any" value="1.5">
+
+  <label for="dr-pit-diameter">قطر چاه جذبی (متر)</label>
+  <input id="dr-pit-diameter" type="number" min="0" step="any" value="1.2">
+
+  <label for="dr-pit-depth">عمق چاه جذبی (متر)</label>
+  <input id="dr-pit-depth" type="number" min="0" step="any" value="3">
+
+  <label for="dr-pipe-length">طول پایپ فاضلاب (متر)</label>
+  <input id="dr-pipe-length" type="number" min="0" step="any" value="20">
+
+  <label for="dr-start-level">ارتفاع آغاز پایپ (متر)</label>
+  <input id="dr-start-level" type="number" min="0" step="any" value="101">
+
+  <label for="dr-end-level">ارتفاع پایان پایپ (متر)</label>
+  <input id="dr-end-level" type="number" min="0" step="any" value="100.6">
+
+  <label for="dr-flow">جریان فاضلاب (لیتر در ثانیه)</label>
+  <input id="dr-flow" type="number" min="0" step="any" value="1">
+
+  <label for="dr-velocity">سرعت فرضی فاضلاب (متر در ثانیه)</label>
+  <input id="dr-velocity" type="number" min="0" step="any" value="0.7">
+
+  <label for="dr-trench-length">طول کانال پایپ (متر)</label>
+  <input id="dr-trench-length" type="number" min="0" step="any" value="20">
+
+  <label for="dr-trench-width">عرض کانال پایپ (متر)</label>
+  <input id="dr-trench-width" type="number" min="0" step="any" value="0.6">
+
+  <label for="dr-trench-depth">عمق کانال پایپ (متر)</label>
+  <input id="dr-trench-depth" type="number" min="0" step="any" value="0.8">
+
+  <button type="button" class="calculate-btn">محاسبه</button>
+  <button type="button" class="clear-btn" onclick="clearCalculator(this)">پاک کردن</button>
+  <div id="dr-result" class="result" aria-live="polite">نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار 29: محاسبه بار برقی ساختمان -->
+<article class="card calculator-card" data-calc="electrical-load">
+
+  <h3>۲۹. محاسبهٔ بار برقی ساختمان</h3>
+  <p>برآورد توان وسایل برقی، بار مورد نیاز، جریان برق و ظرفیت تقریبی جنراتور.</p>
+
+  <h4>الف: مشخصات وسایل برقی</h4>
+
+  <label for="el-watt-1">توان هر چراغ (وات)</label>
+  <input id="el-watt-1" type="number" min="0" step="any" value="12">
+
+  <label for="el-count-1">تعداد چراغ‌ها</label>
+  <input id="el-count-1" type="number" min="0" step="1" value="20">
+
+  <label for="el-watt-2">توان هر پنکه (وات)</label>
+  <input id="el-watt-2" type="number" min="0" step="any" value="75">
+
+  <label for="el-count-2">تعداد پنکه‌ها</label>
+  <input id="el-count-2" type="number" min="0" step="1" value="5">
+
+  <label for="el-watt-3">توان فرضی هر پریز برقی (وات)</label>
+  <input id="el-watt-3" type="number" min="0" step="any" value="100">
+
+  <label for="el-count-3">تعداد پریزهای برقی</label>
+  <input id="el-count-3" type="number" min="0" step="1" value="8">
+
+  <label for="el-watt-4">توان هر کولر (وات)</label>
+  <input id="el-watt-4" type="number" min="0" step="any" value="1500">
+
+  <label for="el-count-4">تعداد کولرها</label>
+  <input id="el-count-4" type="number" min="0" step="1" value="2">
+
+  <label for="el-watt-5">توان یخچال (وات)</label>
+  <input id="el-watt-5" type="number" min="0" step="any" value="250">
+
+  <label for="el-count-5">تعداد یخچال‌ها</label>
+  <input id="el-count-5" type="number" min="0" step="1" value="1">
+
+  <label for="el-watt-6">توان پمپ آب (وات)</label>
+  <input id="el-watt-6" type="number" min="0" step="any" value="750">
+
+  <label for="el-count-6">تعداد پمپ‌های آب</label>
+  <input id="el-count-6" type="number" min="0" step="1" value="1">
+
+  <h4>ب: مشخصات محاسبات برقی</h4>
+
+  <label for="el-demand-factor">ضریب تقاضا (بین صفر و یک)</label>
+  <input id="el-demand-factor" type="number" min="0" max="1" step="any" value="0.8">
+
+  <label for="el-power-factor">ضریب توان</label>
+  <input id="el-power-factor" type="number" min="0.1" max="1" step="any" value="0.9">
+
+  <label for="el-single-voltage">ولتاژ برق تک‌فاز (ولت)</label>
+  <input id="el-single-voltage" type="number" min="1" step="any" value="230">
+
+  <label for="el-three-voltage">ولتاژ برق سه‌فاز (ولت)</label>
+  <input id="el-three-voltage" type="number" min="1" step="any" value="400">
+
+  <label for="el-generator-reserve">ذخیرهٔ اضافی جنراتور (فیصد)</label>
+  <input id="el-generator-reserve" type="number" min="0" step="any" value="25">
+
+  <div class="calculator-actions">
+    <button type="button" class="calculate-btn">محاسبه</button>
+    <button type="button" class="clear-btn" onclick="clearCalculator(this)">پاک کردن</button>
+  </div>
+
+  <div id="el-result" class="result" aria-live="polite">
+    نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار 30: محاسبه بار سرمایشی ساختمان -->
+<article class="card calculator-card" data-calc="hvac">
+
+  <h3>۳۰. محاسبهٔ بار سرمایشی ساختمان</h3>
+  <p>برآورد ابتدایی ظرفیت کولر و سیستم سرمایشی بر اساس ابعاد اتاق، افراد و وسایل برقی.</p>
+
+  <h4>الف: ابعاد اتاق</h4>
+
+  <label for="hv-length">طول اتاق (متر)</label>
+  <input id="hv-length" type="number" min="0" step="any" value="5">
+
+  <label for="hv-width">عرض اتاق (متر)</label>
+  <input id="hv-width" type="number" min="0" step="any" value="4">
+
+  <label for="hv-height">ارتفاع اتاق (متر)</label>
+  <input id="hv-height" type="number" min="0" step="any" value="3">
+
+  <h4>ب: مشخصات بار سرمایشی</h4>
+
+  <label for="hv-cooling-factor">بار سرمایشی ابتدایی به ازای هر متر مربع (وات)</label>
+  <input id="hv-cooling-factor" type="number" min="0" step="any" value="120">
+
+  <label for="hv-people">تعداد افراد</label>
+  <input id="hv-people" type="number" min="0" step="1" value="2">
+
+  <label for="hv-person-load">بار حرارتی هر نفر (وات)</label>
+  <input id="hv-person-load" type="number" min="0" step="any" value="100">
+
+  <label for="hv-equipment">بار حرارتی وسایل برقی (وات)</label>
+  <input id="hv-equipment" type="number" min="0" step="any" value="300">
+
+  <label for="hv-reserve">ضریب ذخیرهٔ اضافی (فیصد)</label>
+  <input id="hv-reserve" type="number" min="0" step="any" value="10">
+
+  <div class="calculator-actions">
+    <button type="button" class="calculate-btn">محاسبه</button>
+    <button type="button" class="clear-btn" onclick="clearCalculator(this)">پاک کردن</button>
+  </div>
+
+  <div id="hv-result" class="result" aria-live="polite">
+    نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار 31: محاسبه سیستم سولر -->
+<article class="card calculator-card" data-calc="solar">
+
+  <h3>۳۱. محاسبهٔ ابتدایی سیستم سولر</h3>
+  <p>برآورد مصرف انرژی روزانه، تعداد پنل‌ها، ظرفیت بطری‌ها، انورتر و کنترولر شارژ.</p>
+
+  <h4>الف: مشخصات وسایل برقی</h4>
+
+  <label for="sp-watt-1">توان چراغ‌ها (وات)</label>
+  <input id="sp-watt-1" type="number" min="0" step="any" value="12">
+  <label for="sp-count-1">تعداد چراغ‌ها</label>
+  <input id="sp-count-1" type="number" min="0" step="1" value="10">
+  <label for="sp-hours-1">ساعات استفاده در شبانه‌روز</label>
+  <input id="sp-hours-1" type="number" min="0" step="any" value="6">
+
+  <label for="sp-watt-2">توان پنکه‌ها (وات)</label>
+  <input id="sp-watt-2" type="number" min="0" step="any" value="75">
+  <label for="sp-count-2">تعداد پنکه‌ها</label>
+  <input id="sp-count-2" type="number" min="0" step="1" value="2">
+  <label for="sp-hours-2">ساعات استفاده در شبانه‌روز</label>
+  <input id="sp-hours-2" type="number" min="0" step="any" value="8">
+
+  <label for="sp-watt-3">توان تلویزیون (وات)</label>
+  <input id="sp-watt-3" type="number" min="0" step="any" value="100">
+  <label for="sp-count-3">تعداد تلویزیون‌ها</label>
+  <input id="sp-count-3" type="number" min="0" step="1" value="1">
+  <label for="sp-hours-3">ساعات استفاده در شبانه‌روز</label>
+  <input id="sp-hours-3" type="number" min="0" step="any" value="4">
+
+  <label for="sp-watt-4">توان یخچال (وات)</label>
+  <input id="sp-watt-4" type="number" min="0" step="any" value="150">
+  <label for="sp-count-4">تعداد یخچال‌ها</label>
+  <input id="sp-count-4" type="number" min="0" step="1" value="1">
+  <label for="sp-hours-4">ساعات معادل کارکرد در شبانه‌روز</label>
+  <input id="sp-hours-4" type="number" min="0" step="any" value="8">
+
+  <label for="sp-watt-5">توان کمپیوتر (وات)</label>
+  <input id="sp-watt-5" type="number" min="0" step="any" value="100">
+  <label for="sp-count-5">تعداد کمپیوترها</label>
+  <input id="sp-count-5" type="number" min="0" step="1" value="1">
+  <label for="sp-hours-5">ساعات استفاده در شبانه‌روز</label>
+  <input id="sp-hours-5" type="number" min="0" step="any" value="5">
+
+  <label for="sp-watt-6">توان سایر وسایل برقی (وات)</label>
+  <input id="sp-watt-6" type="number" min="0" step="any" value="50">
+  <label for="sp-count-6">تعداد سایر وسایل</label>
+  <input id="sp-count-6" type="number" min="0" step="1" value="1">
+  <label for="sp-hours-6">ساعات استفاده در شبانه‌روز</label>
+  <input id="sp-hours-6" type="number" min="0" step="any" value="3">
+
+  <h4>ب: مشخصات پنل‌های سولری</h4>
+
+  <label for="sp-sun-hours">ساعات مؤثر تابش آفتاب در روز</label>
+  <input id="sp-sun-hours" type="number" min="0" step="any" value="5">
+
+  <label for="sp-performance">ضریب عملکرد سیستم (بین صفر و یک)</label>
+  <input id="sp-performance" type="number" min="0" max="1" step="any" value="0.75">
+
+  <label for="sp-panel-watt">توان هر پنل سولری (وات)</label>
+  <input id="sp-panel-watt" type="number" min="0" step="any" value="550">
+
+  <h4>ج: مشخصات بطری‌ها</h4>
+
+  <label for="sp-battery-voltage">ولتاژ سیستم بطری‌ها (ولت)</label>
+  <input id="sp-battery-voltage" type="number" min="0" step="any" value="48">
+
+  <label for="sp-autonomy">مدت ذخیرهٔ انرژی (روز)</label>
+  <input id="sp-autonomy" type="number" min="0" step="any" value="1">
+
+  <label for="sp-dod">عمق مجاز تخلیهٔ بطری (بین صفر و یک)</label>
+  <input id="sp-dod" type="number" min="0" max="1" step="any" value="0.8">
+
+  <label for="sp-battery-efficiency">ضریب بازدهی بطری (بین صفر و یک)</label>
+  <input id="sp-battery-efficiency" type="number" min="0" max="1" step="any" value="0.9">
+
+  <label for="sp-inverter-efficiency">ضریب بازدهی انورتر (بین صفر و یک)</label>
+  <input id="sp-inverter-efficiency" type="number" min="0" max="1" step="any" value="0.9">
+
+  <h4>د: مشخصات انورتر و کنترولر</h4>
+
+  <label for="sp-demand-factor">ضریب تقاضای هم‌زمان (بین صفر و یک)</label>
+  <input id="sp-demand-factor" type="number" min="0" max="1" step="any" value="0.8">
+
+  <label for="sp-load-pf">ضریب توان وسایل برقی (بین صفر و یک)</label>
+  <input id="sp-load-pf" type="number" min="0" max="1" step="any" value="0.9">
+
+  <label for="sp-inverter-reserve">ذخیرهٔ اضافی انورتر (فیصد)</label>
+  <input id="sp-inverter-reserve" type="number" min="0" step="any" value="25">
+
+  <label for="sp-controller-reserve">ذخیرهٔ اضافی کنترولر شارژ (فیصد)</label>
+  <input id="sp-controller-reserve" type="number" min="0" step="any" value="25">
+
+  <div class="calculator-actions">
+    <button type="button" class="calculate-btn">محاسبه</button>
+    <button type="button" class="clear-btn" onclick="clearCalculator(this)">پاک کردن</button>
+  </div>
+
+  <div id="sp-result" class="result" aria-live="polite">
+    نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار 32: محاسبه جمع آوری آب باران -->
+<article class="card calculator-card" data-calc="rainwater">
+
+  <h3>۳۲. محاسبهٔ جمع‌آوری آب باران</h3>
+  <p>برآورد مقدار آب قابل جمع‌آوری از بام ساختمان و ظرفیت ذخیره‌سازی آن.</p>
+
+  <h4>الف: مشخصات بام ساختمان</h4>
+
+  <label for="rh-length">طول بام (متر)</label>
+  <input id="rh-length" type="number" min="0" step="any" value="12">
+
+  <label for="rh-width">عرض بام (متر)</label>
+  <input id="rh-width" type="number" min="0" step="any" value="8">
+
+  <label for="rh-coefficient">ضریب جمع‌آوری آب (بین صفر و یک)</label>
+  <input id="rh-coefficient" type="number" min="0" max="1" step="any" value="0.85">
+
+  <h4>ب: مشخصات بارندگی</h4>
+
+  <label for="rh-rainfall">مقدار بارندگی در دورهٔ مورد نظر (میلی‌متر)</label>
+  <input id="rh-rainfall" type="number" min="0" step="any" value="30">
+
+  <label for="rh-first-flush">مقدار آب دورریختنی ابتدایی (میلی‌متر)</label>
+  <input id="rh-first-flush" type="number" min="0" step="any" value="1">
+
+  <h4>ج: مشخصات ذخیره‌گاه آب</h4>
+
+  <label for="rh-tank-capacity">ظرفیت ذخیره‌گاه آب (لیتر)</label>
+  <input id="rh-tank-capacity" type="number" min="0" step="any" value="5000">
+
+  <label for="rh-current-water">مقدار آب موجود در ذخیره‌گاه (لیتر)</label>
+  <input id="rh-current-water" type="number" min="0" step="any" value="1000">
+
+  <label for="rh-daily-use">مصرف روزانهٔ آب (لیتر)</label>
+  <input id="rh-daily-use" type="number" min="0" step="any" value="300">
+
+  <div class="calculator-actions">
+    <button type="button" class="calculate-btn">محاسبه</button>
+    <button type="button" class="clear-btn" onclick="clearCalculator(this)">پاک کردن</button>
+  </div>
+
+  <div id="rh-result" class="result" aria-live="polite">
+    نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+  </div>
+</article>
+
+<!-- ابزار 33: محاسبه پیشرفته سپتیک تانک -->
+<article class="card calculator-card" data-calc="septic-advanced">
+
+  <h3>۳۳. محاسبهٔ پیشرفتهٔ سپتیک تانک</h3>
+  <p>برآورد حجم مخزن فاضلاب بر اساس تعداد استفاده‌کنندگان، تولید فاضلاب، زمان ماند و انباشت لجن.</p>
+
+  <h4>الف: مشخصات استفاده‌کنندگان</h4>
+
+  <label for="sx-people">تعداد استفاده‌کنندگان</label>
+  <input id="sx-people" type="number" min="1" step="1" value="20">
+
+  <label for="sx-wastewater">تولید فاضلاب روزانه برای هر نفر (لیتر)</label>
+  <input id="sx-wastewater" type="number" min="0" step="any" value="120">
+
+  <h4>ب: مشخصات طراحی مخزن</h4>
+
+  <label for="sx-retention">زمان ماند فاضلاب (روز)</label>
+  <input id="sx-retention" type="number" min="0" step="any" value="2">
+
+  <label for="sx-sludge-rate">میزان انباشت لجن برای هر نفر در سال (لیتر)</label>
+  <input id="sx-sludge-rate" type="number" min="0" step="any" value="40">
+
+  <label for="sx-cleaning-years">فاصلهٔ پاک‌کاری مخزن (سال)</label>
+  <input id="sx-cleaning-years" type="number" min="0" step="any" value="1">
+
+  <h4>ج: ابعاد هندسی مخزن</h4>
+
+  <label for="sx-liquid-depth">عمق مفید مایع در مخزن (متر)</label>
+  <input id="sx-liquid-depth" type="number" min="0" step="any" value="1.5">
+
+  <label for="sx-length-ratio">نسبت طول به عرض مخزن</label>
+  <input id="sx-length-ratio" type="number" min="0" step="any" value="3">
+
+  <div class="calculator-actions">
+    <button type="button" class="calculate-btn">محاسبه</button>
+    <button type="button" class="clear-btn" onclick="clearCalculator(this)">پاک کردن</button>
+  </div>
+
+  <div id="sx-result" class="result" aria-live="polite">
+    نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+  </div>
+</article>
+
+
+<!-- ابزار شماره ۳۴: محاسبه کاشی و سرامیک -->
+<article class="card calculator-card" data-calc="tiles-ceramics">
+  <h3>۳۴. محاسبهٔ تخنیکی کاشی و سرامیک</h3>
+  <p>محاسبهٔ مقدار کاشی کف، دیوار، قرنیز، کارتن، ضایعات، چسپ و مواد بندکشی.</p>
+
+  <h4>الف ـ محاسبهٔ مساحت کف</h4>
+
+  <label for="tile-floor-length">طول کف (متر)</label>
+  <input type="number" id="tile-floor-length" min="0" step="any" value="5">
+
+  <label for="tile-floor-width">عرض کف (متر)</label>
+  <input type="number" id="tile-floor-width" min="0" step="any" value="4">
+
+  <h4>ب ـ محاسبهٔ مساحت دیوارها</h4>
+
+  <label for="tile-wall-area">مجموع مساحت ناخالص بخش دیوارهای کاشی‌کاری (بدون محل قرنیز)(متر مربع)</label>
+  <input type="number" id="tile-wall-area" min="0" step="any" value="30">
+
+  <label for="tile-openings-area">مجموع مساحت دروازه‌ها و کلکین‌ها (متر مربع)</label>
+  <input type="number" id="tile-openings-area" min="0" step="any" value="4">
+
+  <h4>ج ـ محاسبهٔ قرنیز</h4>
+
+  <label for="tile-skirting-length">طول خالص قرنیز (متر)</label>
+  <input type="number" id="tile-skirting-length" min="0" step="any" value="12">
+
+  <label for="tile-skirting-height">ارتفاع قرنیز (متر)</label>
+  <input type="number" id="tile-skirting-height" min="0" step="any" value="0.10">
+
+  <h4>د ـ مشخصات کاشی</h4>
+
+  <label for="tile-length">طول کاشی (سانتی‌متر)</label>
+  <input type="number" id="tile-length" min="0" step="any" value="60">
+
+  <label for="tile-width">عرض کاشی (سانتی‌متر)</label>
+  <input type="number" id="tile-width" min="0" step="any" value="60">
+
+  <label for="tile-joint">عرض بند میان کاشی‌ها (میلی‌متر)</label>
+  <input type="number" id="tile-joint" min="0" step="any" value="3">
+
+  <label for="tile-wastage">فیصدی ضایعات و برش (%)</label>
+  <input type="number" id="tile-wastage" min="0" step="any" value="10">
+
+  <label for="tile-box-coverage">مساحت پوشش هر کارتن (متر مربع)</label>
+  <input type="number" id="tile-box-coverage" min="0" step="any" value="1.44">
+
+  <h4>هـ ـ مواد نصب و بندکشی</h4>
+
+  <label for="tile-adhesive-rate">مصرف چسپ کاشی (کیلوگرام در متر مربع)</label>
+  <input type="number" id="tile-adhesive-rate" min="0" step="any" value="4">
+
+  <label for="tile-grout-depth">عمق بندکشی (میلی‌متر)</label>
+  <input type="number" id="tile-grout-depth" min="0" step="any" value="8">
+
+  <label for="tile-grout-density">چگالی مواد بندکشی (کیلوگرام در لیتر)</label>
+  <input type="number" id="tile-grout-density" min="0" step="any" value="1.6">
+
+  <button type="button" class="btn btn-primary calculate-btn" data-calc="tiles-ceramics">
+    محاسبهٔ مقدار کاشی و مواد
+  </button>
+
+  <button type="button" class="btn btn-secondary clear-btn" onclick="clearCalculator(this)">
+    پاک‌کردن ارقام
+  </button>
+
+  <div class="result" id="tile-ceramics-result">
+    نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+  </div>
+</article>
+
+      </div>
+    </div>
+  </section>
+
+<!-- مرکز آموزش و تشریحات محاسباتی AfghanCivil -->
+<section class="education-center" id="education-center">
+
+  <div class="education-header">
+    <h2>مرکز آموزش و تشریحات محاسباتی</h2>
+    <p>
+      در این بخش، روش محاسبه، فورمول‌ها، مثال‌های عملی،
+      نکات تخنیکی و محدودیت‌های هر یک از ابزارهای محاسباتی
+      انجنیری ساختمانی به‌صورت جداگانه تشریح شده است.
+    </p>
+    <p>
+      برای مطالعهٔ آموزش هر ابزار، روی عنوان مربوط کلیک کنید.
+    </p>
+  </div>
+  
+  <div class="education-search">
+  <label for="education-search-input">جست‌وجوی آموزش تخنیکی:</label>
+  <input
+    type="search"
+    id="education-search-input"
+    placeholder="نام ابزار یا موضوع مورد نظر را بنویسید..."
+    autocomplete="off"
+  >
+  <p id="education-search-message" aria-live="polite">
+    ۳۴ آموزش تخنیکی در دسترس است.
+  </p>
+  </div>
+
+  <div class="education-grid">
+
+    <a class="education-card" href="tools-guide/concrete.html">
+      <span>۰۱</span>
+      <h3>محاسبهٔ حجم کانکریت</h3>
+      <p>محاسبهٔ حجم کانکریت تهداب، پایه، تیر و دال.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/steel.html">
+      <span>۰۲</span>
+      <h3>محاسبهٔ وزن سیخ گول</h3>
+      <p>محاسبهٔ وزن سیخ بر اساس قطر، طول و تعداد.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/area.html">
+      <span>۰۳</span>
+      <h3>محاسبهٔ مساحت</h3>
+      <p>محاسبهٔ مساحت اشکال هندسی و سطوح ساختمانی.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/unit.html">
+      <span>۰۴</span>
+      <h3>تبدیل واحدها</h3>
+      <p>تبدیل واحدهای طول، مساحت، حجم، وزن و فشار.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/excavation.html">
+      <span>۰۵</span>
+      <h3>محاسبهٔ حجم خاک‌برداری</h3>
+      <p>محاسبهٔ حجم کندن زمین، خندق و گودال.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/slope.html">
+      <span>۰۶</span>
+      <h3>محاسبهٔ شیب</h3>
+      <p>محاسبهٔ فیصدی شیب، ارتفاع و زاویه.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/brick.html">
+      <span>۰۷</span>
+      <h3>محاسبهٔ تعداد خشت</h3>
+      <p>محاسبهٔ خشت مورد نیاز برای دیوارچینی.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/mix.html">
+      <span>۰۸</span>
+      <h3>محاسبهٔ مخلوط کانکریت</h3>
+      <p>محاسبهٔ مواد سمنت، ریگ و جغل بر اساس تناسب مخلوط.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/wall-cover.html">
+      <span>۰۹</span>
+      <h3>محاسبهٔ پوشش سیخ</h3>
+      <p>تشریح ضخامت پوشش محافظتی کانکریت روی سیخ.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/formwork.html">
+      <span>۱۰</span>
+      <h3>محاسبهٔ قالب‌بندی</h3>
+      <p>محاسبهٔ مساحت قالب پایه، تیر، دال و تهداب.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/boq.html">
+      <span>۱۱</span>
+      <h3>محاسبهٔ بل احجام کار (BOQ)</h3>
+      <p>محاسبهٔ مقدار کار و قیمت مجموعی فعالیت‌ها.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/bbs.html">
+      <span>۱۲</span>
+      <h3>جدول برش و خم سیخ (BBS)</h3>
+      <p>محاسبهٔ طول، تعداد و وزن سیخ‌های ساختمانی.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/structural-concrete.html">
+      <span>۱۳</span>
+      <h3>محاسبهٔ کانکریت ساختمانی</h3>
+      <p>محاسبهٔ حجم اعضای مختلف ساختمانی.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/rate-analysis.html">
+      <span>۱۴</span>
+      <h3>تحلیل نرخ واحد کار</h3>
+      <p>محاسبهٔ مصارف مواد، کارگر، تجهیزات و انتقالات.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/foundation.html">
+      <span>۱۵</span>
+      <h3>محاسبهٔ تهداب</h3>
+      <p>محاسبهٔ خاک‌برداری، کانکریت مگر، تهداب و خاک‌پرکنی.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/masonry.html">
+      <span>۱۶</span>
+      <h3>محاسبهٔ دیوارچینی</h3>
+      <p>محاسبهٔ مساحت، حجم و مواد مورد نیاز دیوار.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/plaster-paint.html">
+      <span>۱۷</span>
+      <h3>محاسبهٔ پلستر و رنگمالی</h3>
+      <p>محاسبهٔ مساحت، حجم پلستر و مقدار رنگ.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/road.html">
+      <span>۱۸</span>
+      <h3>محاسبهٔ سرک‌سازی</h3>
+      <p>محاسبهٔ مساحت، حجم لایه‌ها و مواد سرک.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/structural-members.html">
+      <span>۱۹</span>
+      <h3>محاسبهٔ اعضای ساختمانی</h3>
+      <p>محاسبهٔ پایه‌ها، تیرها، دال‌ها و تهداب‌ها.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/retaining-wall.html">
+      <span>۲۰</span>
+      <h3>محاسبهٔ دیوار استنادی</h3>
+      <p>محاسبهٔ حجم، قالب‌بندی و مقدار مواد دیوار استنادی.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/culvert.html">
+      <span>۲۱</span>
+      <h3>محاسبهٔ آب‌رو (Culvert)</h3>
+      <p>محاسبهٔ حجم کانکریت، خاک‌برداری و بخش‌های آب‌رو.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/canal.html">
+      <span>۲۲</span>
+      <h3>محاسبهٔ کانال</h3>
+      <p>محاسبهٔ مساحت مقطع، حجم خاک‌برداری و پوشش کانال.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/gravity-wall.html">
+      <span>۲۳</span>
+      <h3>محاسبهٔ دیوار وزنی</h3>
+      <p>محاسبهٔ حجم سنگ‌کاری و مواد دیوار وزنی.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/staircase.html">
+      <span>۲۴</span>
+      <h3>محاسبهٔ زینه</h3>
+      <p>محاسبهٔ تعداد پله‌ها، طول مایل و حجم کانکریت.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/advanced-masonry.html">
+      <span>۲۵</span>
+      <h3>محاسبهٔ پیشرفتهٔ دیوارچینی</h3>
+      <p>محاسبهٔ خشت، بلاک، مساحت خالص و حجم مواد.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/roofing.html">
+      <span>۲۶</span>
+      <h3>محاسبهٔ پوشش بام</h3>
+      <p>محاسبهٔ مساحت بام و تعداد ورق‌ها یا قطعات پوششی.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/water-supply.html">
+      <span>۲۷</span>
+      <h3>محاسبهٔ سیستم آبرسانی</h3>
+      <p>محاسبهٔ مصرف آب، ذخیره و جریان آب در پایپ‌ها.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/drainage-septic.html">
+      <span>۲۸</span>
+      <h3>محاسبهٔ سیستم فاضلاب و سپتیک</h3>
+      <p>محاسبهٔ جریان فاضلاب و حجم ابتدایی تانک سپتیک.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/electrical-load.html">
+      <span>۲۹</span>
+      <h3>محاسبهٔ بار برق</h3>
+      <p>محاسبهٔ توان، جریان، ظرفیت جنراتور و مصرف برق.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/hvac.html">
+      <span>۳۰</span>
+      <h3>محاسبهٔ سیستم تهویه و تبرید</h3>
+      <p>برآورد ابتدایی بار حرارتی و ظرفیت سیستم HVAC.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/solar.html">
+      <span>۳۱</span>
+      <h3>محاسبهٔ سیستم برق آفتابی</h3>
+      <p>محاسبهٔ پنل، بطری ذخیرهٔ برق و انورتر.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/rainwater.html">
+      <span>۳۲</span>
+      <h3>محاسبهٔ جمع‌آوری آب باران</h3>
+      <p>محاسبهٔ حجم آب قابل جمع‌آوری از بام.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/septic-advanced.html">
+      <span>۳۳</span>
+      <h3>محاسبهٔ پیشرفتهٔ تانک سپتیک</h3>
+      <p>محاسبهٔ حجم مایع و ظرفیت ابتدایی تانک سپتیک.</p>
+    </a>
+
+    <a class="education-card" href="tools-guide/tiles-ceramics.html">
+      <span>۳۴</span>
+      <h3>محاسبهٔ کاشی و سرامیک</h3>
+      <p>محاسبهٔ کاشی کف و دیوار، قرنیز، چسپ و مواد بندکشی.</p>
+    </a>
+
+  </div>
+</section>
+
+<style>
+
+ .education-search {
+  max-width: 650px;
+  margin: 22px auto;
+  text-align: right;
+ }
+
+ .education-search label {
+  display: block;
+  margin-bottom: 8px;
+  color: #102D50;
+  font-weight: bold;
+ }
+
+ .education-search input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #cbd5df;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+ }
+
+ .education-search input:focus {
+  border-color: #078DAD;
+  box-shadow: 0 0 0 3px rgba(7, 141, 173, 0.12);
+ }
+
+ #education-search-message {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 8px;
+ }
+
+ .education-card[hidden] {
+  display: none !important;
+ }
+
+ .education-empty {
+  display: none;
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+  background: #f2f5f8;
+  border-radius: 8px;
+ }
+
+ @media (max-width: 550px) {
+  .education-search {
+    padding: 0 5px;
+  }
+}
+
+</style>
+
+<!-- پایان مرکز آموزش و تشریحات محاسباتی -->
+
+  <section class="section">
+    <div class="container">
+      <div class="notice">
+        <h2>یادداشت تخنیکی</h2>
+        <p>
+          نتایج این ابزارها برای آموزش و برآورد مقدماتی است.
+          در پروژه‌های واقعی، ابعاد، نقشه‌های مصوب،
+          مشخصات تخنیکی و معیارهای مربوط باید بررسی شوند.
+          وزن واقعی سیخ‌گول نیز ممکن است با وزن نظری تفاوت داشته باشد.
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AfghanCivil — دانشنامه انجنیری ساختمانی افغانستان</p>
+    <p>دانش فنی، تجربه عملی، ساخت‌وساز معیاری</p>
+    <p>
+      <a href="index.html">صفحه اصلی</a> |
+      <a href="about.html">درباره ما</a> |
+      <a href="contact.html">تماس با ما</a>
+    </p>
+    <p>© <span id="current-year"></span> AfghanCivil</p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const searchInput = document.getElementById("education-search-input");
+  const searchMessage = document.getElementById("education-search-message");
+  const educationCards = document.querySelectorAll(".education-card");
+
+  if (!searchInput || !searchMessage || educationCards.length === 0) {
+    return;
+  }
+
+  searchInput.addEventListener("input", function () {
+    const searchText = searchInput.value
+      .trim()
+      .toLocaleLowerCase();
+
+    let visibleCount = 0;
+
+    educationCards.forEach(function (card) {
+      const cardText = card.textContent.toLocaleLowerCase();
+      const isMatch = cardText.includes(searchText);
+
+      card.hidden = !isMatch;
+
+      if (isMatch) {
+        visibleCount++;
+      }
+    });
+
+    if (searchText === "") {
+      searchMessage.textContent = "۳۴ آموزش تخنیکی در دسترس است.";
+    } else if (visibleCount > 0) {
+      searchMessage.textContent =
+        "تعداد آموزش‌های پیدا شده: " + visibleCount;
+    } else {
+      searchMessage.textContent =
+        "هیچ آموزش مطابق جست‌وجوی شما پیدا نشد.";
+    }
+  });
+});
+</script>
+
+</body>
+</html>

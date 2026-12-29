@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشریح محاسبات دیوار وزنی | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 20px 0;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-bottom: 14px;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #eef5f8;
+      border-right: 4px solid #078DAD;
+      padding: 14px;
+      margin: 14px 0;
+      border-radius: 7px;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      text-align: center;
+      margin: 20px auto;
+      max-width: 700px;
+    }
+
+    .guide-diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff7e6;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <header class="guide-section">
+    <h1>راهنمای محاسبات دیوار وزنی (Gravity Wall)</h1>
+    <p>
+      دیوار وزنی نوعی دیوار استنادی است که مقاومت آن در برابر فشار جانبی
+      خاک عمدتاً از وزن خود دیوار تأمین می‌شود. این دیوار می‌تواند از
+      کانکریت ساده، سنگ‌کاری یا مصالح مناسب دیگر ساخته شود.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. اجزای اصلی دیوار وزنی</h2>
+
+    <ul>
+      <li>تنهٔ اصلی دیوار؛</li>
+      <li>تهداب یا قسمت پایینی دیوار؛</li>
+      <li>پشت دیوار و خاک‌پرکنی؛</li>
+      <li>سیستم زهکشی و خروج آب؛</li>
+      <li>سطح تماس دیوار با زمین طبیعی.</li>
+    </ul>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 680 390" role="img"
+           aria-label="مقطع تشریحی دیوار وزنی">
+
+        <path d="M180 70 L180 310 L450 310 L450 70"
+              fill="#d5c7ae" opacity="0.5"/>
+
+        <path d="M180 310 L450 310 L390 70 L340 70 Z"
+              fill="#aebbc5" stroke="#102D50" stroke-width="3"/>
+
+        <path d="M390 70 L570 70 L570 310 L450 310 Z"
+              fill="#d7b98c" opacity="0.65"/>
+
+        <line x1="390" y1="70" x2="570" y2="70"
+              stroke="#102D50" stroke-width="2"/>
+
+        <text x="280" y="190" font-size="18"
+              text-anchor="middle" fill="#102D50">بدنهٔ دیوار</text>
+
+        <text x="490" y="190" font-size="17"
+              text-anchor="middle" fill="#805b2b">خاک پشت دیوار</text>
+
+        <text x="315" y="345" font-size="17"
+              text-anchor="middle" fill="#102D50">تهداب</text>
+
+        <line x1="340" y1="70" x2="340" y2="310"
+              stroke="#078DAD" stroke-dasharray="5 5"/>
+
+        <text x="325" y="55" font-size="16"
+              fill="#078DAD">H</text>
+
+        <text x="315" y="375" font-size="15"
+              text-anchor="middle" fill="#102D50">مقطع نمونهٔ دیوار وزنی</text>
+      </svg>
+      <p>شکل ۱ ـ مقطع تشریحی دیوار وزنی؛ شکل هندسی صرفاً نمونه است.</p>
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبهٔ مساحت مقطع دیوار</h2>
+
+    <p>
+      برای محاسبهٔ حجم دیوار، ابتدا مساحت مقطع عرضی آن تعیین می‌شود.
+      اگر مقطع دیوار ذوزنقه‌ای باشد:
+    </p>
+
+    <div class="formula">
+      A = [(B + T) ÷ 2] × H
+    </div>
+
+    <p>
+      در این رابطه:
+    </p>
+
+    <ul>
+      <li>B = عرض پایینی دیوار؛</li>
+      <li>T = عرض بالایی دیوار؛</li>
+      <li>H = ارتفاع دیوار؛</li>
+      <li>A = مساحت مقطع عرضی.</li>
+    </ul>
+
+    <h3>مثال عددی</h3>
+
+    <p>فرض کنید:</p>
+
+    <ul>
+      <li>عرض پایینی B = 2 متر؛</li>
+      <li>عرض بالایی T = 0.5 متر؛</li>
+      <li>ارتفاع H = 3 متر.</li>
+    </ul>
+
+    <div class="formula">
+      A = [(2 + 0.5) ÷ 2] × 3
+      <br>
+      A = 3.75 m²
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ حجم کانکریت یا سنگ‌کاری</h2>
+
+    <p>
+      اگر مقطع دیوار در تمام طول آن یکسان باشد، حجم از رابطهٔ زیر
+      محاسبه می‌شود:
+    </p>
+
+    <div class="formula">
+      V = A × L
+    </div>
+
+    <p>
+      L طول دیوار و A مساحت مقطع عرضی آن است.
+    </p>
+
+    <h3>ادامهٔ مثال</h3>
+
+    <p>اگر طول دیوار ۲۰ متر باشد:</p>
+
+    <div class="formula">
+      V = 3.75 × 20 = 75 m³
+    </div>
+
+    <p>
+      حجم هندسی بدنهٔ دیوار برابر با ۷۵ متر مکعب خواهد بود.
+    </p>
+
+    <div class="guide-note">
+      اگر دیوار دارای مقطع نامنظم، تغییر ارتفاع یا تغییر ضخامت باشد،
+      آن را به بخش‌های ساده‌تر تقسیم کرده و حجم هر بخش را جداگانه محاسبه کنید.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبهٔ حجم تهداب جداگانه</h2>
+
+    <p>
+      اگر تهداب دیوار به شکل یک تختهٔ مستطیلی جدا از بدنه اجرا شود،
+      حجم آن به‌صورت زیر محاسبه می‌شود:
+    </p>
+
+    <div class="formula">
+      Vf = L × Bf × Tf
+    </div>
+
+    <p>
+      L طول تهداب، Bf عرض تهداب و Tf ضخامت آن است.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر طول تهداب ۲۰ متر، عرض آن ۲٫۵ متر و ضخامت آن ۰٫۴ متر باشد:
+    </p>
+
+    <div class="formula">
+      Vf = 20 × 2.5 × 0.4 = 20 m³
+    </div>
+
+    <div class="guide-note">
+      اگر تهداب قبلاً در مقطع محاسبه‌شدهٔ دیوار شامل باشد، نباید دوباره
+      به حجم مجموع اضافه شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبهٔ خاک‌برداری</h2>
+
+    <p>
+      در صورت مستطیلی بودن گودبرداری:
+    </p>
+
+    <div class="formula">
+      Vexc = L × W × D
+    </div>
+
+    <p>
+      L طول، W عرض و D عمق خاک‌برداری است.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر طول گودبرداری ۲۰ متر، عرض آن ۳ متر و عمق آن ۱٫۲ متر باشد:
+    </p>
+
+    <div class="formula">
+      Vexc = 20 × 3 × 1.2 = 72 m³
+    </div>
+
+    <div class="guide-note">
+      این محاسبه برای گودبرداری مستطیلی با دیواره‌های عمودی است.
+      اگر گودبرداری شیب‌دار باشد، باید مساحت مقطع واقعی آن محاسبه شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبهٔ خاک‌پرکنی پشت دیوار</h2>
+
+    <p>
+      حجم تقریبی خاک‌پرکنی از تفاضل حجم گودبرداری و حجم اجزای ساختمانی
+      اشغال‌کنندهٔ همان محدوده به‌دست می‌آید:
+    </p>
+
+    <div class="formula">
+      Vbackfill = Vexc − Vstructure
+    </div>
+
+    <p>
+      در صورت موجود بودن بستر، کانکریت نظافت یا اجزای دیگر، حجم آن‌ها نیز
+      باید از حجم گودبرداری کم شود؛ مشروط بر این‌که در Vstructure حساب نشده باشند.
+    </p>
+
+    <div class="guide-note">
+      حجم خاک طبیعی، خاک سست‌شده و خاک متراکم‌شده با هم تفاوت دارند.
+      مقدار نهایی خاک‌پرکنی باید مطابق مشخصات تراکم و روش اندازه‌گیری پروژه
+      تعیین شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. محاسبهٔ مساحت قالب‌بندی</h2>
+
+    <p>
+      در صورتی که دو روی طولی دیوار نیاز به قالب‌بندی داشته باشند،
+      مساحت قالب‌بندی از مجموع مساحت واقعی دو روی دیوار به‌دست می‌آید.
+    </p>
+
+    <div class="formula">
+      Aform = L × (S1 + S2)
+    </div>
+
+    <p>
+      S1 و S2 طول واقعی دو روی دیوار در مقطع عرضی هستند.
+      اگر هر دو روی دیوار عمودی باشند:
+    </p>
+
+    <div class="formula">
+      Aform = 2 × L × H
+    </div>
+
+    <div class="guide-note">
+      اگر دیوار شیب‌دار باشد، به‌جای ارتفاع عمودی باید طول واقعی سطح شیب‌دار
+      استفاده شود. همچنین اگر یک طرف دیوار در تماس مستقیم با خاک باشد،
+      ممکن است قالب‌بندی آن طرف ضرورت نباشد؛ این موضوع به روش اجرا بستگی دارد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. برآورد مقدار سنگ</h2>
+
+    <p>
+      در دیوارهای سنگی، مقدار سنگ مورد نیاز می‌تواند با استفاده از ضریب
+      تهیهٔ سنگ برآورد شود:
+    </p>
+
+    <div class="formula">
+      Vstone = Vwall × Ks
+    </div>
+
+    <p>
+      Ks ضریب تهیهٔ سنگ است که باید بر اساس نوع سنگ، اندازهٔ قطعات،
+      فضای خالی و روش اجرای کار تعیین شود.
+    </p>
+
+    <h3>مثال آموزشی</h3>
+
+    <p>
+      اگر حجم هندسی دیوار ۷۵ متر مکعب و ضریب فرضی تهیهٔ سنگ ۱٫۱۵ باشد:
+    </p>
+
+    <div class="formula">
+      Vstone = 75 × 1.15 = 86.25 m³
+    </div>
+
+    <div class="guide-note">
+      ضریب ۱٫۱۵ در این مثال صرفاً ضریب فرضی تهیه است و به معنی حجم خالص
+      سنگ داخل دیوار نیست. مقدار واقعی باید با توجه به نوع سنگ و مشخصات
+      قرارداد تعیین شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. بررسی‌های ضروری انجنیری</h2>
+
+    <p>
+      محاسبهٔ حجم و مقدار مواد به‌تنهایی برای تأیید مصونیت دیوار کافی نیست.
+      دیوار وزنی باید از نظر پایداری بررسی شود.
+    </p>
+
+    <ul>
+      <li>کنترول لغزش دیوار؛</li>
+      <li>کنترول واژگونی دیوار؛</li>
+      <li>کنترول فشار وارد بر تهداب و ظرفیت باربری خاک؛</li>
+      <li>بررسی فشار جانبی خاک؛</li>
+      <li>بررسی تأثیر آب و فشار هیدرواستاتیکی؛</li>
+      <li>بررسی نشست و پایداری عمومی زمین؛</li>
+      <li>پیش‌بینی زهکشی و خروج آب پشت دیوار.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. معیارها و اسناد تخنیکی</h2>
+
+    <p>
+      محاسبات و اجرای دیوار وزنی باید مطابق نقشه‌های منظورشده،
+      مشخصات تخنیکی پروژه، بررسی خاک و معیارهای پذیرفته‌شدهٔ ادارهٔ مسئول باشد.
+      معیارهای ACI، AASHTO یا سایر معیارها تنها در صورت ارجاع یا پذیرش
+      در اسناد پروژه استفاده شوند.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۱. محدودیت‌های محاسبه</h2>
+
+    <p>
+      این راهنما برای آموزش محاسبات هندسی و برآورد ابتدایی احجام تهیه شده است.
+      ابعاد واقعی دیوار، وزن مخصوص مواد، فشار جانبی خاک، مقاومت تهداب،
+      زهکشی و تمام بررسی‌های پایداری باید توسط انجینر مسئول و با استفاده
+      از معلومات ساحوی و نقشه‌های منظورشده تعیین شوند.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+</body>
+</html>

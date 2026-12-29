@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آموزش محاسبهٔ احجام کانکریت اعضای ساختمانی | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .guide-container{max-width:1100px;margin:30px auto;padding:20px;line-height:2}
+    .guide-section{background:#fff;border:1px solid #dce3eb;border-radius:12px;padding:22px;margin-bottom:22px}
+    .guide-section h2{color:#102D50;border-bottom:2px solid #078DAD;padding-bottom:8px}
+    .formula{direction:ltr;text-align:center;background:#eef5f9;border-right:4px solid #078DAD;padding:14px;margin:15px 0;font-size:1.15rem;font-weight:bold;overflow-x:auto}
+    .guide-table{width:100%;border-collapse:collapse;margin:15px 0}
+    .guide-table th,.guide-table td{border:1px solid #ccd6df;padding:10px;text-align:center}
+    .guide-table th{background:#102D50;color:white}
+    .guide-table tr:nth-child(even){background:#f3f6f8}
+    .guide-diagram{background:#f7fafc;border:1px solid #dce3eb;border-radius:10px;padding:15px;margin:18px 0;text-align:center}
+    .guide-diagram svg{max-width:100%;height:auto}
+    .guide-note{background:#fff6df;border-right:4px solid #D5A33B;padding:12px 16px;margin:15px 0}
+    .guide-back{display:inline-block;margin-top:10px;padding:10px 18px;background:#102D50;color:white;border-radius:8px;text-decoration:none}
+    .guide-back:hover{background:#078DAD}
+  </style>
+</head>
+<body>
+<main class="guide-container">
+
+  <header class="guide-section">
+    <h1>آموزش محاسبهٔ احجام کانکریت اعضای ساختمانی</h1>
+    <p>
+      محاسبهٔ حجم کانکریت یکی از مراحل مهم برآورد مواد، تهیهٔ بل احجام،
+      برنامه‌ریزی کانکریت‌ریزی و کنترول مقدار مصرف در پروژه‌های ساختمانی است.
+      در این آموزش، روش محاسبهٔ حجم اعضای معمول مانند تهداب، ستون، بیم و دال تشریح می‌شود.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. اصول عمومی محاسبهٔ حجم</h2>
+    <p>
+      برای محاسبهٔ حجم هر عضو، ابتدا شکل هندسی آن مشخص می‌شود.
+      سپس ابعاد عضو به متر تبدیل شده و حجم با استفاده از فورمول مناسب محاسبه می‌گردد.
+    </p>
+    <div class="formula">Volume = Length × Width × Height</div>
+    <p>
+      در صورت وجود چند عضو مشابه، حجم یک عضو در تعداد آن‌ها ضرب می‌شود.
+    </p>
+    <div class="formula">Total Volume = Volume of One Member × Number</div>
+    <div class="guide-note">
+      تمام ابعاد باید پیش از محاسبه به واحد متر تبدیل شوند تا نتیجه بر حسب متر مکعب (m³) به دست آید.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. حجم تهداب و پی‌های منفرد</h2>
+    <p>
+      برای تهداب مستطیلی یا پی منفرد با ضخامت یکنواخت، حجم از حاصل‌ضرب طول،
+      عرض و ضخامت به دست می‌آید.
+    </p>
+    <div class="formula">V = L × B × H</div>
+    <div class="guide-diagram">
+      <svg viewBox="0 0 650 280" role="img" aria-label="نمای سه‌بعدی تهداب مستطیلی">
+        <polygon points="130,100 390,100 490,55 230,55" fill="#d9e3eb" stroke="#102D50" stroke-width="2"/>
+        <polygon points="130,100 230,55 230,170 130,215" fill="#aabac8" stroke="#102D50" stroke-width="2"/>
+        <polygon points="130,100 390,100 390,215 130,215" fill="#c3d0da" stroke="#102D50" stroke-width="2"/>
+        <polygon points="390,100 490,55 490,170 390,215" fill="#91a7b8" stroke="#102D50" stroke-width="2"/>
+        <path d="M130 235 H390" stroke="#078DAD" stroke-width="2"/>
+        <text x="260" y="260" text-anchor="middle" fill="#102D50" font-size="16">طول (L)</text>
+        <path d="M405 90 L500 45" stroke="#078DAD" stroke-width="2"/>
+        <text x="520" y="45" fill="#102D50" font-size="15">عرض (B)</text>
+        <path d="M110 100 V215" stroke="#078DAD" stroke-width="2"/>
+        <text x="85" y="165" fill="#102D50" font-size="15" text-anchor="end">ضخامت (H)</text>
+      </svg>
+    </div>
+    <p><strong>مثال:</strong> یک تهداب با طول ۲ متر، عرض ۱٫۵ متر و ضخامت ۰٫۵ متر:</p>
+    <div class="formula">V = 2 × 1.5 × 0.5 = 1.5 m³</div>
+    <p>اگر ۴ تهداب مشابه موجود باشد:</p>
+    <div class="formula">V(total) = 1.5 × 4 = 6 m³</div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. حجم ستون‌های کانکریتی</h2>
+    <p>
+      برای ستون مستطیلی با مقطع ثابت، حجم از حاصل‌ضرب مساحت مقطع در ارتفاع محاسبه می‌شود.
+    </p>
+    <div class="formula">V = b × d × H</div>
+    <p>
+      در این فورمول، b عرض ستون، d عمق یا بعد دوم مقطع و H ارتفاع ستون است.
+    </p>
+    <div class="guide-diagram">
+      <svg viewBox="0 0 500 280" role="img" aria-label="نمای ستون کانکریتی">
+        <polygon points="180,55 270,55 315,30 225,30" fill="#d9e3eb" stroke="#102D50" stroke-width="2"/>
+        <polygon points="270,55 315,30 315,220 270,245" fill="#91a7b8" stroke="#102D50" stroke-width="2"/>
+        <rect x="180" y="55" width="90" height="190" fill="#c3d0da" stroke="#102D50" stroke-width="2"/>
+        <path d="M155 55 V245" stroke="#078DAD" stroke-width="2"/>
+        <text x="135" y="155" fill="#102D50" font-size="15" text-anchor="end">ارتفاع H</text>
+        <path d="M180 260 H270" stroke="#078DAD" stroke-width="2"/>
+        <text x="225" y="280" fill="#102D50" font-size="14" text-anchor="middle">عرض b</text>
+      </svg>
+    </div>
+    <p><strong>مثال:</strong> ۶ ستون با ابعاد ۰٫۳ × ۰٫۴ متر و ارتفاع ۳ متر:</p>
+    <div class="formula">V = 0.3 × 0.4 × 3 × 6 = 2.16 m³</div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. حجم بیم‌های کانکریتی</h2>
+    <p>
+      برای بیم مستطیلی با مقطع ثابت، حجم از حاصل‌ضرب عرض، ارتفاع و طول بیم محاسبه می‌شود.
+    </p>
+    <div class="formula">V = b × h × L</div>
+    <p><strong>مثال:</strong> ۴ بیم با عرض ۰٫۲۵ متر، ارتفاع ۰٫۴۵ متر و طول ۵ متر:</p>
+    <div class="formula">V = 0.25 × 0.45 × 5 × 4 = 2.25 m³</div>
+    <div class="guide-note">
+      در صورتی که بیم و دال یک‌جا کانکریت‌ریزی شوند، باید حجم قسمت مشترک
+      به گونه‌ای محاسبه شود که دوباره‌شماری صورت نگیرد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. حجم دال‌های کانکریتی</h2>
+    <p>
+      برای دال با ضخامت یکنواخت، حجم از ضرب مساحت پلان در ضخامت دال به دست می‌آید.
+    </p>
+    <div class="formula">V = L × B × t</div>
+    <p><strong>مثال:</strong> دال به طول ۸ متر، عرض ۶ متر و ضخامت ۰٫۱۵ متر:</p>
+    <div class="formula">V = 8 × 6 × 0.15 = 7.2 m³</div>
+    <div class="guide-note">
+      اگر در دال سوراخ‌ها یا بازشوهای قابل کسر وجود داشته باشد،
+      حجم آن‌ها مطابق روش اندازه‌گیری قرارداد از حجم مجموعی کم می‌شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. خلاصهٔ فورمول‌های اعضای ساختمانی</h2>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>عضو</th>
+          <th>فورمول حجم</th>
+          <th>واحد نتیجه</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>تهداب مستطیلی</td><td>V = L × B × H</td><td>m³</td></tr>
+        <tr><td>ستون مستطیلی</td><td>V = b × d × H</td><td>m³</td></tr>
+        <tr><td>بیم مستطیلی</td><td>V = b × h × L</td><td>m³</td></tr>
+        <tr><td>دال</td><td>V = L × B × t</td><td>m³</td></tr>
+        <tr><td>چند عضو مشابه</td><td>V(total) = V(one) × N</td><td>m³</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. تبدیل واحدها</h2>
+    <table class="guide-table">
+      <thead>
+        <tr><th>واحد</th><th>مقدار معادل</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>۱ متر مکعب</td><td>۱٬۰۰۰ لیتر</td></tr>
+        <tr><td>۱ متر مکعب</td><td>۱٬۰۰۰٬۰۰۰ سانتی‌متر مکعب</td></tr>
+        <tr><td>۱ متر</td><td>۱۰۰ سانتی‌متر</td></tr>
+        <tr><td>۱ متر</td><td>۱٬۰۰۰ میلی‌متر</td></tr>
+      </tbody>
+    </table>
+    <p>
+      برای مثال، ضخامت ۱۵ سانتی‌متر باید به ۰٫۱۵ متر تبدیل شود.
+      استفاده از واحدهای مختلف بدون تبدیل درست، باعث اشتباه در حجم می‌گردد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. نکات مهم هنگام برآورد کانکریت</h2>
+    <ul>
+      <li>ابعاد باید از نقشه‌های ساختمانی تأییدشده گرفته شوند.</li>
+      <li>ضخامت دال و ابعاد مقطع بیم و ستون باید دقیق بررسی شوند.</li>
+      <li>حجم اعضای متصل باید طوری محاسبه شود که بخش مشترک دوباره حساب نشود.</li>
+      <li>بازشوها، مجراها و قسمت‌های خالی مطابق روش اندازه‌گیری پروژه در نظر گرفته شوند.</li>
+      <li>حجم هندسی با مقدار خریداری‌شده یا مقدار سفارش کانکریت یکسان نیست.</li>
+      <li>مقدار اضافی احتمالی برای ضایعات و ریزش باید جداگانه و بر اساس شرایط پروژه برآورد شود.</li>
+      <li>در اعضای غیرمنظم، حجم به بخش‌های ساده‌تر تقسیم و سپس جمع گردد.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. مراجع و اسناد تخنیکی</h2>
+    <ul>
+      <li>نقشه‌های ساختمانی و جزئیات اعضای کانکریتی مسلح.</li>
+      <li>مشخصات تخنیکی و شرایط قرارداد پروژه.</li>
+      <li>معیارهای طراحی و اجرای کانکریت که در اسناد پروژه تعیین شده باشند.</li>
+      <li>روش اندازه‌گیری احجام مندرج در قرارداد.</li>
+    </ul>
+    <div class="guide-note">
+      روش محاسبه و پرداخت احجام باید با اسناد قرارداد و معیارهای مورد قبول پروژه تطبیق داده شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. محدودیت‌ها و مسئولیت تخنیکی</h2>
+    <p>
+      فورمول‌های این صفحه برای اعضای ساده با مقطع ثابت تهیه شده‌اند.
+      اعضای دارای شکل غیرمنظم، مقطع متغیر یا هندسهٔ پیچیده نیازمند
+      تقسیم‌بندی دقیق‌تر و محاسبهٔ جداگانه هستند.
+    </p>
+    <p>
+      این آموزش جایگزین نقشه‌های اجرایی، محاسبات ساختمانی یا بررسی انجینر مسئول پروژه نیست.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+</main>
+</body>
+</html>

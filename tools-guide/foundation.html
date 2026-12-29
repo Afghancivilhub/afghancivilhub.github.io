@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آموزش محاسبه و برآورد احجام تهداب | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .guide-container{max-width:1100px;margin:30px auto;padding:20px;line-height:2}
+    .guide-section{background:#fff;border:1px solid #dce3eb;border-radius:12px;padding:22px;margin-bottom:22px}
+    .guide-section h2{color:#102D50;border-bottom:2px solid #078DAD;padding-bottom:8px}
+    .formula{direction:ltr;text-align:center;background:#eef5f9;border-right:4px solid #078DAD;padding:14px;margin:15px 0;font-size:1.15rem;font-weight:bold;overflow-x:auto}
+    .guide-table{width:100%;border-collapse:collapse;margin:15px 0}
+    .guide-table th,.guide-table td{border:1px solid #ccd6df;padding:10px;text-align:center}
+    .guide-table th{background:#102D50;color:white}
+    .guide-table tr:nth-child(even){background:#f3f6f8}
+    .guide-diagram{background:#f7fafc;border:1px solid #dce3eb;border-radius:10px;padding:15px;margin:18px 0;text-align:center}
+    .guide-diagram svg{max-width:100%;height:auto}
+    .guide-note{background:#fff6df;border-right:4px solid #D5A33B;padding:12px 16px;margin:15px 0}
+    .guide-back{display:inline-block;margin-top:10px;padding:10px 18px;background:#102D50;color:white;border-radius:8px;text-decoration:none}
+    .guide-back:hover{background:#078DAD}
+  </style>
+</head>
+<body>
+<main class="guide-container">
+
+  <header class="guide-section">
+    <h1>آموزش محاسبه و برآورد احجام تهداب (Foundation)</h1>
+    <p>
+      تهداب بخش اساسی ساختمان است که بارهای ستون‌ها، دیوارها و سایر اعضای
+      ساختمانی را به خاک انتقال می‌دهد. برآورد درست احجام تهداب برای
+      تهیهٔ بل احجام، محاسبهٔ مواد، برنامه‌ریزی اجرا و کنترول مصارف پروژه اهمیت دارد.
+    </p>
+    <p>
+      در این آموزش، روش عمومی محاسبهٔ خاک‌برداری، کانکریت مگر،
+      کانکریت تهداب، قالب‌بندی و خاک‌پُری تشریح می‌شود.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. اجزای معمول کارهای تهداب</h2>
+    <table class="guide-table">
+      <thead>
+        <tr><th>فعالیت</th><th>شرح</th><th>واحد معمول</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>خاک‌برداری</td><td>برداشتن خاک تا تراز و ابعاد تعیین‌شده</td><td>m³</td></tr>
+        <tr><td>آماده‌سازی بستر</td><td>تسطیح و متراکم‌سازی بستر مطابق مشخصات</td><td>m² یا m³</td></tr>
+        <tr><td>کانکریت مگر</td><td>لایهٔ کانکریت کم‌مقاومت زیر تهداب</td><td>m³</td></tr>
+        <tr><td>کانکریت تهداب</td><td>کانکریت اصلی پی یا تهداب</td><td>m³</td></tr>
+        <tr><td>قالب‌بندی</td><td>ساخت و نصب قالب در سطوح مورد نیاز</td><td>m²</td></tr>
+        <tr><td>سیخ‌گول‌کاری</td><td>تهیه و نصب فولاد تقویتی</td><td>kg یا تُن</td></tr>
+        <tr><td>خاک‌پُری</td><td>پرکردن فضای اطراف تهداب</td><td>m³</td></tr>
+      </tbody>
+    </table>
+    <div class="guide-note">
+      تمام فعالیت‌های جدول در همهٔ پروژه‌ها یکسان نیستند. نوع تهداب،
+      شرایط خاک، نقشه‌ها و مشخصات تخنیکی تعیین می‌کنند که کدام فعالیت‌ها لازم‌اند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبهٔ حجم خاک‌برداری</h2>
+    <p>
+      اگر گودال تهداب شکل مستطیلی داشته باشد و دیواره‌های آن قائم باشند،
+      حجم خاک‌برداری از حاصل‌ضرب طول، عرض و عمق به دست می‌آید.
+    </p>
+    <div class="formula">Vexc = L × B × D</div>
+    <div class="guide-diagram">
+      <svg viewBox="0 0 650 280" role="img" aria-label="نمای گودال خاک‌برداری تهداب">
+        <polygon points="140,75 390,75 490,35 240,35" fill="#e7d6b5" stroke="#102D50" stroke-width="2"/>
+        <polygon points="140,75 240,35 240,175 140,220" fill="#c5a77d" stroke="#102D50" stroke-width="2"/>
+        <polygon points="140,75 390,75 390,220 140,220" fill="#d9c29e" stroke="#102D50" stroke-width="2"/>
+        <polygon points="390,75 490,35 490,175 390,220" fill="#b99566" stroke="#102D50" stroke-width="2"/>
+        <path d="M140 240 H390" stroke="#078DAD" stroke-width="2"/>
+        <text x="265" y="265" fill="#102D50" text-anchor="middle" font-size="15">طول (L)</text>
+        <path d="M110 75 V220" stroke="#078DAD" stroke-width="2"/>
+        <text x="95" y="150" fill="#102D50" text-anchor="end" font-size="15">عمق (D)</text>
+        <text x="505" y="30" fill="#102D50" font-size="15">عرض (B)</text>
+      </svg>
+    </div>
+    <p><strong>مثال:</strong> گودال به طول 2.7 متر، عرض 2.3 متر و عمق ۱٫۵ متر:</p>
+    <div class="formula">Vexc = 2.7 × 2.3 × 1.5 = 9.315 m³</div>
+    <p>اگر تعداد گودال‌ها ۶ عدد باشد:</p>
+    <div class="formula">Vtotal = 7.2 × 6 = 43.2 m³</div>
+    <div class="guide-note">
+      این فورمول برای گودال مستطیلی با دیواره‌های قائم است.
+      اگر دیواره‌ها شیب‌دار باشند یا عرض گودال در عمق تغییر کند،
+      باید حجم با روش هندسی مناسب محاسبه شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ حجم کانکریت مگر</h2>
+    <p>
+      کانکریت مگر معمولاً به شکل یک لایهٔ نسبتاً نازک زیر تهداب اجرا می‌شود.
+      حجم آن از مساحت سطح در ضخامت لایه به دست می‌آید.
+    </p>
+    <div class="formula">Vblinding = L × B × t</div>
+    <p><strong>مثال:</strong> لایهٔ مگر با طول ۲٫۵ متر، عرض ۲٫۱ متر و ضخامت ۰٫۱ متر:</p>
+    <div class="formula">Vblinding = 2.5 × 2.1 × 0.1 = 0.525 m³</div>
+    <p>برای ۶ تهداب مشابه:</p>
+    <div class="formula">Vtotal = 0.525 × 6 = 3.15 m³</div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبهٔ حجم کانکریت تهداب</h2>
+    <p>
+      برای تهداب مستطیلی با ضخامت یکنواخت، حجم کانکریت از رابطهٔ زیر محاسبه می‌شود:
+    </p>
+    <div class="formula">Vfoundation = L × B × H</div>
+    <p><strong>مثال:</strong> تهداب با طول ۲ متر، عرض ۱٫۸ متر و ضخامت ۰٫۴ متر:</p>
+    <div class="formula">Vfoundation = 2 × 1.8 × 0.4 = 1.44 m³</div>
+    <p>برای ۶ تهداب مشابه:</p>
+    <div class="formula">Vtotal = 1.44 × 6 = 8.64 m³</div>
+    <div class="guide-note">
+      برای تهداب‌های پله‌ای، ذوزنقه‌ای یا دارای ضخامت متغیر،
+      حجم هر بخش باید جداگانه محاسبه و سپس جمع شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبهٔ قالب‌بندی تهداب</h2>
+    <p>
+      قالب‌بندی فقط در سطوحی محاسبه می‌شود که واقعاً به قالب نیاز دارند.
+      برای تهداب مستطیلی، اگر هر چهار طرف قالب‌بندی شوند:
+    </p>
+    <div class="formula">Aform = 2 × (L + B) × H</div>
+    <p><strong>مثال:</strong> تهداب با طول ۲ متر، عرض ۱٫۸ متر و ارتفاع ۰٫۴ متر:</p>
+    <div class="formula">Aform = 2 × (2 + 1.8) × 0.4 = 3.04 m²</div>
+    <div class="guide-note">
+      اگر تهداب مستقیماً در خاک و بدون قالب اجرا شود، ممکن است برای بعضی
+      سطوح قالب‌بندی لازم نباشد. روش اندازه‌گیری نهایی تابع نقشه و قرارداد است.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبهٔ حجم خاک‌پُری</h2>
+    <p>
+      در یک محاسبهٔ ساده، حجم خاک‌پُری از تفاضل حجم گودال و حجم اجسام
+      باقی‌مانده در داخل گودال به دست می‌آید.
+    </p>
+    <div class="formula">Vbackfill = Vexcavation − Voccupied</div>
+    <p>
+      حجم اشغال‌شده می‌تواند شامل کانکریت تهداب، کانکریت مگر،
+      دیوار تهداب یا اجزای دیگری باشد که در محدودهٔ گودال قرار دارند.
+    </p>
+    <p><strong>مثال ساده:</strong></p>
+    <ul>
+      <li>حجم خاک‌برداری: 9.315 متر مکعب</li>
+      <li>حجم کانکریت تهداب: ۱٫۴۴ متر مکعب</li>
+      <li>حجم کانکریت مگر: ۰٫۵۲۵ متر مکعب</li>
+    </ul>
+    <div class="formula">Vbackfill = 9.315 − 1.44 − 0.525 = 7.35 m³</div>
+    <div class="guide-note">
+      این محاسبه زمانی قابل استفاده است که تمام حجم‌های اشغال‌شده در محدودهٔ
+      همان گودال و با مرزهای یکسان اندازه‌گیری شده باشند. فضای کاری،
+      شیب دیواره‌ها، خاک نامناسب و تغییر حجم خاک نیز باید جداگانه بررسی شوند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. خلاصهٔ فورمول‌های برآورد تهداب</h2>
+    <table class="guide-table">
+      <thead>
+        <tr><th>فعالیت</th><th>فورمول</th><th>واحد</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>خاک‌برداری مستطیلی</td><td>V = L × B × D</td><td>m³</td></tr>
+        <tr><td>کانکریت مگر</td><td>V = L × B × t</td><td>m³</td></tr>
+        <tr><td>کانکریت تهداب</td><td>V = L × B × H</td><td>m³</td></tr>
+        <tr><td>قالب‌بندی چهار طرف</td><td>A = 2(L + B)H</td><td>m²</td></tr>
+        <tr><td>خاک‌پُری تقریبی</td><td>V = Vexc − Voccupied</td><td>m³</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. نکات اجرایی و تخنیکی</h2>
+    <ul>
+      <li>تراز بستر تهداب باید مطابق نقشه و دستور انجینر مسئول آماده شود.</li>
+      <li>نوع خاک و ظرفیت باربری آن باید بر اساس بررسی و گزارش ژئوتخنیکی ارزیابی گردد.</li>
+      <li>ابعاد تهداب و عمق آن نباید خودسرانه تغییر داده شود.</li>
+      <li>آب موجود در گودال باید مطابق روش اجرایی مناسب کنترول شود.</li>
+      <li>تراکم خاک‌پُری باید در لایه‌های مناسب و مطابق مشخصات پروژه انجام شود.</li>
+      <li>سیخ‌گول‌کاری و پوشش کانکریتی باید با نقشه‌های تأییدشده مطابقت داشته باشد.</li>
+      <li>در صورت تغییر شرایط خاک یا مشاهدهٔ خاک نامناسب، موضوع باید به انجینر مسئول گزارش شود.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. مراجع و اسناد تخنیکی</h2>
+    <ul>
+      <li>نقشه‌های ساختمانی و جزئیات تهداب تأییدشده.</li>
+      <li>گزارش بررسی خاک و توصیه‌های ژئوتخنیکی پروژه.</li>
+      <li>مشخصات تخنیکی و شرایط قرارداد.</li>
+      <li>معیارهای طراحی و اجرای تهداب که در اسناد پروژه تعیین شده باشند.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. محدودیت‌ها و مسئولیت تخنیکی</h2>
+    <p>
+      فورمول‌های این صفحه برای برآورد هندسی ابتدایی احجام تهیه شده‌اند.
+      تعیین ابعاد، نوع تهداب، عمق استقرار و ظرفیت باربری باید بر اساس
+      محاسبات ساختمانی و بررسی ژئوتخنیکی انجام شود.
+    </p>
+    <p>
+      این آموزش جایگزین طراحی تهداب، نقشه‌های اجرایی یا تأیید انجینر مسئول پروژه نیست.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+</main>
+</body>
+</html>

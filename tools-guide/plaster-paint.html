@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشریحات محاسبه پلستر و رنگ‌مالی | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      padding: 14px;
+      margin: 14px 0;
+      border-radius: 7px;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      text-align: center;
+      margin: 20px auto;
+      max-width: 650px;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff6df;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 7px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 9px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 12px;
+      }
+
+      .guide-section {
+        padding: 15px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">← بازگشت به ابزارهای محاسباتی</a>
+
+  <header class="guide-section">
+    <h1>تشریحات محاسبهٔ پلستر و رنگ‌مالی ساختمان</h1>
+    <p>
+      پلسترکاری و رنگ‌مالی از مراحل مهم تکمیل‌کاری ساختمان هستند.
+      برای برآورد مقدار مواد، ابتدا مساحت سطوح محاسبه می‌شود و
+      سپس با درنظرداشت ضخامت پلستر، نوع رنگ و تعداد طبقات،
+      مقدار مورد نیاز تعیین می‌گردد.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. محاسبهٔ مساحت دیوار</h2>
+
+    <p>
+      مساحت عمومی دیوار از حاصل‌ضرب طول در ارتفاع به دست می‌آید.
+      مساحت دروازه‌ها و کلکین‌ها از آن منفی می‌شود.
+    </p>
+
+    <div class="formula">
+      A gross = L × H
+      <br>
+      A net = A gross − A openings
+    </div>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 650 330" xmlns="http://www.w3.org/2000/svg">
+        <rect x="90" y="45" width="470" height="225"
+              fill="#e5e9ec" stroke="#102D50" stroke-width="3"/>
+
+        <rect x="170" y="150" width="95" height="120"
+              fill="#fff" stroke="#078DAD" stroke-width="3"/>
+
+        <rect x="360" y="90" width="120" height="85"
+              fill="#fff" stroke="#078DAD" stroke-width="3"/>
+
+        <line x1="90" y1="25" x2="560" y2="25"
+              stroke="#102D50" stroke-width="2"/>
+
+        <text x="325" y="17" text-anchor="middle"
+              font-size="15" fill="#102D50">طول دیوار</text>
+
+        <text x="218" y="220" text-anchor="middle"
+              font-size="14" fill="#102D50">دروازه</text>
+
+        <text x="420" y="140" text-anchor="middle"
+              font-size="14" fill="#102D50">کلکین</text>
+
+        <text x="325" y="305" text-anchor="middle"
+              font-size="15" fill="#102D50">
+          سطح خالص برای پلسترکاری
+        </text>
+      </svg>
+    </div>
+
+    <h3>مثال عددی</h3>
+
+    <p>
+      یک دیوار به طول ۵ متر و ارتفاع ۳ متر دارای یک دروازه
+      به اندازهٔ ۱ × ۲٫۱ متر و یک کلکین به اندازهٔ ۱٫۲ × ۱ متر است.
+    </p>
+
+    <div class="formula">
+      A gross = 5 × 3 = 15 m²
+      <br>
+      A openings = (1 × 2.1) + (1.2 × 1) = 3.3 m²
+      <br>
+      A net = 15 − 3.3 = 11.7 m²
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبهٔ مساحت پلسترکاری</h2>
+
+    <p>
+      اگر هر دو روی دیوار پلستر شوند، مساحت هر دو طرف باید
+      جداگانه محاسبه و سپس با هم جمع گردد.
+    </p>
+
+    <div class="formula">
+      A total = A side 1 + A side 2
+    </div>
+
+    <p>
+      اگر هر دو طرف دیوار مثال قبلی پلستر شوند و اندازهٔ بازشوها
+      در هر دو طرف یکسان باشد:
+    </p>
+
+    <div class="formula">
+      A total = 11.7 + 11.7 = 23.4 m²
+    </div>
+
+    <div class="guide-note">
+      اگر تنها یک طرف دیوار پلستر شود، مساحت طرف دیگر
+      در محاسبه شامل نمی‌گردد. سطح داخل بازشوها و کناره‌های
+      دروازه و کلکین نیز در صورت موجود بودن در ساحهٔ کار،
+      باید جداگانه اندازه‌گیری شوند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ حجم پلستر</h2>
+
+    <p>
+      برای محاسبهٔ حجم پلستر، مساحت سطح در ضخامت پلستر ضرب می‌شود.
+      ضخامت باید از میلی‌متر به متر تبدیل گردد.
+    </p>
+
+    <div class="formula">
+      V = A × T
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>ضخامت پلستر</th>
+        <th>به متر</th>
+      </tr>
+      <tr>
+        <td>۱۰ میلی‌متر</td>
+        <td>۰٫۰۱ متر</td>
+      </tr>
+      <tr>
+        <td>۱۵ میلی‌متر</td>
+        <td>۰٫۰۱۵ متر</td>
+      </tr>
+      <tr>
+        <td>۲۰ میلی‌متر</td>
+        <td>۰٫۰۲ متر</td>
+      </tr>
+    </table>
+
+    <h3>مثال عددی</h3>
+
+    <p>
+      مساحت پلسترکاری ۲۳٫۴ متر مربع و ضخامت پلستر ۱۵ میلی‌متر است.
+    </p>
+
+    <div class="formula">
+      V = 23.4 × 0.015
+      <br>
+      V = 0.351 m³
+    </div>
+
+    <div class="guide-note">
+      این حجم، حجم هندسی پلستر پس از اجرا است.
+      مقدار واقعی مواد خشک برای تهیهٔ ملات، با درنظرداشت
+      نسبت مخلوط، ضایعات و شرایط کارگاه تعیین می‌شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. برآورد مواد ملات پلستر</h2>
+
+    <p>
+      اگر نسبت حجمی مخلوط سیمان و ریگ ۱:۴ باشد،
+      مجموع اجزای مخلوط پنج قسمت است.
+      برای برآورد ابتدایی، ضریب حجم خشک ۱٫۳۳ در نظر گرفته شده است.
+    </p>
+
+    <div class="formula">
+      V dry = V wet × 1.33
+      <br>
+      V cement = V dry × 1/5
+      <br>
+      V sand = V dry × 4/5
+    </div>
+
+    <p>با استفاده از حجم پلستر مثال قبلی:</p>
+
+    <div class="formula">
+      V dry = 0.351 × 1.33 = 0.4668 m³
+      <br>
+      V cement = 0.4668 ÷ 5 = 0.0934 m³
+      <br>
+      V sand = 0.4668 × 4/5 = 0.3734 m³
+    </div>
+
+    <p>
+      اگر وزن مخصوص حجمی سیمان برای برآورد ۱۴۴۰ کیلوگرام
+      در هر متر مکعب گرفته شود:
+    </p>
+
+    <div class="formula">
+      Cement weight = 0.0934 × 1440
+      <br>
+      Cement weight ≈ 134.5 kg
+      <br>
+      Bags = 134.5 ÷ 50 ≈ 2.7 bags
+    </div>
+
+    <div class="guide-note">
+      نسبت ۱:۴ و ضریب ۱٫۳۳ تنها فرض‌های مثال آموزشی هستند.
+      نسبت مناسب ملات باید بر اساس مشخصات پروژه، نوع ریگ،
+      کیفیت مواد و هدایت انجینر مسئول تعیین شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبهٔ مقدار رنگ</h2>
+
+    <p>
+      مقدار رنگ به مساحت قابل رنگ‌مالی، تعداد طبقات رنگ،
+      نوع سطح و قدرت پوشش رنگ وابسته است.
+    </p>
+
+    <div class="formula">
+      Paint quantity = (A × N) ÷ C
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامه</th>
+        <th>تشریح</th>
+      </tr>
+      <tr>
+        <td>A</td>
+        <td>مساحت قابل رنگ‌مالی به متر مربع</td>
+      </tr>
+      <tr>
+        <td>N</td>
+        <td>تعداد طبقات رنگ</td>
+      </tr>
+      <tr>
+        <td>C</td>
+        <td>قدرت پوشش رنگ، متر مربع در هر لیتر برای یک طبقه</td>
+      </tr>
+    </table>
+
+    <h3>مثال عددی</h3>
+
+    <p>
+      مساحت رنگ‌مالی ۱۰۰ متر مربع، تعداد طبقات ۲ و قدرت پوشش
+      رنگ ۱۰ متر مربع در هر لیتر برای یک طبقه است.
+    </p>
+
+    <div class="formula">
+      Paint = (100 × 2) ÷ 10
+      <br>
+      Paint = 20 litres
+    </div>
+
+    <p>
+      اگر ۱۰ فیصد مقدار اضافی برای ضایعات و جذب سطح در نظر گرفته شود:
+    </p>
+
+    <div class="formula">
+      Paint total = 20 × 1.10 = 22 litres
+    </div>
+
+    <div class="guide-note">
+      قدرت پوشش رنگ باید از معلومات تولیدکننده خوانده شود.
+      سطوح خام، متخلخل یا ناهموار ممکن است رنگ بیشتری مصرف کنند.
+      رنگ آستر نیز در صورت نیاز جداگانه محاسبه می‌شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبهٔ مساحت سقف</h2>
+
+    <p>
+      برای سقف‌های هموار مستطیلی، مساحت از حاصل‌ضرب طول
+      در عرض محاسبه می‌شود.
+    </p>
+
+    <div class="formula">
+      A ceiling = L × W
+    </div>
+
+    <p>
+      اگر طول سقف ۸ متر و عرض آن ۶ متر باشد:
+    </p>
+
+    <div class="formula">
+      A ceiling = 8 × 6 = 48 m²
+    </div>
+
+    <p>
+      برای سقف‌های مایل یا دارای شکل غیرمستطیلی،
+      مساحت واقعی سطح باید مطابق هندسهٔ آن محاسبه گردد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. نکات مهم اجرایی و کنترول کیفیت</h2>
+
+    <ul>
+      <li>سطح دیوار پیش از پلسترکاری باید از گرد و خاک و مواد سست پاک شود.</li>
+      <li>رطوبت‌دهی سطح مطابق نوع مصالح و مشخصات پروژه انجام شود.</li>
+      <li>ضخامت پلستر در نقاط مختلف کنترول گردد.</li>
+      <li>سطح نهایی از نگاه شاقول بودن، همواری و ترک بررسی شود.</li>
+      <li>پیش از رنگ‌مالی، سطح باید خشک، پاک و آماده باشد.</li>
+      <li>نوع آستر و رنگ مطابق مشخصات پروژه انتخاب گردد.</li>
+      <li>زمان خشک‌شدن بین طبقات رنگ مطابق دستور تولیدکننده رعایت شود.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. مراجع و معیارهای تخنیکی</h2>
+
+    <ul>
+      <li>نقشه‌ها و مشخصات تخنیکی تأییدشدهٔ پروژه.</li>
+      <li>دستورالعمل تولیدکنندهٔ سیمان، رنگ و مواد تکمیلی.</li>
+      <li>معیارهای ملی افغانستان، در صورت موجود بودن و قابل تطبیق بودن.</li>
+      <li>معیارهای بین‌المللی، در صورتی که در اسناد قرارداد ذکر شده باشند.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. محدودیت محاسبات</h2>
+
+    <p>
+      این محاسبات برای برآورد ابتدایی مواد و مقدار کار است.
+      مقدار نهایی مصرف باید با توجه به وضعیت واقعی سطح،
+      کیفیت مصالح، ضخامت اجرا، ضایعات و مشخصات پروژه تعیین شود.
+      این صفحه جایگزین نقشه‌ها و هدایت انجینر مسئول نمی‌باشد.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">← بازگشت به ابزارهای محاسباتی</a>
+
+</main>
+
+</body>
+</html>

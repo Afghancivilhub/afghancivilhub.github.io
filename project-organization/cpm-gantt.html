@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>درس هشتم | روش مسیر بحرانی و چارت گانت - AfghanCivil</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.project-guide{max-width:1150px;margin:30px auto;padding:20px;line-height:2.05;color:#243447}
+.guide-hero{background:linear-gradient(135deg,#102D50,#078DAD);color:white;padding:30px;border-radius:15px;margin-bottom:25px}
+.guide-hero h1{color:white;margin-top:0;font-size:27px}
+.guide-hero p{margin-bottom:0}
+.guide-section{background:#fff;border:1px solid #dce4ec;border-radius:13px;padding:23px;margin:20px 0;box-shadow:0 3px 12px rgba(16,45,80,.05)}
+.guide-section h2{color:#102D50;font-size:21px;border-right:4px solid #D5A33B;padding-right:12px;margin-top:0}
+.guide-section h3{color:#078DAD;font-size:17px}
+.guide-note{background:#edf7fb;border-right:4px solid #078DAD;padding:13px 16px;border-radius:8px;margin:15px 0}
+.guide-warning{background:#fff6e5;border-right:4px solid #D5A33B;padding:13px 16px;border-radius:8px;margin:15px 0}
+.guide-formula{background:#f2f5f8;border:1px dashed #9aabba;padding:13px;border-radius:8px;text-align:center;font-weight:bold;direction:ltr;margin:12px 0;overflow-x:auto}
+.guide-table{width:100%;border-collapse:collapse;margin:15px 0;font-size:14px}
+.guide-table th,.guide-table td{border:1px solid #d8e0e8;padding:9px;text-align:center}
+.guide-table th{background:#102D50;color:white}
+.guide-table tr:nth-child(even){background:#f5f8fa}
+.guide-diagram{overflow-x:auto;background:#fbfcfd;border:1px solid #e0e6ec;border-radius:10px;padding:15px;margin:15px 0}
+.guide-diagram svg{display:block;max-width:100%;height:auto;margin:auto}
+.guide-list li{margin:7px 0}
+.guide-back{display:inline-block;background:#102D50;color:white!important;padding:10px 18px;border-radius:8px;text-decoration:none;margin:5px}
+.guide-back:hover{background:#078DAD}
+.guide-footer{font-size:13px;color:#657586;border-top:1px solid #dce4ec;padding-top:15px;margin-top:25px}
+@media(max-width:700px){.project-guide{padding:10px}.guide-section{padding:15px}.guide-hero{padding:20px}.guide-hero h1{font-size:22px}.guide-table{font-size:12px}.guide-table th,.guide-table td{padding:6px}}
+</style>
+</head>
+<body>
+
+<main class="project-guide">
+
+<div class="guide-hero">
+<h1>درس هشتم: روش مسیر بحرانی (CPM) و چارت گانت (Gantt Chart)</h1>
+<p>آموزش علمی و عملی تحلیل شبکه فعالیت‌ها، محاسبه مسیر بحرانی، تعیین شناوری زمانی و تهیه چارت گانت برای پروژه‌های ساختمانی افغانستان.</p>
+</div>
+
+<section class="guide-section">
+<h2>۱. اهداف آموزشی</h2>
+<p>پس از مطالعه این درس، محصل یا انجنیر باید بتواند:</p>
+<ul class="guide-list">
+<li>مفهوم روش مسیر بحرانی (CPM) را توضیح دهد.</li>
+<li>فعالیت‌ها و روابط وابستگی میان آن‌ها را در یک شبکه نشان دهد.</li>
+<li>زمان شروع و ختم زودترین و دیرترین فعالیت‌ها را محاسبه کند.</li>
+<li>مسیر بحرانی و شناوری زمانی فعالیت‌ها را تشخیص دهد.</li>
+<li>چارت گانت را بر اساس تقسیم اوقات پروژه ترتیب کند.</li>
+<li>تأثیر تأخیر فعالیت‌های بحرانی را بر ختم پروژه تحلیل نماید.</li>
+</ul>
+</section>
+
+<section class="guide-section">
+<h2>۲. روش مسیر بحرانی چیست؟</h2>
+<p>روش مسیر بحرانی یا <b>Critical Path Method (CPM)</b> یکی از روش‌های علمی پلان‌گذاری و کنترول پروژه است. در این روش، فعالیت‌های پروژه با درنظرداشت ترتیب اجرا، مدت هر فعالیت و وابستگی میان فعالیت‌ها تحلیل می‌شوند تا مدت تکمیل پروژه و فعالیت‌هایی که بر تاریخ ختم پروژه تأثیر مستقیم دارند، مشخص گردند.</p>
+<p>مسیر بحرانی عبارت از طولانی‌ترین مسیر زمانی در شبکه فعالیت‌های پروژه است. فعالیت‌های این مسیر معمولاً شناوری زمانی صفر دارند؛ یعنی تأخیر در آن‌ها، در صورت عدم اتخاذ تدابیر جبرانی، باعث تأخیر در ختم پروژه می‌شود.</p>
+<div class="guide-note">
+<b>نکته مهم:</b> مسیر بحرانی الزاماً شامل پرهزینه‌ترین یا دشوارترین فعالیت‌ها نیست؛ بلکه بر اساس مدت فعالیت‌ها و روابط وابستگی تعیین می‌شود.
+</div>
+</section>
+
+<section class="guide-section">
+<h2>۳. اصطلاحات اساسی روش CPM</h2>
+<table class="guide-table">
+<thead>
+<tr><th>اصطلاح</th><th>مخفف</th><th>تشریح</th></tr>
+</thead>
+<tbody>
+<tr><td>فعالیت</td><td>Activity</td><td>یک کار مشخص که برای تکمیل پروژه باید اجرا شود.</td></tr>
+<tr><td>مدت فعالیت</td><td>Duration</td><td>زمان لازم برای تکمیل فعالیت.</td></tr>
+<tr><td>فعالیت پیشین</td><td>Predecessor</td><td>فعالیتی که قبل از فعالیت دیگر باید اجرا شود.</td></tr>
+<tr><td>فعالیت بعدی</td><td>Successor</td><td>فعالیتی که پس از تکمیل یا تحقق شرط فعالیت قبلی اجرا می‌شود.</td></tr>
+<tr><td>شروع زودترین</td><td>ES</td><td>زودترین زمان ممکن برای آغاز فعالیت.</td></tr>
+<tr><td>ختم زودترین</td><td>EF</td><td>زودترین زمان ممکن برای ختم فعالیت.</td></tr>
+<tr><td>شروع دیرترین</td><td>LS</td><td>آخرین زمان مجاز برای شروع فعالیت بدون تأخیر در ختم پروژه.</td></tr>
+<tr><td>ختم دیرترین</td><td>LF</td><td>آخرین زمان مجاز برای ختم فعالیت بدون تأخیر در ختم پروژه.</td></tr>
+<tr><td>شناوری کل</td><td>Total Float</td><td>مدتی که فعالیت می‌تواند تأخیر داشته باشد، بدون آن‌که ختم نهایی پروژه را به تأخیر بیندازد.</td></tr>
+<tr><td>مسیر بحرانی</td><td>Critical Path</td><td>طولانی‌ترین مسیر زمانی در شبکه فعالیت‌های پروژه.</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="guide-section">
+<h2>۴. انواع روابط وابستگی فعالیت‌ها</h2>
+<p>در پروژه‌های ساختمانی، همه فعالیت‌ها به شکل مستقل اجرا نمی‌شوند. بعضی فعالیت‌ها باید بعد از ختم فعالیت دیگر آغاز شوند و بعضی فعالیت‌ها می‌توانند هم‌زمان یا با فاصله زمانی اجرا گردند.</p>
+<table class="guide-table">
+<thead>
+<tr><th>نوع رابطه</th><th>نام انگلیسی</th><th>تشریح</th><th>مثال ساختمانی</th></tr>
+</thead>
+<tbody>
+<tr><td>ختم به شروع</td><td>FS</td><td>فعالیت دوم بعد از ختم فعالیت اول آغاز می‌شود.</td><td>خاک‌برداری باید پیش از اجرای تهداب تکمیل شود.</td></tr>
+<tr><td>شروع به شروع</td><td>SS</td><td>فعالیت دوم پس از آغاز فعالیت اول می‌تواند شروع شود.</td><td>انتقال بعضی مواد می‌تواند هم‌زمان با آغاز آماده‌سازی ساحه شروع گردد.</td></tr>
+<tr><td>ختم به ختم</td><td>FF</td><td>ختم فعالیت دوم به ختم فعالیت اول وابسته است.</td><td>تکمیل بازرسی نهایی باید با تکمیل کار مربوط هماهنگ باشد.</td></tr>
+<tr><td>شروع به ختم</td><td>SF</td><td>ختم فعالیت دوم وابسته به شروع فعالیت اول است؛ این رابطه کمتر استفاده می‌شود.</td><td>در بعضی سیستم‌های تعویض نوبت کاری.</td></tr>
+</tbody>
+</table>
+<div class="guide-note">
+در مثال عددی این درس، برای ساده‌سازی از رابطه ختم به شروع (FS) بدون فاصله زمانی اضافی استفاده می‌کنیم.
+</div>
+</section>
+
+<section class="guide-section">
+<h2>۵. مراحل محاسبه روش CPM</h2>
+<h3>مرحله اول: تهیه فهرست فعالیت‌ها</h3>
+<p>تمام فعالیت‌های پروژه باید مشخص و به بخش‌های قابل مدیریت تقسیم شوند. برای هر فعالیت، مدت و فعالیت‌های پیشین آن تعیین می‌گردد.</p>
+
+<h3>مرحله دوم: رسم شبکه فعالیت‌ها</h3>
+<p>فعالیت‌ها مطابق روابط وابستگی به هم وصل می‌شوند. شبکه باید نشان دهد که کدام فعالیت‌ها پیش از فعالیت‌های دیگر اجرا می‌شوند و کدام فعالیت‌ها امکان اجرای هم‌زمان دارند.</p>
+
+<h3>مرحله سوم: محاسبه عبور پیشرو (Forward Pass)</h3>
+<p>در این مرحله، زمان شروع و ختم زودترین فعالیت‌ها از ابتدای پروژه به طرف انتهای شبکه محاسبه می‌شود.</p>
+<div class="guide-formula">EF = ES + Duration</div>
+<div class="guide-formula">ES = Maximum EF of all immediate predecessors</div>
+<p>برای فعالیتی که فعالیت پیشین ندارد، شروع زودترین آن صفر در نظر گرفته می‌شود.</p>
+
+<h3>مرحله چهارم: محاسبه عبور پسرو (Backward Pass)</h3>
+<p>در این مرحله، از ختم پروژه به طرف ابتدای شبکه حرکت می‌کنیم و آخرین زمان مجاز شروع و ختم فعالیت‌ها را محاسبه می‌نماییم.</p>
+<div class="guide-formula">LS = LF − Duration</div>
+<div class="guide-formula">LF = Minimum LS of all immediate successors</div>
+<p>برای آخرین فعالیت پروژه، ختم دیرترین برابر با مدت تکمیل پروژه در نظر گرفته می‌شود.</p>
+
+<h3>مرحله پنجم: محاسبه شناوری زمانی</h3>
+<div class="guide-formula">Total Float = LS − ES</div>
+<div class="guide-formula">Total Float = LF − EF</div>
+<p>اگر شناوری کل یک فعالیت صفر باشد، آن فعالیت در مسیر بحرانی قرار دارد؛ البته این نتیجه بر اساس منطق شبکه و فرضیات محاسبه است.</p>
+</section>
+
+<section class="guide-section">
+<h2>۶. مثال عملی: محاسبه مسیر بحرانی پروژه اعمار یک مکتب</h2>
+<p>فرض کنید یک پروژه اعمار مکتب دارای شش فعالیت اصلی باشد. مدت‌ها و وابستگی فعالیت‌ها به شکل زیر تعیین شده‌اند.</p>
+
+<table class="guide-table">
+<thead>
+<tr><th>کد</th><th>فعالیت</th><th>مدت (روز)</th><th>فعالیت پیشین</th></tr>
+</thead>
+<tbody>
+<tr><td>A</td><td>تجهیز و آماده‌سازی ساحه</td><td>۲</td><td>ندارد</td></tr>
+<tr><td>B</td><td>خاک‌برداری تهداب</td><td>۳</td><td>A</td></tr>
+<tr><td>C</td><td>تهیه و تدارک مواد ساختمانی</td><td>۴</td><td>A</td></tr>
+<tr><td>D</td><td>اجرای تهداب</td><td>۳</td><td>B</td></tr>
+<tr><td>E</td><td>انتقال مواد به ساحه</td><td>۱</td><td>C</td></tr>
+<tr><td>F</td><td>اجرای کانکریت اجزای اصلی سازه</td><td>۴</td><td>D و E</td></tr>
+</tbody>
+</table>
+
+<div class="guide-warning">
+مدت‌های این مثال صرفاً فرضی و آموزشی هستند و به‌عنوان نورم رسمی افغانستان یا مدت معیاری اجرای کارها استفاده شده نمی‌توانند. مدت واقعی باید بر اساس مقدار کار، طاقت کاری، ماشینری، شرایط ساحه، نقشه‌ها و مشخصات تخنیکی تعیین گردد.
+</div>
+
+<h3>۶.۱. رسم شبکه فعالیت‌ها</h3>
+<p>در شبکه زیر، پس از آماده‌سازی ساحه، دو مسیر موازی آغاز می‌شود: خاک‌برداری و تهیه مواد. اجرای کانکریت اجزای اصلی سازه زمانی آغاز می‌شود که هم اجرای تهداب و هم انتقال مواد تکمیل شده باشد.</p>
+
+<div class="guide-diagram">
+<svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شبکه فعالیت‌های مسیر بحرانی پروژه مکتب">
+<defs>
+<marker id="arrowCPM" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+<path d="M0,0 L0,6 L8,3 z" fill="#52677c"/>
+</marker>
+</defs>
+<g fill="none" stroke="#52677c" stroke-width="2.5" marker-end="url(#arrowCPM)">
+<path d="M95 145 L165 75"/>
+<path d="M95 145 L165 220"/>
+<path d="M265 75 L355 75"/>
+<path d="M265 220 L355 220"/>
+<path d="M455 75 L545 145"/>
+<path d="M455 220 L545 145"/>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g>
+<rect x="15" y="115" width="80" height="60" rx="8" fill="#102D50"/>
+<text x="55" y="140" fill="white" font-size="16" font-weight="bold">A</text>
+<text x="55" y="158" fill="white" font-size="12">۲ روز</text>
+</g>
+<g>
+<rect x="165" y="45" width="100" height="60" rx="8" fill="#102D50"/>
+<text x="215" y="70" fill="white" font-size="16" font-weight="bold">B</text>
+<text x="215" y="88" fill="white" font-size="12">۳ روز</text>
+</g>
+<g>
+<rect x="165" y="190" width="100" height="60" rx="8" fill="#078DAD"/>
+<text x="215" y="215" fill="white" font-size="16" font-weight="bold">C</text>
+<text x="215" y="233" fill="white" font-size="12">۴ روز</text>
+</g>
+<g>
+<rect x="355" y="45" width="100" height="60" rx="8" fill="#102D50"/>
+<text x="405" y="70" fill="white" font-size="16" font-weight="bold">D</text>
+<text x="405" y="88" fill="white" font-size="12">۳ روز</text>
+</g>
+<g>
+<rect x="355" y="190" width="100" height="60" rx="8" fill="#078DAD"/>
+<text x="405" y="215" fill="white" font-size="16" font-weight="bold">E</text>
+<text x="405" y="233" fill="white" font-size="12">۱ روز</text>
+</g>
+<g>
+<rect x="545" y="115" width="100" height="60" rx="8" fill="#102D50"/>
+<text x="595" y="140" fill="white" font-size="16" font-weight="bold">F</text>
+<text x="595" y="158" fill="white" font-size="12">۴ روز</text>
+</g>
+<text x="215" y="28" fill="#102D50" font-size="12">مسیر اول</text>
+<text x="215" y="280" fill="#078DAD" font-size="12">مسیر دوم</text>
+<text x="690" y="150" fill="#52677c" font-size="13">ختم</text>
+</g>
+</svg>
+</div>
+
+<p>مسیرهای ممکن در این شبکه عبارت‌اند از:</p>
+<ul>
+<li>مسیر اول: A → B → D → F</li>
+<li>مسیر دوم: A → C → E → F</li>
+</ul>
+
+<h3>۶.۲. محاسبه عبور پیشرو</h3>
+<p>محاسبه زمان‌های زودترین شروع و ختم فعالیت‌ها:</p>
+<table class="guide-table">
+<thead>
+<tr><th>فعالیت</th><th>مدت</th><th>ES</th><th>EF</th><th>محاسبه</th></tr>
+</thead>
+<tbody>
+<tr><td>A</td><td>۲</td><td>۰</td><td>۲</td><td>۰ + ۲ = ۲</td></tr>
+<tr><td>B</td><td>۳</td><td>۲</td><td>۵</td><td>۲ + ۳ = ۵</td></tr>
+<tr><td>C</td><td>۴</td><td>۲</td><td>۶</td><td>۲ + ۴ = ۶</td></tr>
+<tr><td>D</td><td>۳</td><td>۵</td><td>۸</td><td>۵ + ۳ = ۸</td></tr>
+<tr><td>E</td><td>۱</td><td>۶</td><td>۷</td><td>۶ + ۱ = ۷</td></tr>
+<tr><td>F</td><td>۴</td><td>۸</td><td>۱۲</td><td>بیشترین EF پیشین‌ها = ۸؛ سپس ۸ + ۴</td></tr>
+</tbody>
+</table>
+
+<p>فعالیت F دو پیشین دارد: D و E. ختم زودترین D برابر ۸ و ختم زودترین E برابر ۷ است. بنابراین فعالیت F در روز ۸ آغاز می‌شود.</p>
+
+<div class="guide-formula">ES(F) = max(8, 7) = 8</div>
+<div class="guide-formula">EF(F) = 8 + 4 = 12 روز</div>
+
+<h3>۶.۳. محاسبه عبور پسرو</h3>
+<p>مدت تکمیل پروژه ۱۲ روز به دست آمد. بنابراین محاسبه را از فعالیت F آغاز می‌کنیم.</p>
+<table class="guide-table">
+<thead>
+<tr><th>فعالیت</th><th>مدت</th><th>LF</th><th>LS</th><th>محاسبه</th></tr>
+</thead>
+<tbody>
+<tr><td>F</td><td>۴</td><td>۱۲</td><td>۸</td><td>۱۲ − ۴ = ۸</td></tr>
+<tr><td>D</td><td>۳</td><td>۸</td><td>۵</td><td>۸ − ۳ = ۵</td></tr>
+<tr><td>E</td><td>۱</td><td>۸</td><td>۷</td><td>۸ − ۱ = ۷</td></tr>
+<tr><td>B</td><td>۳</td><td>۵</td><td>۲</td><td>۵ − ۳ = ۲</td></tr>
+<tr><td>C</td><td>۴</td><td>۷</td><td>۳</td><td>۷ − ۴ = ۳</td></tr>
+<tr><td>A</td><td>۲</td><td>۲</td><td>۰</td><td>کمترین LS فعالیت‌های B و C برابر ۲ است.</td></tr>
+</tbody>
+</table>
+
+<h3>۶.۴. محاسبه شناوری کل و تشخیص مسیر بحرانی</h3>
+<table class="guide-table">
+<thead>
+<tr><th>فعالیت</th><th>ES</th><th>EF</th><th>LS</th><th>LF</th><th>شناوری کل</th><th>وضعیت</th></tr>
+</thead>
+<tbody>
+<tr><td>A</td><td>۰</td><td>۲</td><td>۰</td><td>۲</td><td>۰</td><td>بحرانی</td></tr>
+<tr><td>B</td><td>۲</td><td>۵</td><td>۲</td><td>۵</td><td>۰</td><td>بحرانی</td></tr>
+<tr><td>C</td><td>۲</td><td>۶</td><td>۳</td><td>۷</td><td>۱</td><td>غیربحرانی</td></tr>
+<tr><td>D</td><td>۵</td><td>۸</td><td>۵</td><td>۸</td><td>۰</td><td>بحرانی</td></tr>
+<tr><td>E</td><td>۶</td><td>۷</td><td>۷</td><td>۸</td><td>۱</td><td>غیربحرانی</td></tr>
+<tr><td>F</td><td>۸</td><td>۱۲</td><td>۸</td><td>۱۲</td><td>۰</td><td>بحرانی</td></tr>
+</tbody>
+</table>
+
+<div class="guide-formula">مسیر بحرانی: A → B → D → F</div>
+<div class="guide-formula">مدت پروژه = ۲ + ۳ + ۳ + ۴ = ۱۲ روز</div>
+
+<div class="guide-note">
+<b>نتیجه مثال:</b> مدت تکمیل پروژه بر اساس این شبکه ۱۲ روز است. فعالیت‌های A، B، D و F بحرانی هستند. فعالیت‌های C و E هر کدام یک روز شناوری کل دارند. این شناوری‌ها به معنای مجاز بودن تأخیر نامحدود نیستند؛ مصرف شناوری باید ثبت و کنترول شود.
+</div>
+</section>
+
+<section class="guide-section">
+<h2>۷. مفهوم چارت گانت (Gantt Chart)</h2>
+<p>چارت گانت یک نمایش تصویری از تقسیم اوقات پروژه است که در آن فعالیت‌ها در یک محور عمودی و زمان در محور افقی نشان داده می‌شوند. هر فعالیت به شکل یک خط یا مستطیل افقی رسم می‌گردد و طول آن نشان‌دهنده مدت فعالیت است.</p>
+<p>چارت گانت برای نمایش زمان آغاز، زمان ختم، مدت فعالیت، پیشرفت کار، نقاط عطف و مقایسه پلان با اجرای واقعی استفاده می‌شود.</p>
+
+<h3>۷.۱. نمونه چارت گانت برای پروژه مکتب</h3>
+<p>چارت زیر بر اساس زمان‌های زودترین شروع مثال قبلی تهیه شده است. هر خانه نشان‌دهنده یک روز کاری فرضی در تقسیم اوقات آموزشی است.</p>
+
+<div class="guide-diagram">
+<svg viewBox="0 0 760 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="چارت گانت شش فعالیت پروژه مکتب">
+<g font-family="Arial,sans-serif" font-size="12" fill="#34495e">
+<text x="110" y="25" text-anchor="middle" font-weight="bold">فعالیت</text>
+</g>
+<g stroke="#dce4ec" stroke-width="1">
+<path d="M180 40 V275 M220 40 V275 M260 40 V275 M300 40 V275 M340 40 V275 M380 40 V275 M420 40 V275 M460 40 V275 M500 40 V275 M540 40 V275 M580 40 V275 M620 40 V275 M660 40 V275"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="11" fill="#34495e" text-anchor="middle">
+<text x="200" y="35">۱</text><text x="240" y="35">۲</text><text x="280" y="35">۳</text><text x="320" y="35">۴</text><text x="360" y="35">۵</text><text x="400" y="35">۶</text><text x="440" y="35">۷</text><text x="480" y="35">۸</text><text x="520" y="35">۹</text><text x="560" y="35">۱۰</text><text x="600" y="35">۱۱</text><text x="640" y="35">۱۲</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="13" fill="#102D50" text-anchor="end">
+<text x="160" y="76">A - تجهیز ساحه</text>
+<text x="160" y="113">B - خاک‌برداری</text>
+<text x="160" y="150">C - تدارک مواد</text>
+<text x="160" y="187">D - تهداب</text>
+<text x="160" y="224">E - انتقال مواد</text>
+<text x="160" y="261">F - کانکریت سازه</text>
+</g>
+<g>
+<rect x="180" y="57" width="80" height="25" rx="4" fill="#102D50"/>
+<rect x="260" y="94" width="120" height="25" rx="4" fill="#102D50"/>
+<rect x="260" y="131" width="160" height="25" rx="4" fill="#078DAD"/>
+<rect x="380" y="168" width="120" height="25" rx="4" fill="#102D50"/>
+<rect x="420" y="205" width="40" height="25" rx="4" fill="#078DAD"/>
+<rect x="500" y="242" width="160" height="25" rx="4" fill="#102D50"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="11" fill="white" text-anchor="middle">
+<text x="220" y="74">۲ روز</text>
+<text x="320" y="111">۳ روز</text>
+<text x="340" y="148">۴ روز</text>
+<text x="440" y="185">۳ روز</text>
+<text x="440" y="222">۱</text>
+<text x="580" y="259">۴ روز</text>
+</g>
+<path d="M180 280 H660" stroke="#52677c" stroke-width="1.5"/>
+<text x="420" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#52677c">زمان پروژه (روز)</text>
+</svg>
+</div>
+
+<p>در این چارت:</p>
+<ul>
+<li>فعالیت A در روزهای اول و دوم اجرا می‌شود.</li>
+<li>فعالیت B و C پس از A و به شکل موازی آغاز می‌شوند.</li>
+<li>فعالیت D پس از ختم B شروع می‌شود.</li>
+<li>فعالیت E پس از ختم C اجرا می‌شود.</li>
+<li>فعالیت F پس از تکمیل D و E آغاز می‌گردد.</li>
+</ul>
+</section>
+
+<section class="guide-section">
+<h2>۸. تفاوت CPM و چارت گانت</h2>
+<table class="guide-table">
+<thead>
+<tr><th>موضوع مقایسه</th><th>روش CPM</th><th>چارت گانت</th></tr>
+</thead>
+<tbody>
+<tr><td>هدف اصلی</td><td>تحلیل وابستگی و مسیر بحرانی</td><td>نمایش تقسیم اوقات و وضعیت فعالیت‌ها</td></tr>
+<tr><td>نمایش روابط فعالیت‌ها</td><td>به شکل شبکه فعالیت‌ها</td><td>معمولاً به شکل مستقیم و واضح نشان داده نمی‌شود.</td></tr>
+<tr><td>تشخیص مسیر بحرانی</td><td>قابلیت محاسبه دارد.</td><td>به‌تنهایی مسیر بحرانی را محاسبه نمی‌کند.</td></tr>
+<tr><td>نمایش زمان</td><td>از طریق محاسبات زمانی شبکه</td><td>به شکل محور افقی زمان</td></tr>
+<tr><td>استفاده اصلی</td><td>تحلیل و تنظیم منطق تقسیم اوقات</td><td>گزارش‌دهی و پیگیری اجرای کار</td></tr>
+</tbody>
+</table>
+<p>در مدیریت پروژه، استفاده مشترک از CPM و چارت گانت مفید است. CPM منطق زمانی پروژه را تحلیل می‌کند و چارت گانت نتیجه تقسیم اوقات را به شکل تصویری برای تیم اجرایی و اداره پروژه نشان می‌دهد.</p>
+</section>
+
+<section class="guide-section">
+<h2>۹. استفاده از شناوری زمانی در مدیریت پروژه</h2>
+<p>شناوری زمانی نشان می‌دهد که یک فعالیت تا چه اندازه می‌تواند بدون تأخیر در ختم نهایی پروژه جابه‌جا شود.</p>
+<p>در مثال پروژه مکتب:</p>
+<ul>
+<li>فعالیت C یک روز شناوری کل دارد.</li>
+<li>فعالیت E یک روز شناوری کل دارد.</li>
+<li>فعالیت‌های A، B، D و F شناوری صفر دارند.</li>
+</ul>
+<p>اگر فعالیت C یک روز تأخیر داشته باشد، شروع فعالیت E می‌تواند به اندازه یک روز به تأخیر بیفتد؛ اما ختم نهایی پروژه، با فرض ثابت ماندن سایر شرایط، تغییر نمی‌کند.</p>
+<div class="guide-warning">
+شناوری کل فعالیت‌های مختلف همیشه مستقل از یکدیگر نیست. استفاده از شناوری یک فعالیت ممکن است بر شناوری فعالیت‌های دیگر اثر بگذارد. انجنیر پلان‌گذار باید تغییرات شبکه را بررسی کند و تنها به یک عدد شناوری اکتفا ننماید.
+</div>
+</section>
+
+<section class="guide-section">
+<h2>۱۰. چگونه تأخیر فعالیت بحرانی را جبران کنیم؟</h2>
+<p>اگر یک فعالیت بحرانی از تقسیم اوقات عقب بماند، باید علت تأخیر بررسی شود. راهکارهای احتمالی عبارت‌اند از:</p>
+<ol class="guide-list">
+<li>افزایش مناسب تعداد کارگران ماهر و غیرماهر.</li>
+<li>تغییر ترتیب اجرای فعالیت‌ها، در صورتی که از نظر تخنیکی و مصئونیت مجاز باشد.</li>
+<li>استفاده از ماشینری یا تجهیزات مناسب‌تر.</li>
+<li>تأمین به‌موقع مواد و جلوگیری از توقف کار.</li>
+<li>اجرای کار در نوبت اضافی، در صورت رعایت قوانین کار و مصئونیت.</li>
+<li>بررسی امکان اجرای موازی بعضی فعالیت‌ها.</li>
+<li>تهیه پلان جبرانی و به‌روزرسانی تقسیم اوقات.</li>
+</ol>
+<div class="guide-note">
+<b>توجه:</b> فشرده‌سازی تقسیم اوقات یا هم‌زمان‌سازی فعالیت‌ها نباید کیفیت کار، مقاومت سازه، شرایط تخنیکی یا مصئونیت کارگران را به خطر بیندازد.
+</div>
+</section>
+
+<section class="guide-section">
+<h2>۱۱. مراحل تهیه و به‌روزرسانی چارت گانت در پروژه واقعی</h2>
+<ol class="guide-list">
+<li>مطالعه نقشه‌ها، مشخصات تخنیکی، قرارداد و بل احجام.</li>
+<li>تهیه فهرست کامل فعالیت‌ها و تعیین مقدار هر فعالیت.</li>
+<li>محاسبه مدت فعالیت‌ها بر اساس مقدار کار و طاقت کاری قابل دسترس.</li>
+<li>تعیین روابط وابستگی و محدودیت‌های اجرایی.</li>
+<li>تهیه شبکه CPM و محاسبه مسیر بحرانی.</li>
+<li>انتقال اطلاعات به چارت گانت.</li>
+<li>تعیین تاریخ‌های آغاز و ختم پلان‌شده.</li>
+<li>ثبت پیشرفت واقعی و مقایسه آن با پلان.</li>
+<li>شناسایی فعالیت‌های عقب‌مانده و بررسی تأثیر آن‌ها بر مسیر بحرانی.</li>
+<li>تهیه نسخه اصلاح‌شده یا پلان جبرانی با ثبت دلیل تغییرات.</li>
+</ol>
+</section>
+
+<section class="guide-section">
+<h2>۱۲. نقاط عطف پروژه (Milestones)</h2>
+<p>نقطه عطف یک رویداد مهم در پروژه است که معمولاً مدت اجرایی مستقل ندارد؛ بلکه نشان‌دهنده رسیدن پروژه به یک مرحله مهم می‌باشد.</p>
+<table class="guide-table">
+<thead>
+<tr><th>شماره</th><th>نقطه عطف</th><th>مدرک یا نشانه تکمیل</th></tr>
+</thead>
+<tbody>
+<tr><td>۱</td><td>تجهیز ساحه</td><td>تکمیل امکانات ابتدایی و آماده‌بودن ساحه</td></tr>
+<tr><td>۲</td><td>تکمیل خاک‌برداری</td><td>تأیید ابعاد و تراز توسط انجینر مسئول</td></tr>
+<tr><td>۳</td><td>تکمیل تهداب</td><td>تکمیل کار و بازرسی‌های لازم</td></tr>
+<tr><td>۴</td><td>تکمیل اجزای اصلی سازه</td><td>تأیید کیفیت و تکمیل فعالیت‌های مربوط</td></tr>
+<tr><td>۵</td><td>تکمیل پروژه</td><td>تکمیل کارهای قراردادی و طی مراحل تسلیمی</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="guide-section">
+<h2>۱۳. اشتباهات معمول در استفاده از CPM و گانت</h2>
+<ul class="guide-list">
+<li>تعیین مدت فعالیت‌ها بدون بررسی مقدار کار و طاقت کاری.</li>
+<li>نادیده گرفتن وابستگی واقعی میان فعالیت‌ها.</li>
+<li>درنظر نگرفتن زمان تهیه و انتقال مواد.</li>
+<li>محاسبه نادرست شروع زودترین یا شروع دیرترین فعالیت‌ها.</li>
+<li>جمع‌کردن تمام مدت فعالیت‌ها بدون درنظرداشت اجرای موازی.</li>
+<li>تغییر تقسیم اوقات بدون ثبت دلیل و تاریخ تغییر.</li>
+<li>عدم به‌روزرسانی چارت گانت با پیشرفت واقعی ساحه.</li>
+<li>نادیده گرفتن فعالیت‌های دارای شناوری کم.</li>
+<li>تلاش برای جبران تأخیر با کاهش غیرمجاز زمان لازم برای عمل‌آوری کانکریت یا بازرسی تخنیکی.</li>
+</ul>
+</section>
+
+<section class="guide-section">
+<h2>۱۴. چک‌لیست انجنیر پلان‌گذار و مدیر پروژه</h2>
+<ul class="guide-list">
+<li>فهرست فعالیت‌های پروژه کامل است.</li>
+<li>مدت هر فعالیت بر اساس مقدار کار و منابع تعیین شده است.</li>
+<li>روابط پیشین و بعدی فعالیت‌ها بررسی شده‌اند.</li>
+<li>شبکه فعالیت‌ها از نظر منطقی بررسی شده است.</li>
+<li>عبور پیشرو و عبور پسرو محاسبه شده‌اند.</li>
+<li>مسیر بحرانی و شناوری فعالیت‌ها مشخص شده‌اند.</li>
+<li>چارت گانت با شبکه فعالیت‌ها مطابقت دارد.</li>
+<li>نقاط عطف پروژه تعیین شده‌اند.</li>
+<li>پیشرفت واقعی به‌صورت منظم ثبت می‌شود.</li>
+<li>تغییرات تقسیم اوقات با دلیل و تأیید مسئول مربوط ثبت می‌گردد.</li>
+</ul>
+</section>
+
+<section class="guide-section">
+<h2>۱۵. تمرین‌های آموزشی</h2>
+<h3>تمرین اول</h3>
+<p>فعالیتی دارای مدت ۵ روز است. اگر ES آن برابر ۴ باشد، EF آن چند خواهد بود؟</p>
+<p><b>جواب:</b></p>
+<div class="guide-formula">EF = 4 + 5 = 9</div>
+
+<h3>تمرین دوم</h3>
+<p>اگر LS یک فعالیت ۸ و ES آن ۶ باشد، شناوری کل آن چند روز است؟</p>
+<p><b>جواب:</b></p>
+<div class="guide-formula">Total Float = 8 − 6 = 2 days</div>
+
+<h3>تمرین سوم</h3>
+<p>دو مسیر یک پروژه دارای مدت‌های ۱۸ روز و ۲۳ روز هستند. با فرض آن‌که هر دو مسیر از آغاز مشترک تا ختم مشترک امتداد داشته باشند، مسیر بحرانی کدام است و مدت پروژه چند روز خواهد بود؟</p>
+<p><b>جواب:</b> مسیر ۲۳ روزه بحرانی است و مدت پروژه ۲۳ روز می‌باشد.</p>
+
+<h3>تمرین چهارم</h3>
+<p>در مثال پروژه مکتب، اگر فعالیت C یک روز تأخیر داشته باشد و سایر شرایط تغییر نکند، آیا ختم پروژه به تأخیر می‌افتد؟</p>
+<p><b>جواب:</b> خیر؛ زیرا فعالیت C یک روز شناوری کل دارد. با مصرف کامل این شناوری، ختم پروژه تغییر نمی‌کند؛ اما شناوری آن مسیر مصرف می‌شود.</p>
+</section>
+
+<section class="guide-section">
+<h2>۱۶. منابع و مراجع مطالعاتی</h2>
+<ul class="guide-list">
+<li>Project Management Institute (PMI), A Guide to the Project Management Body of Knowledge (PMBOK Guide)؛ برای مفاهیم مدیریت زمان و تقسیم اوقات پروژه.</li>
+<li>U.S. Army Corps of Engineers (USACE), Construction Scheduling؛ برای اصول پلان‌گذاری و ترتیب تقسیم اوقات پروژه‌های ساختمانی.</li>
+<li>مؤسسه تحصیلات عالی پولی‌تخنیک کابل، نصاب درسی رشته اداره اعمار ساختمان؛ به‌عنوان چارچوب آموزشی موضوع سازماندهی و مدیریت پروژه.</li>
+<li>یادداشت‌های درسی مربوط به مدیریت پروژه‌های ساختمانی و پلان‌گذاری؛ در صورت دسترسی به نسخه معتبر و مشخصات نشر آن.</li>
+<li>Microsoft Project Documentation؛ برای آشنایی با ایجاد فعالیت‌ها، وابستگی‌ها و چارت گانت در نرم‌افزار.</li>
+</ul>
+<div class="guide-warning">
+مشخصات دقیق نسخه، سال نشر و مرجع تصویب منابع درسی و نورم‌های افغانستان باید پیش از استناد رسمی بررسی شود. این درس یک متن آموزشی است و جایگزین تقسیم اوقات تأییدشده قراردادی یا اسناد رسمی پروژه نمی‌باشد.
+</div>
+</section>
+
+<div class="guide-footer">
+<p><b>AfghanCivil | دانشنامه انجنیری ساختمانی افغانستان</b></p>
+<p>دانش فنی، تجربه عملی، ساخت‌وساز معیاری</p>
+<p>یادداشت: محاسبات این درس برای آموزش تهیه شده‌اند. در پروژه واقعی، تقسیم اوقات باید بر اساس قرارداد، نقشه‌های تأییدشده، مشخصات تخنیکی، منابع قابل دسترس، شرایط ساحه و نظر انجنیر مسئول تنظیم و تأیید گردد.</p>
+</div>
+
+<a class="guide-back" href="../tools.html">بازگشت به مرکز ابزارهای ساختمانی</a>
+<a class="guide-back" href="../index.html">صفحه اصلی</a>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,733 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<style>
+
+.quick-navigation {
+  background: #F2F5F8;
+  padding: 28px 0;
+  border-bottom: 1px solid #dce4ec;
+}
+
+.quick-navigation-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.quick-navigation-title h2 {
+  color: #102D50;
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.quick-navigation-title p {
+  color: #526477;
+  font-size: 14px;
+}
+
+.quick-navigation-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.quick-navigation-links a {
+  display: inline-block;
+  background: #ffffff;
+  color: #102D50;
+  border: 1px solid #d6e0e9;
+  border-right: 4px solid #078DAD;
+  border-radius: 7px;
+  padding: 12px 17px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.quick-navigation-links a:hover {
+  background: #102D50;
+  color: #ffffff;
+  border-color: #102D50;
+  transform: translateY(-2px);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+[id] {
+  scroll-margin-top: 90px;
+}
+
+@media (max-width: 600px) {
+
+  .quick-navigation {
+    padding: 20px 0;
+  }
+
+  .quick-navigation-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  .quick-navigation-links a {
+    text-align: center;
+    padding: 11px 7px;
+    font-size: 12px;
+  }
+
+  .quick-navigation-title h2 {
+    font-size: 18px;
+  }
+
+}
+
+</style>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="AfghanCivil؛ دانشنامه انجنیری ساختمانی افغانستان، مرجع آموزشی برای انجینران، محصلان و متخصصان ساختمانی.">
+
+  <meta name="keywords" content="انجنیری ساختمانی افغانستان، انجنیری عمران، ساختمان، متره، برآورد، کانکریت، سیخ گول">
+
+  <meta name="author" content="AfghanCivil">
+
+  <meta name="theme-color" content="#102D50">
+
+  <title>AfghanCivil | دانشنامه انجنیری ساختمانی افغانستان</title>
+
+  <link rel="stylesheet" href="assets/style.css">
+
+  <script src="assets/app.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content">
+    رفتن به محتوای اصلی
+  </a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+
+      <div class="header-inner">
+
+        <a class="logo" href="index.html">
+          <span class="logo-text">AfghanCivil</span>
+          <span class="logo-subtitle">
+            دانشنامه انجنیری ساختمانی افغانستان
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="منوی اصلی">
+
+          <a href="index.html">صفحه اصلی</a>
+          <a href="#project-organization">تکنالوژی و سازماندهی پروژه</a>
+          <a href="#tools">ابزارهای محاسباتی</a>
+          <a href="projects.html">پروژه‌ها</a>
+          
+<a href="engineering-library.html">کتابخانه انجنیری</a>
+
+          <a href="about.html">درباره ما</a>
+          <a href="contact.html">ارتباط با ما</a>
+
+          
+<div class="language-selector">
+
+  <label for="language-select">زبان:</label>
+
+  <select id="language-select"
+          aria-label="انتخاب زبان"
+          onchange="if(this.value) window.location.href=this.value;">
+
+    <option value="index.html" selected>دری</option>
+
+    <option value="en/index.html" lang="en" dir="ltr">
+      English
+    </option>
+
+    <option value="ar/index.html" lang="ar" dir="rtl">
+      العربية
+    </option>
+
+  </select>
+
+</div>
+
+
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="hero">
+
+      <div class="container">
+
+        <div class="hero-content">
+
+          <p class="hero-label">
+            مرجع دانش فنی انجنیری افغانستان
+          </p>
+
+          <h1 style="direction: rtl; text-align: right;">
+            AfghanCivil
+          </h1>
+
+          <h2>
+            دانشنامه انجنیری ساختمانی افغانستان
+          </h2>
+
+          <p class="hero-description">
+            یک مرجع آموزشی و تخصصی برای انجینران، محصلان،
+            ناظران ساختمانی و متخصصان سکتور ساختمان افغانستان.
+            هدف ما گسترش دانش فنی، ارتقای مهارت‌های عملی و
+            حمایت از ساخت‌وساز معیاری است.
+          </p>
+
+          <div class="hero-actions">
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Introduction -->
+    <section class="section">
+
+      <div class="container">
+
+        <div class="section-title">
+          <h2>به AfghanCivil خوش آمدید</h2>
+          <p>
+            دانش فنی، تجربه عملی، ساخت‌وساز معیاری
+          </p>
+        </div>
+
+        <div class="about-item">
+
+          <p>
+            انجنیری ساختمانی یکی از بخش‌های اساسی توسعه
+            زیربناهای اقتصادی و اجتماعی افغانستان است.
+            دسترسی به معلومات معتبر، روش‌های درست اجرا،
+            محاسبات دقیق و شناخت معیارهای ساختمانی،
+            نقش مهمی در کیفیت پروژه‌ها دارد.
+          </p>
+
+          <p>
+            AfghanCivil تلاش می‌کند معلومات آموزشی و کاربردی
+انجنیری ساختمانی را به زبان‌های دری، انگلیسی و عربی
+در اختیار جامعهٔ انجنیری افغانستان قرار دهد.
+          </p>
+
+        </div>
+
+      </div>
+    <!-- Quick Section Navigation -->
+<section class="quick-navigation" aria-label="فهرست بخش‌های صفحه">
+
+  <div class="container">
+
+    <div class="quick-navigation-title">
+      <h2>دسترسی سریع به بخش‌های سایت</h2>
+      <p>برای رفتن به هر بخش، عنوان مورد نظر را انتخاب کنید.</p>
+    </div>
+
+    <nav class="quick-navigation-links" aria-label="فهرست بخش‌ها">
+
+      <a href="#introduction">معرفی AfghanCivil</a>
+
+      <a href="#topics">بخش‌های تخصصی انجنیری</a>
+
+      <a href="#project-organization">
+        تکنالوژی و سازماندهی پروژه
+      </a>
+
+      <a href="#tools">ابزارهای محاسباتی انجنیری</a>
+
+      <a href="#projects">پروژه‌ها و تجربه‌های انجنیری</a>
+
+      <a href="#disclaimer">یادداشت تخنیکی</a>
+
+    </nav>
+
+  </div>
+
+</section>
+
+      <div class="container">
+
+        <div class="section-title">
+
+          <h2>بخش‌های تخصصی انجنیری</h2>
+
+          <p>
+            موضوعات مهم انجنیری ساختمانی و زیربنایی
+          </p>
+
+        </div>
+
+        <div class="topics-grid">
+
+          <article class="topic-card">
+
+            <h3>انجنیری ساختمان</h3>
+
+            <p>
+              اصول ساختمان‌سازی، مواد ساختمانی،
+              سیستم‌های ساختمانی و روش‌های اجرایی.
+            </p>
+
+            <a href="topics/construction.html">
+              مطالعه بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="topic-card">
+
+            <h3>اجرا و ساختمان‌کاری</h3>
+
+            <p>
+              مراحل اجرای پروژه، تنظیم کارگاه،
+              روش‌های ساختمانی و کنترول کیفیت.
+            </p>
+
+            <a href="topics/execution.html">
+              مطالعه بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="topic-card">
+
+            <h3>متره و برآورد</h3>
+
+            <p>
+              اندازه‌گیری مقادیر کاری، تهیه BOQ،
+              محاسبه مصالح و برآورد هزینه پروژه.
+            </p>
+
+            <a href="topics/quantity-surveying.html">
+              مطالعه بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="topic-card">
+
+            <h3>نظارت و کنترول کیفیت</h3>
+
+            <p>
+              نظارت تخنیکی، کنترول کیفیت مواد،
+              بررسی کارهای اجرایی و گزارش‌دهی.
+            </p>
+
+            <a href="topics/supervision.html">
+              مطالعه بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="topic-card">
+
+            <h3>انجنیری سازه‌ها</h3>
+
+            <p>
+              ساختمان‌های کانکریتی و فولادی،
+              اعضای سازه‌ای و اصول تحلیل ساختمان.
+            </p>
+
+            <a href="topics/structures.html">
+              مطالعه بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="topic-card">
+
+            <h3>نرم‌افزارهای انجنیری</h3>
+
+            <p>
+              معرفی نرم‌افزارهای محاسباتی،
+              ترسیمی، طراحی و مدیریت پروژه.
+            </p>
+
+            <a href="topics/software.html">
+              مطالعه بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="topic-card">
+
+            <h3>معیارها و مشخصات تخنیکی</h3>
+
+            <p>
+              آشنایی با معیارهای ساختمانی،
+              مشخصات فنی و روش‌های آزمایش مواد.
+            </p>
+
+            <a href="topics/standards.html">
+              مطالعه بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="topic-card">
+
+            <h3>کتابخانه انجنیری</h3>
+
+            <p>
+              معرفی کتاب‌ها، رهنمودها،
+              منابع آموزشی و اسناد انجنیری.
+            </p>
+
+            <a href="topics/library.html">
+              مطالعه بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="topic-card">
+
+            <h3>انجنیری افغانستان</h3>
+
+            <p>
+              تجربه‌های ساختمانی افغانستان،
+              پروژه‌ها، منابع محلی و معلومات تخصصی.
+            </p>
+
+            <a href="topics/afghan-engineering.html">
+              مطالعه بیشتر
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Construction Technology and Project Organization -->
+    <section class="section" id="project-organization">
+
+      <div class="container">
+
+        <div class="section-title">
+
+          <h2>تکنالوژی و سازماندهی پروژه‌های ساختمانی افغانستان</h2>
+
+          <p>
+            مجموعهٔ آموزشی تخصصی برای پلان‌گذاری، سازماندهی،
+            مدیریت و کنترول پروژه‌های ساختمانی.
+          </p>
+
+        </div>
+
+        <div class="feature-card">
+
+          <h3>
+            آموزش علمی و عملی سازماندهی پروژه‌های ساختمانی
+          </h3>
+
+          <p>
+            این مجموعه در ۱۵ درس مستقل تهیه شده و موضوعات
+            اساسی تکنالوژی ساختمان، آماده‌سازی پروژه،
+            تنظیم ساحهٔ کار، سازماندهی کارکنان، محاسبهٔ طاقت
+            کاری، ظرفیت ماشینری، پلان‌گذاری و تقسیم اوقات
+            پروژه را پوشش می‌دهد.
+          </p>
+
+          <p>
+            همچنان روش‌های مسیر بحرانی (CPM)، چارت گانت،
+            مدیریت منابع، محاسبهٔ بهره‌وری و مصارف،
+            کنترول پیشرفت کار، کیفیت، مصئونیت، گزارش‌دهی
+            و تسلیمی پروژه در این مجموعه بررسی می‌شوند.
+          </p>
+
+          <p>
+            مطالب این بخش با توجه به نیازهای انجنیری افغانستان
+            تنظیم شده و از منابع آموزشی، لکچر نوت‌ها،
+            نصاب درسی و مراجع تخنیکی مرتبط استفاده می‌کند.
+          </p>
+
+          <div class="hero-actions">
+
+            <a class="btn btn-primary"
+               href="project-organization/index.html">
+              ورود به مجموعهٔ ۱۵ درس آموزشی
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Engineering Tools -->
+    <section class="section" id="tools">
+
+      <div class="container">
+
+        <div class="section-title">
+
+          <h2>ابزارهای محاسباتی انجنیری</h2>
+
+          <p>
+            مجموعه ابزارهای آموزشی برای محاسبات ابتدایی
+            و برآوردهای انجنیری ساختمانی.
+          </p>
+
+        </div>
+        
+       <div class="hero-actions">
+
+       <a class="btn btn-primary" href="tools.html">
+    مشاهده تمام ۳۴ ابزار محاسباتی
+      </a>
+
+      </div>
+
+        <div class="tools-grid">
+
+          <article class="calculator-card">
+
+            <h3>محاسبه حجم کانکریت</h3>
+
+            <p>
+              محاسبه حجم کانکریت بر اساس طول،
+              عرض و ارتفاع عضو ساختمانی.
+            </p>
+
+            <a href="topics/construction.html">
+              معلومات بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="calculator-card">
+
+            <h3>محاسبه وزن سیخ گول</h3>
+
+            <p>
+              محاسبه وزن تقریبی سیخ گول
+              بر اساس قطر و طول آن.
+            </p>
+
+            <a href="topics/structures.html">
+              معلومات بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="calculator-card">
+
+            <h3>متره و برآورد مقادیر</h3>
+
+            <p>
+              آشنایی با محاسبه مقدار کار،
+              نرخ واحد و هزینه پروژه.
+            </p>
+
+            <a href="topics/quantity-surveying.html">
+              معلومات بیشتر
+            </a>
+
+          </article>
+
+
+          <article class="calculator-card">
+
+            <h3>محاسبات تأسیساتی</h3>
+
+            <p>
+              محاسبات مقدماتی آب‌رسانی،
+              برق، تهویه و سیستم‌های ساختمانی.
+            </p>
+
+            <a href="topics/construction.html">
+              معلومات بیشتر
+            </a>
+
+          </article>
+
+        </div>
+
+        <div class="notice">
+
+          <h3>درباره ابزارهای محاسباتی</h3>
+
+          <p>
+            ابزارهای محاسباتی AfghanCivil برای انجام محاسبات
+آموزشی و برآوردهای ابتدایی انجنیری ساختمانی تهیه
+و آزمایش شده‌اند. نتایج آن‌ها جنبه آموزشی و تخمینی
+دارد و جایگزین طراحی تفصیلی، نقشهٔ مصوب،
+مشخصات تخنیکی پروژه و بررسی انجینر مسئول نیست.
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Projects -->
+    <section class="section">
+
+      <div class="container">
+
+        <div class="section-title">
+
+          <h2>پروژه‌ها و تجربه‌های انجنیری</h2>
+
+          <p>
+            آشنایی با پروژه‌ها، روش‌های اجرا و تجربه‌های
+            تخنیکی در سکتور ساختمانی.
+          </p>
+
+        </div>
+
+        <div class="feature-card">
+
+          <h3>دانش عملی برای پروژه‌های واقعی</h3>
+
+          <p>
+            در این بخش معلومات آموزشی درباره پروژه‌های
+            ساختمانی، زیربنایی، سرک‌سازی، ساختمان‌های
+            عام‌المنفعه و روش‌های اجرایی ارائه خواهد شد.
+          </p>
+
+          <a class="btn btn-primary" href="projects.html">
+            مشاهده بخش پروژه‌ها
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Disclaimer -->
+    <section class="section">
+
+      <div class="container">
+
+        <div class="notice">
+
+          <h2>یادداشت تخنیکی و مسئولیت استفاده</h2>
+
+          <p>
+            معلومات، مثال‌ها و ابزارهای این وب‌سایت
+            برای اهداف آموزشی و معلوماتی تهیه می‌شوند.
+            استفاده از آن‌ها در پروژه‌های واقعی باید
+            با توجه به نقشه‌های مصوب، مشخصات تخنیکی،
+            معیارهای نافذ و شرایط محل انجام شود.
+          </p>
+
+          <p>
+            مسئولیت بررسی و تأیید نهایی محاسبات و
+            طرح‌های ساختمانی بر عهده انجینر مسئول
+            و مراجع تخنیکی مربوط است.
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+
+    <div class="container">
+
+      <div class="footer-content">
+
+        <div>
+
+          <h2>AfghanCivil</h2>
+
+          <p>
+            دانشنامه انجنیری ساختمانی افغانستان
+          </p>
+
+          <p>
+            دانش فنی، تجربه عملی، ساخت‌وساز معیاری
+          </p>
+
+        </div>
+
+        <div class="footer-links">
+
+          <h3>پیوندهای مهم</h3>
+
+          <a href="about.html">درباره ما</a>
+          <a href="projects.html">پروژه‌ها</a>
+          <a href="contact.html">ارتباط با ما</a>
+          <a href="engineering-library.html">کتابخانه انجنیری</a>
+          <a href="project-organization/index.html">
+            تکنالوژی و سازماندهی پروژه
+          </a>
+
+        </div>
+
+        <div class="footer-links">
+
+          <h3>زبان</h3>
+
+          <a href="index.html">دری</a>
+          <a href="en/index.html" lang="en">English</a>
+          <a href="ar/index.html">العربية</a>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p>
+          © <span id="current-year">2026</span>
+          AfghanCivil. تمام حقوق محفوظ است.
+        </p>
+
+        <p>
+          مرجع آموزشی انجنیری ساختمانی افغانستان
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>

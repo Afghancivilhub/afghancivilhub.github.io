@@ -1,0 +1,606 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبه حجم آب باران قابل جمع‌آوری، ظرفیت ذخیره‌گاه و اجزای سیستم جمع‌آوری آب باران.">
+  <title>محاسبه جمع‌آوری آب باران | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 22px 0;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #eef5fa;
+      border-right: 4px solid #078DAD;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 1.08rem;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-table tr:nth-child(even) {
+      background: #f4f7f9;
+    }
+
+    .guide-note {
+      background: #fff7e6;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      border-radius: 8px;
+      margin: 15px 0;
+    }
+
+    .guide-diagram {
+      background: #f6f9fb;
+      border: 1px solid #dce5eb;
+      border-radius: 10px;
+      padding: 15px;
+      margin: 18px 0;
+      overflow-x: auto;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      min-width: 300px;
+      height: auto;
+      display: block;
+    }
+
+    .guide-back {
+      display: inline-block;
+      margin: 15px 0;
+      padding: 10px 18px;
+      background: #102D50;
+      color: white;
+      text-decoration: none;
+      border-radius: 7px;
+    }
+
+    .guide-calculator {
+      background: #f3f7fa;
+      padding: 18px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    .guide-calculator label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    .guide-calculator input {
+      width: 100%;
+      max-width: 420px;
+      padding: 10px;
+      border: 1px solid #bdcbd6;
+      border-radius: 6px;
+      font-size: 1rem;
+      margin-top: 5px;
+    }
+
+    .guide-calculator button {
+      margin-top: 15px;
+      padding: 11px 22px;
+      background: #078DAD;
+      color: white;
+      border: 0;
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .guide-result {
+      background: #e5f4ed;
+      border: 1px solid #a9d7bf;
+      padding: 13px;
+      margin-top: 15px;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+
+    @media (max-width: 650px) {
+      .guide-container {
+        padding: 10px;
+      }
+
+      .guide-section {
+        padding: 14px;
+      }
+
+      .guide-table {
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="guide-container">
+
+    <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+
+    <header class="guide-section">
+      <h1>۳۲. محاسبه و طراحی ابتدایی سیستم جمع‌آوری آب باران</h1>
+
+      <p>
+        جمع‌آوری آب باران یکی از روش‌های استفادهٔ مؤثر از منابع طبیعی آب است.
+        در این سیستم، آب باران از سطح بام یا سطح مناسب دیگری جمع‌آوری شده،
+        پس از عبور از مسیرهای انتقال و تصفیهٔ ابتدایی، در یک ذخیره‌گاه نگهداری
+        می‌شود تا برای مصارف مناسب مورد استفاده قرار گیرد.
+      </p>
+
+      <p>
+        این محاسبه برای برآورد مقدار آب قابل جمع‌آوری، بررسی ظرفیت ذخیره‌گاه
+        و ارزیابی ابتدایی کفایت آب ذخیره‌شده استفاده می‌شود.
+      </p>
+    </header>
+
+    <section class="guide-section">
+      <h2>۱. اجزای اصلی سیستم جمع‌آوری آب باران</h2>
+
+      <p>
+        یک سیستم معمول جمع‌آوری آب باران از بخش‌های زیر تشکیل می‌شود:
+      </p>
+
+      <ul>
+        <li>سطح جمع‌آوری آب، مانند بام ساختمان؛</li>
+        <li>ناودان‌ها و پایپ‌های انتقال آب؛</li>
+        <li>شبکه یا توری جلوگیری از ورود برگ و مواد درشت؛</li>
+        <li>وسیلهٔ جداکنندهٔ آب ابتدایی بارندگی؛</li>
+        <li>فلتر مناسب برای کاهش مواد معلق؛</li>
+        <li>ذخیره‌گاه آب؛</li>
+        <li>سیستم سرریز و خروج آب اضافی.</li>
+      </ul>
+
+      <div class="guide-diagram">
+        <svg viewBox="0 0 900 330" role="img" aria-label="شکل تشریحی مسیر جمع‌آوری آب باران از بام تا ذخیره‌گاه">
+          <defs>
+            <marker id="rainArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L9,3 z" fill="#078DAD"/>
+            </marker>
+          </defs>
+
+          <rect x="55" y="105" width="210" height="125" rx="5" fill="#dce8ef" stroke="#102D50" stroke-width="3"/>
+          <path d="M35 110 L160 35 L285 110" fill="#d5a33b" stroke="#102D50" stroke-width="4"/>
+          <path d="M45 115 L275 115" stroke="#102D50" stroke-width="5"/>
+          <text x="160" y="180" text-anchor="middle" font-size="20" fill="#102D50">ساختمان</text>
+          <text x="160" y="85" text-anchor="middle" font-size="17" fill="#102D50">سطح بام</text>
+
+          <path d="M285 112 L310 112 L310 245 L365 245" fill="none" stroke="#078DAD" stroke-width="7"/>
+          <path d="M310 245 L365 245" fill="none" stroke="#078DAD" stroke-width="5" marker-end="url(#rainArrow)"/>
+
+          <rect x="370" y="195" width="130" height="95" rx="8" fill="#e7f1f5" stroke="#102D50" stroke-width="3"/>
+          <text x="435" y="230" text-anchor="middle" font-size="17" fill="#102D50">جداکننده</text>
+          <text x="435" y="255" text-anchor="middle" font-size="17" fill="#102D50">آب ابتدایی</text>
+
+          <path d="M500 245 L555 245" stroke="#078DAD" stroke-width="6" marker-end="url(#rainArrow)"/>
+
+          <rect x="560" y="195" width="110" height="95" rx="8" fill="#d8edf3" stroke="#102D50" stroke-width="3"/>
+          <text x="615" y="250" text-anchor="middle" font-size="18" fill="#102D50">فلتر</text>
+
+          <path d="M670 245 L720 245" stroke="#078DAD" stroke-width="6" marker-end="url(#rainArrow)"/>
+
+          <rect x="725" y="165" width="145" height="125" rx="12" fill="#c9e8f2" stroke="#102D50" stroke-width="3"/>
+          <path d="M728 225 Q795 210 867 225" fill="none" stroke="#078DAD" stroke-width="4"/>
+          <text x="797" y="190" text-anchor="middle" font-size="17" fill="#102D50">ذخیره‌گاه</text>
+          <text x="797" y="260" text-anchor="middle" font-size="17" fill="#102D50">آب باران</text>
+
+          <g stroke="#078DAD" stroke-width="3" stroke-linecap="round">
+            <path d="M105 10 L95 30"/>
+            <path d="M145 5 L135 25"/>
+            <path d="M185 10 L175 30"/>
+            <path d="M225 5 L215 25"/>
+          </g>
+          <text x="165" y="15" text-anchor="middle" font-size="15" fill="#078DAD">بارندگی</text>
+        </svg>
+      </div>
+
+      <p>
+        شکل بالا مسیر عمومی انتقال آب را نشان می‌دهد. جزئیات واقعی سیستم باید
+        مطابق شکل بام، مقدار بارندگی، کیفیت آب، ظرفیت ذخیره‌گاه و شرایط محل
+        تنظیم شود.
+      </p>
+    </section>
+
+    <section class="guide-section">
+      <h2>۲. فرمول محاسبهٔ مقدار آب قابل جمع‌آوری</h2>
+
+      <p>
+        مقدار آب قابل جمع‌آوری به سه عامل اصلی وابسته است:
+      </p>
+
+      <ol>
+        <li>مقدار بارندگی؛</li>
+        <li>مساحت افقی سطح جمع‌آوری؛</li>
+        <li>ضریب رواناب سطح.</li>
+      </ol>
+
+      <div class="formula">
+        V = (P / 1000) × A × C
+      </div>
+
+      <p>در این فرمول:</p>
+
+      <table class="guide-table">
+        <tr>
+          <th>علامت</th>
+          <th>معنی</th>
+          <th>واحد</th>
+        </tr>
+        <tr>
+          <td>P</td>
+          <td>مقدار بارندگی</td>
+          <td>میلی‌متر</td>
+        </tr>
+        <tr>
+          <td>A</td>
+          <td>مساحت سطح جمع‌آوری</td>
+          <td>متر مربع</td>
+        </tr>
+        <tr>
+          <td>C</td>
+          <td>ضریب رواناب</td>
+          <td>بدون واحد</td>
+        </tr>
+        <tr>
+          <td>V</td>
+          <td>حجم آب قابل جمع‌آوری</td>
+          <td>متر مکعب</td>
+        </tr>
+      </table>
+
+      <div class="guide-note">
+        <strong>نکتهٔ مهم:</strong>
+        در محاسبهٔ آب باران از بام، معمولاً مساحت افقی یا تصویر افقی بام
+        در نظر گرفته می‌شود، نه مساحت واقعی سطح شیب‌دار بام.
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۳. ضریب رواناب چیست؟</h2>
+
+      <p>
+        تمام آب باریده‌شده روی سطح جمع‌آوری به ذخیره‌گاه نمی‌رسد.
+        بخشی از آب ممکن است جذب سطح شود، تبخیر گردد یا در مسیر انتقال
+        ضایع شود. ضریب رواناب برای درنظرگرفتن این تفاوت استفاده می‌شود.
+      </p>
+
+      <table class="guide-table">
+        <tr>
+          <th>نوع سطح</th>
+          <th>توضیح</th>
+        </tr>
+        <tr>
+          <td>بام فلزی</td>
+          <td>معمولاً رواناب نسبتاً زیاد دارد.</td>
+        </tr>
+        <tr>
+          <td>بام کانکریتی</td>
+          <td>مقدار رواناب به نفوذپذیری، وضعیت سطح و شیب وابسته است.</td>
+        </tr>
+        <tr>
+          <td>سطح خاکی</td>
+          <td>مقدار نفوذ آب می‌تواند زیاد باشد.</td>
+        </tr>
+        <tr>
+          <td>سطح فرش‌شده</td>
+          <td>نوع فرش و درزها بر مقدار رواناب تأثیر دارد.</td>
+        </tr>
+      </table>
+
+      <p>
+        برای محاسبهٔ ابتدایی می‌توان از یک ضریب فرضی استفاده کرد؛ اما
+        ضریب نهایی باید با توجه به جنس سطح، وضعیت آن و مشخصات پروژه انتخاب شود.
+        ارقام این جدول جایگزین ضریب تأییدشدهٔ پروژه نیستند.
+      </p>
+    </section>
+
+    <section class="guide-section">
+      <h2>۴. مثال عملی محاسبهٔ آب باران</h2>
+
+      <p>فرض کنید مشخصات یک ساختمان چنین باشد:</p>
+
+      <ul>
+        <li>مساحت افقی بام: ۱۰۰ متر مربع؛</li>
+        <li>مقدار بارندگی سالانه: ۶۰۰ میلی‌متر؛</li>
+        <li>ضریب رواناب فرضی: ۰٫۸.</li>
+      </ul>
+
+      <p>ابتدا فرمول را می‌نویسیم:</p>
+
+      <div class="formula">
+        V = (P / 1000) × A × C
+      </div>
+
+      <p>اکنون ارقام را جای‌گذاری می‌کنیم:</p>
+
+      <div class="formula">
+        V = (600 / 1000) × 100 × 0.8
+      </div>
+
+      <div class="formula">
+        V = 48 m³
+      </div>
+
+      <p>
+        بنابراین حجم نظری آب قابل جمع‌آوری در یک سال برابر با ۴۸ متر مکعب
+        یا ۴۸٬۰۰۰ لیتر است.
+      </p>
+
+      <div class="guide-note">
+        این مقدار برآورد سالانه است و به معنی ذخیره‌شدن تمام ۴۸٬۰۰۰ لیتر
+        در یک ذخیره‌گاه نیست. ظرفیت ذخیره‌گاه، زمان بارندگی، مصرف آب،
+        سرریز، آب ابتدایی بارندگی و ضایعات باید جداگانه بررسی شوند.
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۵. محاسبهٔ آب ابتدایی بارندگی</h2>
+
+      <p>
+        در شروع بارندگی ممکن است گرد و خاک، برگ، فضولات پرندگان و مواد دیگر
+        از بام شسته شوند. به همین دلیل در برخی سیستم‌ها از وسیلهٔ جداکنندهٔ
+        آب ابتدایی بارندگی استفاده می‌شود.
+      </p>
+
+      <p>
+        برای یک برآورد ابتدایی، اگر مقدار آب جداشده بر اساس عمق فرضی بارندگی
+        تعیین شود، می‌توان از فرمول زیر استفاده کرد:
+      </p>
+
+      <div class="formula">
+        Vfirst = (D / 1000) × A
+      </div>
+
+      <p>
+        در این فرمول، D عمق فرضی آب جداشده بر حسب میلی‌متر و A مساحت بام
+        بر حسب متر مربع است.
+      </p>
+
+      <p>
+        مثال: اگر مساحت بام ۱۰۰ متر مربع و عمق فرضی جداشدن آب ابتدایی
+        ۱ میلی‌متر باشد:
+      </p>
+
+      <div class="formula">
+        Vfirst = (1 / 1000) × 100 = 0.1 m³ = 100 L
+      </div>
+
+      <div class="guide-note">
+        عمق ۱ میلی‌متر در این مثال فقط یک فرض آموزشی است؛ مقدار واقعی باید
+        بر اساس آلودگی بام، روش تصفیه، راهنمای صحی و مشخصات سیستم تعیین شود.
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۶. محاسبهٔ ظرفیت ذخیره‌گاه آب</h2>
+
+      <p>
+        ظرفیت ذخیره‌گاه باید با توجه به مصرف روزانه و تعداد روزهایی که
+        می‌خواهیم آب ذخیره‌شده نیاز مصرف‌کننده را تأمین کند، تعیین شود.
+      </p>
+
+      <div class="formula">
+        Vtank = Qdaily × N
+      </div>
+
+      <p>در این فرمول:</p>
+
+      <ul>
+        <li>Vtank: حجم مورد نیاز ذخیره‌گاه؛</li>
+        <li>Qdaily: مصرف روزانهٔ آب؛</li>
+        <li>N: تعداد روزهای ذخیرهٔ مورد نظر.</li>
+      </ul>
+
+      <p>
+        مثال: اگر مصرف روزانه ۵۰۰ لیتر و مدت ذخیره ۱۰ روز باشد:
+      </p>
+
+      <div class="formula">
+        Vtank = 500 × 10 = 5000 L
+      </div>
+
+      <p>
+        در این حالت، حجم ابتدایی مورد نیاز ۵۰۰۰ لیتر یا ۵ متر مکعب است.
+        در طراحی نهایی باید فضای خالی بالای ذخیره‌گاه، حجم غیرقابل استفاده،
+        سرریز و شرایط بهره‌برداری نیز در نظر گرفته شود.
+      </p>
+    </section>
+
+    <section class="guide-section">
+      <h2>۷. محاسبهٔ مدت کفایت آب ذخیره‌شده</h2>
+
+      <p>
+        اگر مقدار آب قابل استفاده در ذخیره‌گاه و مصرف روزانه معلوم باشد،
+        تعداد روزهای کفایت آب از رابطهٔ زیر به دست می‌آید:
+      </p>
+
+      <div class="formula">
+        N = Vusable / Qdaily
+      </div>
+
+      <p>
+        مثال: اگر ۳۰۰۰ لیتر آب قابل استفاده داشته باشیم و مصرف روزانه
+        ۴۰۰ لیتر باشد:
+      </p>
+
+      <div class="formula">
+        N = 3000 / 400 = 7.5 days
+      </div>
+
+      <p>
+        این ذخیره، با فرض ثابت‌بودن مصرف و نرسیدن آب تازه به ذخیره‌گاه،
+        برای ۷٫۵ روز کفایت می‌کند.
+      </p>
+    </section>
+
+    <section class="guide-section">
+      <h2>۸. ماشین‌حساب ابتدایی جمع‌آوری آب باران</h2>
+
+      <p>
+        ارقام مورد نظر را وارد کنید تا حجم نظری آب قابل جمع‌آوری محاسبه شود.
+      </p>
+
+      <div class="guide-calculator">
+
+        <label for="rain-guide-area">مساحت افقی بام (متر مربع)</label>
+        <input type="number" id="rain-guide-area" min="0" step="any" value="100">
+
+        <label for="rain-guide-depth">مقدار بارندگی (میلی‌متر)</label>
+        <input type="number" id="rain-guide-depth" min="0" step="any" value="600">
+
+        <label for="rain-guide-coefficient">ضریب رواناب (بین صفر و یک)</label>
+        <input type="number" id="rain-guide-coefficient" min="0" max="1" step="any" value="0.8">
+
+        <button type="button" onclick="calculateRainGuide()">محاسبهٔ حجم آب</button>
+
+        <div id="rain-guide-result" class="guide-result">
+          نتیجهٔ محاسبه در این بخش نمایش داده می‌شود.
+        </div>
+
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۹. نکات مهم در اجرای سیستم</h2>
+
+      <ul>
+        <li>مساحت واقعی سطح جمع‌آوری و جهت شیب بام باید بررسی شود.</li>
+        <li>ناودان‌ها و پایپ‌ها باید ظرفیت انتقال آب باران را داشته باشند.</li>
+        <li>برای جلوگیری از ورود برگ و مواد درشت، توری مناسب نصب شود.</li>
+        <li>آب ابتدایی بارندگی در صورت نیاز از ذخیره‌گاه جدا گردد.</li>
+        <li>ذخیره‌گاه باید در برابر ورود حشرات، گرد و خاک و آلودگی محافظت شود.</li>
+        <li>برای جلوگیری از تجمع فشار و آب اضافی، مسیر سرریز مناسب در نظر گرفته شود.</li>
+        <li>ذخیره‌گاه باید از نظر مقاومت، تهداب و وضعیت زمین بررسی شود.</li>
+        <li>برای جلوگیری از خطر سقوط، سرپوش و دسترسی ذخیره‌گاه ایمن ساخته شود.</li>
+      </ul>
+
+      <div class="guide-note">
+        <strong>هشدار صحی:</strong>
+        آب باران جمع‌آوری‌شده را بدون تصفیهٔ مناسب و آزمایش کیفیت آب
+        برای نوشیدن یا پخت‌وپز استفاده نکنید. مناسب‌بودن آب برای هر مصرف
+        باید مطابق معیارهای صحی مربوط بررسی شود.
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>۱۰. معیارها و مراجع تخنیکی</h2>
+
+      <ul>
+        <li>
+          رهنمودهای سازمان جهانی صحت (WHO) در مورد کیفیت آب آشامیدنی؛
+        </li>
+        <li>
+          رهنمودهای تخنیکی جمع‌آوری و ذخیرهٔ آب باران؛
+        </li>
+        <li>
+          مقررات محلی ساختمان‌سازی و تأسیسات آب‌رسانی و فاضلاب؛
+        </li>
+        <li>
+          مشخصات تخنیکی پروژه و دستورالعمل‌های مهندس مسئول.
+        </li>
+      </ul>
+
+      <p>
+        در هر پروژه باید نسخهٔ معتبر معیارها و مقررات قابل تطبیق در محل
+        بررسی شود. این صفحه یک رهنمود آموزشی است و جایگزین طرح تخنیکی
+        تأییدشده نمی‌باشد.
+      </p>
+    </section>
+
+    <section class="guide-section">
+      <h2>۱۱. محدودیت‌های محاسبه</h2>
+
+      <ul>
+        <li>محاسبهٔ حجم بارندگی به‌تنهایی ظرفیت نهایی ذخیره‌گاه را تعیین نمی‌کند.</li>
+        <li>توزیع زمانی بارندگی و فاصلهٔ میان بارندگی‌ها باید بررسی شود.</li>
+        <li>ضریب رواناب در این محاسبه یک مقدار فرضی یا انتخابی است.</li>
+        <li>ضایعات انتقال، تبخیر و آب جداشدهٔ ابتدایی می‌تواند مقدار قابل استفاده را کاهش دهد.</li>
+        <li>کیفیت آب و نیاز به تصفیه باید جداگانه بررسی شود.</li>
+        <li>طراحی سازه‌ای ذخیره‌گاه و سیستم انتقال باید توسط شخص مسلکی بررسی گردد.</li>
+      </ul>
+    </section>
+
+    <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+
+  </main>
+
+  <script>
+    function calculateRainGuide() {
+      const area = Number(document.getElementById("rain-guide-area").value);
+      const rainfall = Number(document.getElementById("rain-guide-depth").value);
+      const coefficient = Number(document.getElementById("rain-guide-coefficient").value);
+      const result = document.getElementById("rain-guide-result");
+
+      if (
+        !Number.isFinite(area) ||
+        !Number.isFinite(rainfall) ||
+        !Number.isFinite(coefficient) ||
+        area <= 0 ||
+        rainfall < 0 ||
+        coefficient < 0 ||
+        coefficient > 1
+      ) {
+        result.textContent =
+          "لطفاً مساحت مثبت، مقدار بارندگی غیرمنفی و ضریب رواناب بین صفر و یک وارد کنید.";
+        return;
+      }
+
+      const volumeM3 = (rainfall / 1000) * area * coefficient;
+      const volumeLitres = volumeM3 * 1000;
+
+      result.innerHTML =
+        "حجم نظری آب قابل جمع‌آوری: " +
+        volumeM3.toFixed(3) + " متر مکعب" +
+        "<br>معادل: " +
+        volumeLitres.toLocaleString("en-US", { maximumFractionDigits: 1 }) +
+        " لیتر";
+    }
+  </script>
+
+</body>
+</html>

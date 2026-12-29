@@ -1,0 +1,521 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>آموزش محاسبه وزن سیخ گول | AfghanCivil</title>
+
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #dce3ea;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      border-bottom: 2px solid #078DAD;
+      padding-bottom: 8px;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      padding: 15px;
+      margin: 15px 0;
+      font-size: 1.2rem;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3ea;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #eaf1f6;
+      color: #102D50;
+    }
+
+    .guide-image {
+      display: block;
+      width: 100%;
+      max-width: 650px;
+      height: auto;
+      margin: 20px auto;
+      border: 1px solid #dce3ea;
+      border-radius: 8px;
+    }
+
+    .guide-diagram {
+      max-width: 650px;
+      margin: 20px auto;
+      text-align: center;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      height: auto;
+      background: #f7fafc;
+      border: 1px solid #dce3ea;
+      border-radius: 8px;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 12px;
+      margin: 15px 0;
+    }
+
+    .guide-back {
+      display: inline-block;
+      margin: 10px 0;
+      color: #078DAD;
+      font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 10px;
+      }
+
+      .guide-section {
+        padding: 13px;
+      }
+
+      .formula {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">
+    ← بازگشت به ابزارهای محاسباتی
+  </a>
+
+  <header>
+    <h1>آموزش محاسبهٔ وزن سیخ گول</h1>
+
+    <p>
+      تشریح فورمول، قطرهای معمول، جدول وزن نظری،
+      مثال عملی و نکات تخنیکی محاسبهٔ سیخ گول.
+    </p>
+  </header>
+
+  <!-- بخش اول: معرفی -->
+
+  <section class="guide-section">
+    <h2>۱. معرفی و کاربرد محاسبه</h2>
+
+    <p>
+      سیخ گول یکی از مواد اساسی در ساختمان‌های کانکریتی مسلح است.
+      محاسبهٔ وزن سیخ گول برای برآورد مقدار فولاد، تهیهٔ مواد،
+      ترتیب صورت‌حساب مقادیر و کنترول مصرف در پروژه‌های ساختمانی
+      استفاده می‌شود.
+    </p>
+
+    <p>
+      وزن سیخ گول به قطر، طول و چگالی فولاد وابسته است.
+      در محاسبات معمول انجنیری، از وزن نظری سیخ گول با چگالی
+      تقریبی ۷۸۵۰ کیلوگرام در متر مکعب استفاده می‌شود.
+    </p>
+  </section>
+
+  <!-- تصویر واقعی سیخ گول -->
+
+  <section class="guide-section">
+    <h2>۲. نمونهٔ سیخ گول ساختمانی</h2>
+
+    <p>
+      سیخ گول در قطرهای مختلف تولید می‌شود و مطابق نقشه‌های
+      ساختمانی در تهداب‌ها، ستون‌ها، بیم‌ها و تخته‌های کانکریتی
+      مورد استفاده قرار می‌گیرد.
+    </p>
+
+    <img
+      src="../assets/steel-bars-photo.png"
+      alt="دسته‌های سیخ گول مورد استفاده در ساختمان‌سازی"
+      class="guide-image">
+
+    <p>
+      قطر و مشخصات سیخ گول باید مطابق نقشه‌های تأییدشده
+      و مشخصات تخنیکی پروژه انتخاب شود.
+    </p>
+  </section>
+
+  <!-- شکل تشریحی قطر و طول -->
+
+  <section class="guide-section">
+    <h2>۳. شکل تشریحی قطر و طول سیخ گول</h2>
+
+    <p>
+      برای محاسبهٔ وزن، دو اندازهٔ اصلی مورد نیاز است:
+      قطر سیخ به میلی‌متر و طول مجموعی سیخ به متر.
+    </p>
+
+    <div class="guide-diagram">
+
+      <svg viewBox="0 0 650 240" role="img"
+           aria-label="شکل تشریحی قطر و طول سیخ گول">
+
+        <defs>
+          <linearGradient id="barColor" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#b8c4cc"/>
+            <stop offset="50%" stop-color="#667783"/>
+            <stop offset="100%" stop-color="#354956"/>
+          </linearGradient>
+        </defs>
+
+        <rect x="105" y="80" width="450" height="48"
+              rx="22" fill="url(#barColor)"
+              stroke="#263d4b" stroke-width="2"/>
+
+        <g stroke="#dce4e9" stroke-width="5">
+          <path d="M145 82 L165 126"/>
+          <path d="M195 82 L215 126"/>
+          <path d="M245 82 L265 126"/>
+          <path d="M295 82 L315 126"/>
+          <path d="M345 82 L365 126"/>
+          <path d="M395 82 L415 126"/>
+          <path d="M445 82 L465 126"/>
+          <path d="M495 82 L515 126"/>
+        </g>
+
+        <line x1="105" y1="160" x2="555" y2="160"
+              stroke="#078DAD" stroke-width="2"/>
+
+        <path d="M105 160 l12 -7 v14 z" fill="#078DAD"/>
+        <path d="M555 160 l-12 -7 v14 z" fill="#078DAD"/>
+
+        <text x="330" y="190" text-anchor="middle"
+              font-size="21" fill="#102D50">طول سیخ (L)</text>
+
+        <circle cx="65" cy="105" r="27"
+                fill="url(#barColor)"
+                stroke="#263d4b" stroke-width="2"/>
+
+        <line x1="38" y1="105" x2="92" y2="105"
+              stroke="#078DAD" stroke-width="2"/>
+
+        <text x="65" y="48" text-anchor="middle"
+              font-size="20" fill="#102D50">قطر (d)</text>
+
+      </svg>
+
+    </div>
+
+    <p>
+      قطر سیخ گول معمولاً با میلی‌متر مشخص می‌شود؛
+      مانند ۸، ۱۰، ۱۲، ۱۴، ۱۶ و ۲۰ میلی‌متر.
+    </p>
+  </section>
+
+  <!-- فورمول -->
+
+  <section class="guide-section">
+    <h2>۴. فورمول محاسبهٔ وزن سیخ گول</h2>
+
+    <p>
+      فورمول معمول برای محاسبهٔ وزن نظری یک متر سیخ گول چنین است:
+    </p>
+
+    <div class="formula">
+      w = d² / 162
+    </div>
+
+    <p>
+      برای محاسبهٔ وزن مجموعی سیخ‌ها، فورمول زیر استفاده می‌شود:
+    </p>
+
+    <div class="formula">
+      W = (d² / 162) × L × N
+    </div>
+
+    <table class="guide-table">
+
+      <thead>
+        <tr>
+          <th>علامت</th>
+          <th>مفهوم</th>
+          <th>واحد</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>d</td>
+          <td>قطر سیخ گول</td>
+          <td>میلی‌متر</td>
+        </tr>
+
+        <tr>
+          <td>L</td>
+          <td>طول هر سیخ</td>
+          <td>متر</td>
+        </tr>
+
+        <tr>
+          <td>N</td>
+          <td>تعداد سیخ‌ها</td>
+          <td>عدد</td>
+        </tr>
+
+        <tr>
+          <td>w</td>
+          <td>وزن یک متر سیخ</td>
+          <td>کیلوگرام</td>
+        </tr>
+
+        <tr>
+          <td>W</td>
+          <td>وزن مجموعی سیخ‌ها</td>
+          <td>کیلوگرام</td>
+        </tr>
+      </tbody>
+
+    </table>
+
+    <div class="guide-note">
+      <strong>نکتهٔ مهم:</strong>
+      عدد ۱۶۲ در مخرج فورمول، بر اساس قطر به میلی‌متر
+      و چگالی تقریبی فولاد به دست آمده است.
+      بنابراین در این فورمول نباید دوباره در چگالی فولاد
+      ضرب شود.
+    </div>
+  </section>
+
+  <!-- جدول وزن -->
+
+  <section class="guide-section">
+    <h2>۵. جدول وزن نظری سیخ گول</h2>
+
+    <p>
+      جدول زیر وزن تقریبی یک متر سیخ گول را برای قطرهای
+      مختلف نشان می‌دهد.
+    </p>
+
+    <table class="guide-table">
+
+      <thead>
+        <tr>
+          <th>قطر سیخ (میلی‌متر)</th>
+          <th>وزن یک متر (کیلوگرام)</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr><td>۶</td><td>۰٫۲۲۲</td></tr>
+        <tr><td>۸</td><td>۰٫۳۹۵</td></tr>
+        <tr><td>۱۰</td><td>۰٫۶۱۷</td></tr>
+        <tr><td>۱۲</td><td>۰٫۸۸۹</td></tr>
+        <tr><td>۱۴</td><td>۱٫۲۱۰</td></tr>
+        <tr><td>۱۶</td><td>۱٫۵۸۰</td></tr>
+        <tr><td>۱۸</td><td>۲٫۰۰۰</td></tr>
+        <tr><td>۲۰</td><td>۲٫۴۶۹</td></tr>
+        <tr><td>۲۲</td><td>۲٫۹۸۸</td></tr>
+        <tr><td>۲۵</td><td>۳٫۸۵۸</td></tr>
+        <tr><td>۲۸</td><td>۴٫۸۴۹</td></tr>
+        <tr><td>۳۲</td><td>۶٫۳۲۱</td></tr>
+      </tbody>
+
+    </table>
+
+    <p>
+      ارقام جدول از فورمول وزن نظری محاسبه شده‌اند و ممکن است
+      وزن واقعی محصول تولیدشده مطابق معیار تولید و تلورانس
+      مجاز تفاوت داشته باشد.
+    </p>
+  </section>
+
+  <!-- مثال عملی -->
+
+  <section class="guide-section">
+    <h2>۶. مثال عملی محاسبه</h2>
+
+    <p>
+      فرض کنید در یک عضو ساختمانی، ۱۰ سیخ گول با قطر ۱۲ میلی‌متر
+      و طول هر سیخ ۲۰ متر استفاده می‌شود.
+    </p>
+
+    <p>ابتدا وزن یک متر سیخ را محاسبه می‌کنیم:</p>
+
+    <div class="formula">
+      w = 12² / 162 = 0.8889 kg/m
+    </div>
+
+    <p>سپس وزن یک سیخ ۲۰ متری:</p>
+
+    <div class="formula">
+      W₁ = 0.8889 × 20 = 17.78 kg
+    </div>
+
+    <p>در مرحلهٔ آخر، وزن ۱۰ سیخ:</p>
+
+    <div class="formula">
+      W = 17.78 × 10 = 177.78 kg
+    </div>
+
+    <div class="guide-note">
+      <strong>نتیجه:</strong>
+      وزن نظری ۱۰ سیخ گول با قطر ۱۲ میلی‌متر و طول ۲۰ متر،
+      تقریباً ۱۷۷٫۷۸ کیلوگرام است.
+    </div>
+  </section>
+
+  <!-- جدول برش و خم -->
+
+  <section class="guide-section">
+    <h2>۷. ارتباط محاسبه با جدول برش و خم سیخ</h2>
+
+    <p>
+      در پروژه‌های ساختمانی، طول سیخ گول باید مطابق نقشه‌های
+      ساختمانی و جدول برش و خم سیخ تعیین شود.
+    </p>
+
+    <div class="guide-diagram">
+
+      <svg viewBox="0 0 650 220" role="img"
+           aria-label="شکل نمونه سیخ گول مستقیم و خم‌دار">
+
+        <g fill="none" stroke="#526875" stroke-width="13"
+           stroke-linecap="round" stroke-linejoin="round">
+
+          <path d="M70 65 H300"/>
+
+          <path d="M370 65 H520 V155"/>
+
+        </g>
+
+        <g fill="#102D50" font-size="19">
+
+          <text x="185" y="112" text-anchor="middle">
+            سیخ مستقیم
+          </text>
+
+          <text x="455" y="195" text-anchor="middle">
+            سیخ خم‌دار
+          </text>
+
+        </g>
+
+        <g stroke="#078DAD" stroke-width="2" fill="none">
+
+          <path d="M70 140 H300"/>
+          <path d="M70 134 V146 M300 134 V146"/>
+          <path d="M370 180 H520"/>
+
+        </g>
+
+      </svg>
+
+    </div>
+
+    <p>
+      در سیخ‌های خم‌دار، قلاب‌دار و دارای خم‌های مختلف،
+      طول برش باید مطابق جزئیات نقشه و روش محاسبهٔ طول گسترش‌یافته
+      تعیین شود. سپس همان طول در فورمول وزن استفاده می‌شود.
+    </p>
+
+    <ul>
+      <li>طول مستقیم سیخ باید درست اندازه‌گیری شود.</li>
+      <li>طول خم‌ها و قلاب‌ها باید مطابق جزئیات نقشه محاسبه گردد.</li>
+      <li>طول وصله‌ها و طول مهاری در صورت نیاز در نظر گرفته شود.</li>
+      <li>از دوباره‌شماری طول خم و وصله جلوگیری شود.</li>
+    </ul>
+  </section>
+
+  <!-- نکات اجرایی -->
+
+  <section class="guide-section">
+    <h2>۸. نکات مهم تخنیکی و اجرایی</h2>
+
+    <ul>
+      <li>قطر سیخ را مطابق نقشهٔ تأییدشده انتخاب کنید.</li>
+      <li>واحد قطر در فورمول باید میلی‌متر باشد.</li>
+      <li>واحد طول در فورمول باید متر باشد.</li>
+      <li>برای محاسبهٔ وزن مجموعی، تعداد سیخ‌ها را نیز وارد کنید.</li>
+      <li>وزن نظری را با اسناد وزن واقعی محصول مقایسه نمایید.</li>
+      <li>در محاسبهٔ مقدار خرید، ضایعات برش را جداگانه در نظر بگیرید.</li>
+      <li>در جدول برش و خم، طول هر قطعه را مطابق نقشه محاسبه کنید.</li>
+    </ul>
+  </section>
+
+  <!-- معیارها -->
+
+  <section class="guide-section">
+    <h2>۹. معیارها و مراجع تخنیکی</h2>
+
+    <p>
+      برای تعیین قطر، خواص میخانیکی، وزن اسمی و تلورانس تولید
+      سیخ گول باید معیار مشخص‌شده در اسناد پروژه بررسی شود.
+    </p>
+
+    <ul>
+      <li>نقشه‌های ساختمانی و مشخصات تخنیکی پروژه.</li>
+      <li>معیارهای ملی ساختمانی افغانستان، در صورت ارجاع در پروژه.</li>
+      <li>معیارهای ASTM مربوط به سیخ فولادی تقویتی، در صورت تعیین در قرارداد.</li>
+      <li>مقررات و رهنمودهای ACI در بخش کانکریت مسلح، مطابق اسناد پروژه.</li>
+    </ul>
+
+    <div class="guide-note">
+      معیارهای مختلف ممکن است در قطر اسمی، وزن اسمی و تلورانس
+      تفاوت داشته باشند. معیار مورد استفاده باید از اسناد قرارداد
+      و مشخصات تأییدشدهٔ پروژه مشخص شود.
+    </div>
+  </section>
+
+  <!-- محدودیت ها -->
+
+  <section class="guide-section">
+    <h2>۱۰. محدودیت محاسبه</h2>
+
+    <p>
+      فورمول وزن نظری برای برآورد ابتدایی مقدار سیخ گول مناسب است.
+      این فورمول به‌تنهایی کیفیت فولاد، مقاومت کششی، مقاومت تسلیم،
+      قابلیت جوش‌کاری یا مطابقت محصول با معیار را تعیین نمی‌کند.
+    </p>
+
+    <p>
+      برای محاسبهٔ نهایی مقدار فولاد پروژه باید نقشه‌های سازه‌ای،
+      جدول برش و خم سیخ و اسناد تخنیکی بررسی شوند.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    ← بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+</body>
+</html>

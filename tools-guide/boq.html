@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آموزش برآورد احجام و بل احجام | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #dce3eb;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      border-bottom: 2px solid #078DAD;
+      padding-bottom: 8px;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #eef5f9;
+      border-right: 4px solid #078DAD;
+      padding: 14px;
+      margin: 15px 0;
+      font-size: 1.15rem;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #ccd6df;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-table tr:nth-child(even) {
+      background: #f3f6f8;
+    }
+
+    .guide-diagram {
+      background: #f7fafc;
+      border: 1px solid #dce3eb;
+      border-radius: 10px;
+      padding: 15px;
+      margin: 18px 0;
+      text-align: center;
+    }
+
+    .guide-diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff6df;
+      border-right: 4px solid #D5A33B;
+      padding: 12px 16px;
+      margin: 15px 0;
+    }
+
+    .guide-back {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      background: #102D50;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+
+    .guide-back:hover {
+      background: #078DAD;
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <header class="guide-section">
+    <h1>آموزش برآورد احجام و تهیهٔ بل احجام (BOQ)</h1>
+    <p>
+      بل احجام یا Bill of Quantities یکی از اسناد مهم تخنیکی و مالی پروژه‌های ساختمانی است.
+      در این سند، فعالیت‌های پروژه به شکل جداگانه معرفی شده و مقدار هر فعالیت
+      بر اساس نقشه‌ها، مشخصات تخنیکی و روش اندازه‌گیری تعیین می‌گردد.
+    </p>
+    <p>
+      هدف این آموزش، آشنایی با روش اندازه‌گیری، ترتیب اقلام کاری،
+      محاسبهٔ مقدار، درج نرخ و محاسبهٔ قیمت هر فعالیت است.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. بل احجام چیست؟</h2>
+    <p>
+      بل احجام سندی است که در آن تمام فعالیت‌های مورد نیاز یک پروژه،
+      مانند خاک‌برداری، کانکریت‌ریزی، آهن‌کاری، خشت‌کاری، پلسترکاری
+      و سایر کارها، به صورت اقلام جداگانه درج می‌شود.
+    </p>
+
+    <p>یک بل احجام معمولاً شامل ستون‌های زیر است:</p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>شماره</th>
+          <th>شرح فعالیت</th>
+          <th>واحد</th>
+          <th>مقدار</th>
+          <th>نرخ فی واحد</th>
+          <th>قیمت مجموعی</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>۱</td>
+          <td>خاک‌برداری تهداب</td>
+          <td>متر مکعب</td>
+          <td>۲۰</td>
+          <td>۸۰۰</td>
+          <td>۱۶٬۰۰۰</td>
+        </tr>
+        <tr>
+          <td>۲</td>
+          <td>کانکریت‌ریزی تهداب</td>
+          <td>متر مکعب</td>
+          <td>۱۲</td>
+          <td>۵٬۵۰۰</td>
+          <td>۶۶٬۰۰۰</td>
+        </tr>
+        <tr>
+          <td>۳</td>
+          <td>آهن‌کاری سیخ گول</td>
+          <td>کیلوگرام</td>
+          <td>۸۰۰</td>
+          <td>۱۲۰</td>
+          <td>۹۶٬۰۰۰</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="guide-note">
+      <strong>یادآوری:</strong>
+      نرخ‌های جدول صرفاً فرضی و برای آموزش هستند؛ نرخ واقعی باید بر اساس
+      محل پروژه، تاریخ برآورد، مشخصات مواد و شرایط قرارداد تعیین شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. فورمول محاسبهٔ قیمت هر قلم</h2>
+
+    <div class="formula">
+      Amount = Quantity × Unit Rate
+    </div>
+
+    <p>در این فورمول:</p>
+    <ul>
+      <li><strong>Quantity:</strong> مقدار اندازه‌گیری‌شدهٔ فعالیت.</li>
+      <li><strong>Unit Rate:</strong> نرخ یک واحد از فعالیت.</li>
+      <li><strong>Amount:</strong> قیمت مجموعی همان فعالیت.</li>
+    </ul>
+
+    <p>برای محاسبهٔ مجموع بل احجام:</p>
+
+    <div class="formula">
+      Total BOQ Amount = Σ (Quantity × Unit Rate)
+    </div>
+
+    <p>
+      یعنی قیمت مجموعی تمام اقلام کاری با هم جمع می‌شوند تا
+      قیمت مجموعی بل احجام به دست آید.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. واحدهای معمول اندازه‌گیری</h2>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>فعالیت</th>
+          <th>واحد معمول</th>
+          <th>روش عمومی اندازه‌گیری</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>خاک‌برداری</td>
+          <td>متر مکعب (m³)</td>
+          <td>طول × عرض × عمق</td>
+        </tr>
+        <tr>
+          <td>کانکریت‌ریزی</td>
+          <td>متر مکعب (m³)</td>
+          <td>حجم عضو کانکریتی</td>
+        </tr>
+        <tr>
+          <td>قالب‌بندی</td>
+          <td>متر مربع (m²)</td>
+          <td>مساحت سطح قالب‌شونده</td>
+        </tr>
+        <tr>
+          <td>سیخ گول</td>
+          <td>کیلوگرام (kg) یا تُن</td>
+          <td>وزن سیخ‌ها بر اساس قطر و طول</td>
+        </tr>
+        <tr>
+          <td>خشت‌کاری</td>
+          <td>متر مکعب یا متر مربع</td>
+          <td>مطابق ضخامت و روش قرارداد</td>
+        </tr>
+        <tr>
+          <td>پلسترکاری</td>
+          <td>متر مربع (m²)</td>
+          <td>طول سطح × ارتفاع سطح</td>
+        </tr>
+        <tr>
+          <td>رنگ‌مالی</td>
+          <td>متر مربع (m²)</td>
+          <td>مساحت سطح رنگ‌شونده</td>
+        </tr>
+        <tr>
+          <td>پایپ‌کشی</td>
+          <td>متر طولی (m)</td>
+          <td>طول مسیر پایپ‌کشی</td>
+        </tr>
+        <tr>
+          <td>دروازه و کلکین</td>
+          <td>عدد یا متر مربع</td>
+          <td>مطابق شرح قلم و قرارداد</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="guide-note">
+      واحد اندازه‌گیری و روش محاسبه باید مطابق اسناد قرارداد و مشخصات تخنیکی پروژه باشد.
+      یک فعالیت ممکن است در پروژه‌های مختلف با واحدهای متفاوت اندازه‌گیری شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. مراحل تهیهٔ بل احجام</h2>
+
+    <ol>
+      <li>مطالعهٔ نقشه‌های معماری، ساختمانی و تأسیساتی.</li>
+      <li>مطالعهٔ مشخصات تخنیکی و شرایط قرارداد.</li>
+      <li>تقسیم پروژه به بخش‌ها و فعالیت‌های جداگانه.</li>
+      <li>تعیین شرح دقیق هر قلم کاری.</li>
+      <li>انتخاب واحد مناسب اندازه‌گیری.</li>
+      <li>محاسبهٔ مقدار هر قلم از روی نقشه‌ها.</li>
+      <li>ثبت مقدارها در جدول بل احجام.</li>
+      <li>درج نرخ فی واحد و محاسبهٔ قیمت هر قلم.</li>
+      <li>جمع‌بندی قیمت‌ها و بازبینی نهایی.</li>
+    </ol>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 700 190" role="img" aria-label="مراحل تهیه بل احجام">
+        <defs>
+          <marker id="boqArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0 0 L6 3 L0 6" fill="none" stroke="#078DAD" stroke-width="1.5"/>
+          </marker>
+        </defs>
+
+        <rect x="520" y="45" width="150" height="75" rx="9" fill="#102D50"/>
+        <text x="595" y="75" fill="white" text-anchor="middle" font-size="15">مطالعهٔ نقشه‌ها</text>
+        <text x="595" y="98" fill="white" text-anchor="middle" font-size="13">و مشخصات</text>
+
+        <path d="M515 82 H480" stroke="#078DAD" stroke-width="2" marker-end="url(#boqArrow)"/>
+
+        <rect x="320" y="45" width="150" height="75" rx="9" fill="#078DAD"/>
+        <text x="395" y="75" fill="white" text-anchor="middle" font-size="15">اندازه‌گیری</text>
+        <text x="395" y="98" fill="white" text-anchor="middle" font-size="13">و محاسبهٔ مقدار</text>
+
+        <path d="M315 82 H280" stroke="#078DAD" stroke-width="2" marker-end="url(#boqArrow)"/>
+
+        <rect x="120" y="45" width="150" height="75" rx="9" fill="#102D50"/>
+        <text x="195" y="75" fill="white" text-anchor="middle" font-size="15">درج نرخ</text>
+        <text x="195" y="98" fill="white" text-anchor="middle" font-size="13">و محاسبهٔ قیمت</text>
+
+        <path d="M115 82 H80" stroke="#078DAD" stroke-width="2" marker-end="url(#boqArrow)"/>
+
+        <rect x="5" y="45" width="70" height="75" rx="9" fill="#D5A33B"/>
+        <text x="40" y="88" fill="#102D50" text-anchor="middle" font-size="13">بازبینی</text>
+
+        <text x="350" y="160" fill="#536575" text-anchor="middle" font-size="13">
+          روند عمومی تهیهٔ بل احجام
+        </text>
+      </svg>
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. مثال عملی محاسبهٔ بل احجام</h2>
+
+    <p>
+      فرض کنید برای یک پروژه، سه فعالیت با مقدار و نرخ فرضی زیر اندازه‌گیری شده است:
+    </p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>شرح فعالیت</th>
+          <th>مقدار</th>
+          <th>نرخ فی واحد</th>
+          <th>محاسبه</th>
+          <th>قیمت مجموعی</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>خاک‌برداری</td>
+          <td>۲۰ m³</td>
+          <td>۸۰۰</td>
+          <td>۲۰ × ۸۰۰</td>
+          <td>۱۶٬۰۰۰</td>
+        </tr>
+        <tr>
+          <td>کانکریت‌ریزی</td>
+          <td>۱۲ m³</td>
+          <td>۵٬۵۰۰</td>
+          <td>۱۲ × ۵٬۵۰۰</td>
+          <td>۶۶٬۰۰۰</td>
+        </tr>
+        <tr>
+          <td>آهن‌کاری</td>
+          <td>۸۰۰ kg</td>
+          <td>۱۲۰</td>
+          <td>۸۰۰ × ۱۲۰</td>
+          <td>۹۶٬۰۰۰</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="formula">
+      Total = 16,000 + 66,000 + 96,000
+    </div>
+
+    <div class="formula">
+      Total = 178,000
+    </div>
+
+    <p>
+      بنابراین قیمت مجموعی این سه قلم، با نرخ‌های فرضی فوق،
+      برابر با ۱۷۸٬۰۰۰ واحد پولی است.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. تفاوت بل احجام و تحلیل نرخ</h2>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>موضوع</th>
+          <th>بل احجام (BOQ)</th>
+          <th>تحلیل نرخ (Rate Analysis)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>هدف</td>
+          <td>ثبت مقدار و قیمت اقلام کاری</td>
+          <td>محاسبهٔ هزینهٔ یک واحد فعالیت</td>
+        </tr>
+        <tr>
+          <td>معلومات اصلی</td>
+          <td>شرح، واحد، مقدار و نرخ</td>
+          <td>مواد، کارگر، ماشین‌آلات و سایر مصارف</td>
+        </tr>
+        <tr>
+          <td>نتیجه</td>
+          <td>قیمت مجموعی اقلام پروژه</td>
+          <td>نرخ پیشنهادی فی واحد فعالیت</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      برای مثال، در تحلیل نرخ یک متر مکعب کانکریت، مقدار سمنت،
+      ریگ، جغل، آب، مزد کارگران و مصارف تجهیزات بررسی می‌شود.
+      نرخ به‌دست‌آمده می‌تواند در ستون نرخ فی واحد بل احجام درج گردد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. نکات مهم تخنیکی در تهیهٔ بل احجام</h2>
+
+    <ul>
+      <li>تمام اندازه‌گیری‌ها باید بر اساس نقشه‌های تأییدشده انجام شوند.</li>
+      <li>ابعاد باید با واحدهای یکسان محاسبه شوند.</li>
+      <li>مساحت در متر مربع و حجم در متر مکعب ثبت گردد.</li>
+      <li>در محاسبهٔ وزن سیخ گول، قطر و طول واقعی سیخ‌ها در نظر گرفته شود.</li>
+      <li>بازشوهای دروازه و کلکین مطابق روش اندازه‌گیری قرارداد محاسبه شوند.</li>
+      <li>یک فعالیت نباید در دو قلم جداگانه به صورت تکراری حساب شود.</li>
+      <li>شرح هر قلم باید روشن باشد و نوع مواد و کیفیت کار را مشخص سازد.</li>
+      <li>تغییرات نقشه و احجام اضافی باید با اسناد و تأیید لازم ثبت شوند.</li>
+      <li>مقدارهای نهایی باید با محاسبات و نقشه‌ها دوباره تطبیق گردند.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. مراجع و اسناد مورد استفاده</h2>
+
+    <ul>
+      <li>نقشه‌های معماری، ساختمانی و تأسیساتی تأییدشدهٔ پروژه.</li>
+      <li>مشخصات تخنیکی و شرایط قرارداد.</li>
+      <li>دستورالعمل اندازه‌گیری احجام که در اسناد پروژه تعیین شده باشد.</li>
+      <li>فهرست نرخ‌ها و اسناد معتبر قیمت‌گذاری مربوط به محل و زمان پروژه.</li>
+      <li>معیارهای بین‌المللی اندازه‌گیری، در صورتی که در قرارداد یا اسناد پروژه ذکر شده باشند.</li>
+    </ul>
+
+    <div class="guide-note">
+      <strong>نکته:</strong>
+      روش اندازه‌گیری و پرداخت در همهٔ قراردادها یکسان نیست.
+      همیشه روش مندرج در اسناد قرارداد و مشخصات تخنیکی پروژه اولویت دارد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. محدودیت‌ها و مسئولیت تخنیکی</h2>
+
+    <p>
+      این آموزش برای آشنایی با اصول عمومی برآورد احجام تهیه شده است.
+      بل احجام نهایی باید توسط شخص مسلکی بررسی و با نقشه‌ها،
+      مشخصات تخنیکی و شرایط قرارداد تطبیق شود.
+    </p>
+
+    <p>
+      مقدارهای بل احجام به تنهایی جایگزین نقشه‌های اجرایی،
+      محاسبات ساختمانی یا تأیید انجینر مسئول پروژه نمی‌شوند.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+</body>
+</html>

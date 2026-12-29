@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشریحات محاسبهٔ دیوار استنادی | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      padding: 14px;
+      margin: 14px 0;
+      border-radius: 7px;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      text-align: center;
+      margin: 20px auto;
+      max-width: 700px;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff6df;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 7px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 9px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 12px;
+      }
+
+      .guide-section {
+        padding: 15px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">← بازگشت به ابزارهای محاسباتی</a>
+
+  <header class="guide-section">
+    <h1>تشریحات محاسبهٔ دیوار استنادی</h1>
+    <p>
+      دیوار استنادی برای نگهداری خاک و جلوگیری از حرکت آن
+      در محل‌هایی ساخته می‌شود که اختلاف ارتفاع زمین وجود دارد.
+      شکل، ابعاد و سیستم ساختمانی دیوار باید بر اساس محاسبات
+      انجنیری و شرایط واقعی ساحه تعیین گردد.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. اجزای اصلی دیوار استنادی</h2>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 700 410" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="100,85 410,85 410,325 100,325"
+                 fill="#e5d2ad" opacity="0.8"/>
+        <path d="M100 85 L410 85" stroke="#8b6b3d" stroke-width="3"/>
+
+        <polygon points="410,85 455,85 455,325 410,325"
+                 fill="#aab7c4" stroke="#102D50" stroke-width="2"/>
+
+        <polygon points="330,325 455,325 455,355 330,355"
+                 fill="#9aa9b5" stroke="#102D50" stroke-width="2"/>
+
+        <polygon points="330,325 410,325 410,85 385,85"
+                 fill="#aab7c4" stroke="#102D50" stroke-width="2"/>
+
+        <rect x="330" y="325" width="125" height="30"
+              fill="#8fa5b6" stroke="#102D50" stroke-width="2"/>
+
+        <g font-size="15" fill="#102D50">
+          <text x="250" y="65" text-anchor="middle">خاک پشت دیوار</text>
+          <text x="475" y="190">بدنهٔ دیوار</text>
+          <text x="390" y="385" text-anchor="middle">تهداب دیوار</text>
+        </g>
+
+        <g stroke="#078DAD" stroke-width="2" fill="none">
+          <line x1="350" y1="120" x2="405" y2="120"/>
+          <line x1="350" y1="120" x2="350" y2="140"/>
+        </g>
+
+        <text x="250" y="155" font-size="14" fill="#078DAD">
+          فشار جانبی خاک
+        </text>
+      </svg>
+    </div>
+
+    <p>
+      دیوار استنادی معمولاً از بدنه و تهداب تشکیل می‌شود.
+      در بعضی طرح‌ها، دندانهٔ برشی، سیستم زهکشی و اجزای
+      تقویتی دیگر نیز در نظر گرفته می‌شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبهٔ حجم بدنهٔ دیوار</h2>
+
+    <p>
+      اگر مقطع بدنهٔ دیوار به شکل ذوزنقه باشد و ضخامت آن
+      از بالا تا پایین تغییر کند، مساحت مقطع از رابطهٔ زیر
+      محاسبه می‌شود:
+    </p>
+
+    <div class="formula">
+      A = ((B + T) ÷ 2) × H
+    </div>
+
+    <p>
+      سپس برای دیوار با طول ثابت:
+    </p>
+
+    <div class="formula">
+      V = A × L
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامه</th>
+        <th>تشریح</th>
+      </tr>
+      <tr><td>B</td><td>ضخامت پایینی بدنه</td></tr>
+      <tr><td>T</td><td>ضخامت بالایی بدنه</td></tr>
+      <tr><td>H</td><td>ارتفاع بدنه</td></tr>
+      <tr><td>L</td><td>طول دیوار</td></tr>
+      <tr><td>A</td><td>مساحت مقطع دیوار</td></tr>
+    </table>
+
+    <h3>مثال عددی</h3>
+
+    <p>
+      ارتفاع دیوار ۳ متر، ضخامت پایین ۰٫۶ متر،
+      ضخامت بالا ۰٫۳ متر و طول دیوار ۱۰ متر است.
+    </p>
+
+    <div class="formula">
+      A = ((0.6 + 0.3) ÷ 2) × 3
+      <br>
+      A = 1.35 m²
+      <br>
+      V = 1.35 × 10 = 13.5 m³
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ حجم تهداب دیوار</h2>
+
+    <p>
+      اگر تهداب به شکل مستطیلی باشد، حجم آن از رابطهٔ زیر
+      محاسبه می‌شود:
+    </p>
+
+    <div class="formula">
+      V footing = L × W × T
+    </div>
+
+    <p>
+      مثال: طول تهداب ۱۰ متر، عرض آن ۲ متر و ضخامت آن
+      ۰٫۴ متر باشد:
+    </p>
+
+    <div class="formula">
+      V = 10 × 2 × 0.4
+      <br>
+      V = 8 m³
+    </div>
+
+    <div class="guide-note">
+      اگر تهداب دارای شکل غیرمستطیلی یا پله‌ای باشد،
+      هر بخش باید جداگانه محاسبه و سپس جمع شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. حجم مجموعی کانکریت</h2>
+
+    <p>
+      حجم مجموعی کانکریت از جمع حجم بدنه و تهداب
+      به دست می‌آید:
+    </p>
+
+    <div class="formula">
+      V total = V wall + V footing
+    </div>
+
+    <p>با استفاده از مثال‌های قبلی:</p>
+
+    <div class="formula">
+      V total = 13.5 + 8
+      <br>
+      V total = 21.5 m³
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبهٔ مساحت قالب‌بندی</h2>
+
+    <p>
+      برای برآورد ابتدایی قالب‌بندی دو سطح طولی بدنهٔ دیوار،
+      اگر هر دو سطح در تماس با قالب باشند:
+    </p>
+
+    <div class="formula">
+      A wall formwork = L × (H + Ls)
+      Ls = √(H² + (B − T)²)
+    </div>
+
+    <p>
+      برای تهداب مستطیلی، قالب‌بندی چهار طرف در صورت نیاز:
+    </p>
+
+    <div class="formula">
+      A footing formwork = 2 × (L + W) × T
+    </div>
+
+    <p>مثال برای بدنهٔ دیوار:</p>
+
+    <div class="formula">
+      Ls = √(3² + (0.6 − 0.3)²) ≈ 3.015 m
+      A = 10 × (3 + 3.015) ≈ 60.15 m²
+    </div>
+
+    <p>مثال برای تهداب:</p>
+
+    <div class="formula">
+      A = 2 × (10 + 2) × 0.4
+      <br>
+      A = 9.6 m²
+    </div>
+
+    <div class="guide-note">
+      سطوح انتهایی، سطوح پله‌ای و سایر بخش‌ها در صورت نیاز
+      جداگانه محاسبه می‌شوند. اگر بدنه به شکل شیب‌دار باشد،
+      مساحت واقعی سطح شیب‌دار باید در نظر گرفته شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبهٔ حجم خاک‌برداری و خاک‌پُری</h2>
+
+    <p>
+      اگر گودال تهداب مستطیلی و دارای ابعاد ثابت باشد:
+    </p>
+
+    <div class="formula">
+      V excavation = L × W × D
+    </div>
+
+    <p>
+      حجم خاک‌پُری به شکل ابتدایی از تفاضل حجم خاک‌برداری
+      و حجم اشغال‌شده توسط سازه و سایر اجزای زیر سطح زمین
+      محاسبه می‌شود:
+    </p>
+
+    <div class="formula">
+      V backfill = V excavation − V occupied
+    </div>
+
+    <div class="guide-note">
+      این رابطه تنها زمانی قابل استفاده است که تمام حجم‌ها
+      به یک محدودهٔ هندسی و یک سطح مرجع مربوط باشند.
+      خاک‌پُری اطراف دیوار باید مطابق مقاطع اجرایی و ترازهای
+      واقعی محاسبه شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. برآورد ابتدایی وزن سیخ گول</h2>
+
+    <p>
+      اگر وزن سیخ گول بر اساس وزن فی متر و طول مجموعی
+      محاسبه شود:
+    </p>
+
+    <div class="formula">
+      w = d² ÷ 162
+      <br>
+      W = w × L total
+    </div>
+
+    <p>
+      برای نمونه، اگر قطر سیخ ۱۶ میلی‌متر و طول مجموعی
+      سیخ‌ها ۲۰۰ متر باشد:
+    </p>
+
+    <div class="formula">
+      w = 16² ÷ 162 ≈ 1.580 kg/m
+      <br>
+      W = 1.580 × 200
+      <br>
+      W ≈ 316 kg
+    </div>
+
+    <div class="guide-note">
+      مقدار سیخ گول باید از نقشهٔ سازه‌ای و جدول برش و خم
+      به دست آید. این مثال صرفاً روش محاسبهٔ وزن را نشان می‌دهد
+      و مقدار تقویت مورد نیاز دیوار را تعیین نمی‌کند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. نکات مهم طراحی و کنترول کیفیت</h2>
+
+    <ul>
+      <li>فشار جانبی خاک و شرایط آب زیرزمینی باید بررسی شود.</li>
+      <li>لغزش دیوار و واژگونی آن باید محاسبه و کنترول گردد.</li>
+      <li>ظرفیت باربری خاک زیر تهداب باید بررسی شود.</li>
+      <li>پایداری عمومی ساحه و احتمال لغزش تودهٔ خاک باید ارزیابی شود.</li>
+      <li>سیستم زهکشی و جلوگیری از تجمع آب پشت دیوار باید طراحی گردد.</li>
+      <li>مقاومت بدنه و تهداب در برابر خمش و برش باید بررسی شود.</li>
+      <li>جزئیات سیخ‌بندی و پوشش کانکریتی مطابق نقشه اجرا گردد.</li>
+      <li>کیفیت کانکریت، قالب‌بندی و تراکم هنگام اجرا کنترول شود.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. مراجع و معیارهای تخنیکی</h2>
+
+    <ul>
+      <li>گزارش بررسی خاک و معلومات ژئوتخنیکی ساحه.</li>
+      <li>نقشه‌ها و محاسبات سازه‌ای تأییدشده.</li>
+      <li>مشخصات تخنیکی و شرایط قرارداد.</li>
+      <li>معیارهای ACI و سایر معیارهای معتبر، در صورت ذکر در اسناد پروژه.</li>
+      <li>معیارهای ملی افغانستان، در صورت موجود بودن و قابل تطبیق بودن.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. محدودیت محاسبات</h2>
+
+    <p>
+      روابط این صفحه برای برآورد ابتدایی حجم کانکریت،
+      قالب‌بندی، خاک‌برداری و وزن سیخ گول است.
+      این روابط برای طراحی دیوار استنادی کافی نیستند.
+      طراحی نهایی باید با بررسی فشار خاک، آب، سربار،
+      لغزش، واژگونی، ظرفیت باربری و مقاومت سازه‌ای
+      توسط انجینر متخصص انجام شود.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">← بازگشت به ابزارهای محاسباتی</a>
+
+</main>
+
+</body>
+</html>

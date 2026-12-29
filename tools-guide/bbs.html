@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آموزش جدول برش و خم‌کاری سیخ گول | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .guide-container{max-width:1100px;margin:30px auto;padding:20px;line-height:2}
+    .guide-section{background:#fff;border:1px solid #dce3eb;border-radius:12px;padding:22px;margin-bottom:22px}
+    .guide-section h2{color:#102D50;border-bottom:2px solid #078DAD;padding-bottom:8px}
+    .formula{direction:ltr;text-align:center;background:#eef5f9;border-right:4px solid #078DAD;padding:14px;margin:15px 0;font-size:1.15rem;font-weight:bold;overflow-x:auto}
+    .guide-table{width:100%;border-collapse:collapse;margin:15px 0}
+    .guide-table th,.guide-table td{border:1px solid #ccd6df;padding:10px;text-align:center}
+    .guide-table th{background:#102D50;color:white}
+    .guide-table tr:nth-child(even){background:#f3f6f8}
+    .guide-diagram{background:#f7fafc;border:1px solid #dce3eb;border-radius:10px;padding:15px;margin:18px 0;text-align:center}
+    .guide-diagram svg{max-width:100%;height:auto}
+    .guide-note{background:#fff6df;border-right:4px solid #D5A33B;padding:12px 16px;margin:15px 0}
+    .guide-back{display:inline-block;margin-top:10px;padding:10px 18px;background:#102D50;color:white;border-radius:8px;text-decoration:none}
+    .guide-back:hover{background:#078DAD}
+  </style>
+</head>
+<body>
+<main class="guide-container">
+
+  <header class="guide-section">
+    <h1>آموزش جدول برش و خم‌کاری سیخ گول (BBS)</h1>
+    <p>
+      جدول برش و خم‌کاری سیخ گول یا Bar Bending Schedule (BBS)
+      سندی تخنیکی برای مشخص‌کردن قطر، شکل، تعداد، طول برش و وزن
+      سیخ‌های تقویتی مورد استفاده در اعضای کانکریتی مسلح است.
+    </p>
+    <p>
+      این جدول در تهیهٔ سیخ‌ها، کنترول مقدار فولاد، تنظیم کارگاه
+      و بررسی مقدار سیخ گول مورد نیاز پروژه کمک می‌کند.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. معلومات اصلی جدول BBS</h2>
+    <p>یک جدول برش و خم‌کاری معمولاً شامل معلومات زیر است:</p>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>ستون</th>
+          <th>مفهوم</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>شمارهٔ سیخ</td><td>شناسهٔ هر نوع سیخ در نقشه و جدول</td></tr>
+        <tr><td>محل استفاده</td><td>تهداب، ستون، بیم، دال یا عضو دیگر</td></tr>
+        <tr><td>قطر</td><td>قطر اسمی سیخ به میلی‌متر</td></tr>
+        <tr><td>شکل سیخ</td><td>شکل مستقیم یا خم‌کاری‌شده</td></tr>
+        <tr><td>تعداد</td><td>تعداد سیخ‌های مشابه</td></tr>
+        <tr><td>طول برش</td><td>طول هر سیخ پس از درنظرگرفتن خم‌ها و قلاب‌ها</td></tr>
+        <tr><td>طول مجموعی</td><td>طول یک سیخ × تعداد</td></tr>
+        <tr><td>وزن مجموعی</td><td>طول مجموعی × وزن فی متر</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. شکل‌های معمول سیخ گول</h2>
+    <p>
+      سیخ‌ها ممکن است مستقیم، دارای قلاب، دارای خم ۹۰ درجه،
+      دارای خم ۱۳۵ درجه یا به شکل خاموت باشند.
+      شکل و ابعاد دقیق باید از نقشه‌های ساختمانی و جزئیات خم‌کاری گرفته شود.
+    </p>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 720 270" role="img" aria-label="شکل‌های معمول سیخ گول">
+        <g stroke="#078DAD" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M45 55 H250"/>
+          <path d="M330 55 H430 Q455 55 455 80 V115"/>
+          <path d="M530 115 V65 Q530 45 550 45 H650"/>
+          <rect x="70" y="165" width="170" height="65" rx="10"/>
+        </g>
+        <g fill="#102D50" font-size="16" text-anchor="middle">
+          <text x="145" y="35">سیخ مستقیم</text>
+          <text x="390" y="35">سیخ قلاب‌دار</text>
+          <text x="590" y="145">خم ۹۰ درجه</text>
+          <text x="155" y="255">خاموت مستطیلی</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="guide-note">
+      شکل‌های بالا فقط نمایش آموزشی هستند. زاویهٔ خم، قطر داخلی خم،
+      طول قلاب و طول مهاری باید مطابق نقشه و معیار مورد قبول پروژه تعیین شوند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ وزن سیخ گول</h2>
+    <p>
+      برای برآورد وزن نظری سیخ گول، می‌توان از رابطهٔ تقریبی زیر استفاده کرد:
+    </p>
+
+    <div class="formula">w = d² / 162</div>
+    <p>در این رابطه:</p>
+    <ul>
+      <li><strong>w:</strong> وزن یک متر سیخ گول به کیلوگرام.</li>
+      <li><strong>d:</strong> قطر سیخ به میلی‌متر.</li>
+    </ul>
+
+    <p>وزن مجموعی سیخ‌های هم‌اندازه:</p>
+    <div class="formula">W = (d² / 162) × L × N</div>
+    <ul>
+      <li><strong>W:</strong> وزن مجموعی به کیلوگرام.</li>
+      <li><strong>L:</strong> طول هر سیخ به متر.</li>
+      <li><strong>N:</strong> تعداد سیخ‌ها.</li>
+    </ul>
+
+    <div class="guide-note">
+      این رابطه وزن نظری را به دست می‌دهد. وزن واقعی ممکن است به دلیل
+      تفاوت‌های مجاز تولید و اندازه‌گیری با وزن نظری فرق داشته باشد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. وزن نظری سیخ‌ها در قطرهای مختلف</h2>
+    <table class="guide-table">
+      <thead>
+        <tr><th>قطر سیخ (mm)</th><th>وزن نظری فی متر (kg/m)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>۶</td><td>۰٫۲۲۲</td></tr>
+        <tr><td>۸</td><td>۰٫۳۹۵</td></tr>
+        <tr><td>۱۰</td><td>۰٫۶۱۷</td></tr>
+        <tr><td>۱۲</td><td>۰٫۸۸۹</td></tr>
+        <tr><td>۱۴</td><td>۱٫۲۱۰</td></tr>
+        <tr><td>۱۶</td><td>۱٫۵۸۰</td></tr>
+        <tr><td>۱۸</td><td>۲٫۰۰۰</td></tr>
+        <tr><td>۲۰</td><td>۲٫۴۶۹</td></tr>
+        <tr><td>۲۲</td><td>۲٫۹۸۸</td></tr>
+        <tr><td>۲۵</td><td>۳٫۸۵۸</td></tr>
+        <tr><td>۲۸</td><td>۴٫۸۴۹</td></tr>
+        <tr><td>۳۲</td><td>۶٫۳۲۱</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. مثال عملی محاسبهٔ وزن</h2>
+    <p>فرض کنید در یک عضو ساختمانی ۱۰ عدد سیخ با مشخصات زیر موجود باشد:</p>
+    <ul>
+      <li>قطر سیخ: ۱۲ میلی‌متر</li>
+      <li>طول هر سیخ: ۲۰ متر</li>
+      <li>تعداد: ۱۰ عدد</li>
+    </ul>
+
+    <p>مرحلهٔ اول: محاسبهٔ وزن یک متر سیخ:</p>
+    <div class="formula">w = 12² / 162 = 0.8889 kg/m</div>
+
+    <p>مرحلهٔ دوم: محاسبهٔ طول مجموعی:</p>
+    <div class="formula">L(total) = 20 × 10 = 200 m</div>
+
+    <p>مرحلهٔ سوم: محاسبهٔ وزن مجموعی:</p>
+    <div class="formula">W = 0.8889 × 200 = 177.78 kg</div>
+
+    <p>
+      بنابراین وزن نظری مجموعی این سیخ‌ها تقریباً
+      <strong>۱۷۷٫۷۸ کیلوگرام</strong> است.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبهٔ طول برش سیخ</h2>
+    <p>
+      طول برش، طول نهایی سیخ پیش از نصب است. این طول باید با توجه به
+      شکل سیخ، ابعاد عضو، پوشش کانکریتی، قلاب‌ها، خم‌ها و طول‌های مهاری
+      تعیین گردد.
+    </p>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 700 220" role="img" aria-label="نمونهٔ سیخ خم‌کاری‌شده">
+        <path d="M120 150 H470 Q510 150 510 110 V55"
+              stroke="#078DAD" stroke-width="10" fill="none"
+              stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M120 175 H510" stroke="#D5A33B" stroke-width="2" stroke-dasharray="6 5"/>
+        <g fill="#102D50" font-size="16">
+          <text x="280" y="205" text-anchor="middle">بخش مستقیم سیخ</text>
+          <text x="545" y="85">بخش خم‌شده</text>
+          <text x="350" y="30" text-anchor="middle">شکل نمونهٔ سیخ</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="guide-note">
+      طول برش را نباید صرفاً با جمع ابعاد ظاهری عضو تعیین کرد.
+      طول‌های قلاب، خم، مهاری و وصله باید مطابق جزئیات نقشه و روش محاسبهٔ
+      پذیرفته‌شده در پروژه در نظر گرفته شوند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. نمونهٔ سادهٔ جدول BBS</h2>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>شماره</th>
+          <th>محل استفاده</th>
+          <th>قطر (mm)</th>
+          <th>تعداد</th>
+          <th>طول هر سیخ (m)</th>
+          <th>طول مجموعی (m)</th>
+          <th>وزن مجموعی (kg)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>۱</td>
+          <td>بیم</td>
+          <td>۱۲</td>
+          <td>۱۰</td>
+          <td>۲۰</td>
+          <td>۲۰۰</td>
+          <td>۱۷۷٫۷۸</td>
+        </tr>
+        <tr>
+          <td>۲</td>
+          <td>ستون</td>
+          <td>۱۶</td>
+          <td>۸</td>
+          <td>۳</td>
+          <td>۲۴</td>
+          <td>۳۷٫۹۲</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      این جدول نمونهٔ آموزشی است. در جدول واقعی باید شمارهٔ سیخ،
+      شکل خم‌کاری، ابعاد و طول برش هر نوع سیخ نیز درج گردد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. نکات مهم در تهیه و تطبیق BBS</h2>
+    <ul>
+      <li>شمارهٔ هر سیخ باید با نقشه و جزئیات ساختمانی مطابقت داشته باشد.</li>
+      <li>قطر و تعداد سیخ‌ها باید از نقشه‌های تأییدشده گرفته شوند.</li>
+      <li>پوشش کانکریتی در تعیین ابعاد و طول سیخ در نظر گرفته شود.</li>
+      <li>طول وصله و مهاری مطابق محاسبات و جزئیات پروژه تعیین گردد.</li>
+      <li>خم‌کاری باید با قطر داخلی خم و روش مجاز انجام شود.</li>
+      <li>سیخ‌ها بر اساس قطر، طول و شمارهٔ مشخص دسته‌بندی شوند.</li>
+      <li>از تغییر خودسرانهٔ قطر، تعداد یا شکل سیخ‌ها خودداری شود.</li>
+      <li>پیش از برش و خم‌کاری، جدول باید توسط مسئول تخنیکی بررسی گردد.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. مراجع و معیارهای تخنیکی</h2>
+    <ul>
+      <li>نقشه‌های ساختمانی و جزئیات آرماتوربندی تأییدشده.</li>
+      <li>مشخصات تخنیکی پروژه و شرایط قرارداد.</li>
+      <li>معیار طراحی کانکریت مسلح که در اسناد پروژه تعیین شده باشد.</li>
+      <li>معیارهای مربوط به خم‌کاری، وصله و مهاری سیخ گول، در صورت ارجاع در قرارداد.</li>
+    </ul>
+    <div class="guide-note">
+      هیچ مقدار عمومی برای طول قلاب، وصله یا خم را نباید بدون بررسی
+      نقشه، قطر سیخ، شرایط عضو و معیار مورد استفاده به همهٔ پروژه‌ها تعمیم داد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. محدودیت‌ها و مسئولیت تخنیکی</h2>
+    <p>
+      این آموزش برای آشنایی با اصول عمومی جدول برش و خم‌کاری تهیه شده است.
+      تهیهٔ BBS اجرایی باید توسط شخص مسلکی و بر اساس نقشه‌های تأییدشده
+      و معیارهای تخنیکی پروژه انجام شود.
+    </p>
+    <p>
+      فورمول وزن نظری جایگزین محاسبهٔ دقیق طول برش و جزئیات خم‌کاری نیست.
+      پیش از برش سیخ‌ها، جدول باید با نقشه‌ها تطبیق و تأیید گردد.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">بازگشت به ابزارهای محاسباتی</a>
+</main>
+</body>
+</html>

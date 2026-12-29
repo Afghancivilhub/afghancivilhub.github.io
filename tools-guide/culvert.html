@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشریح محاسبات پلچک | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 20px 0;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-bottom: 14px;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #eef5f8;
+      border-right: 4px solid #078DAD;
+      padding: 14px;
+      margin: 14px 0;
+      border-radius: 7px;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      text-align: center;
+      margin: 20px auto;
+      max-width: 700px;
+    }
+
+    .guide-diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff7e6;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+
+    .ltr {
+      direction: ltr;
+      text-align: left;
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <header class="guide-section">
+    <h1>راهنمای محاسبات پلچک (Culvert)</h1>
+    <p>
+      پلچک یکی از ساختمان‌های مهم در سرک‌سازی است که برای عبور آب از زیر سرک،
+      خاک‌ریز یا مسیرهای مواصلاتی ساخته می‌شود. محاسبهٔ درست احجام کانکریت،
+      خاک‌برداری، بستر و خاک‌پرکنی برای تهیهٔ بل احجام و برآورد مصارف پروژه
+      اهمیت دارد.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. اجزای اصلی پلچک صندوقی</h2>
+
+    <p>یک پلچک صندوقی معمولاً از اجزای زیر تشکیل می‌شود:</p>
+
+    <ul>
+      <li>تختهٔ کانکریتی کف؛</li>
+      <li>دیوارهای جانبی؛</li>
+      <li>تختهٔ کانکریتی سقف؛</li>
+      <li>دیوارهای سر و بال (Headwall)؛</li>
+      <li>دیوارهای بالی (Wing Wall)؛</li>
+      <li>لایهٔ بستر یا کانکریت نظافت؛</li>
+      <li>خاک‌پرکنی اطراف ساختمان.</li>
+    </ul>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 700 330" role="img"
+           aria-label="مقطع عرضی پلچک صندوقی">
+
+        <rect x="125" y="55" width="450" height="220"
+              fill="#dce4e9" stroke="#102D50" stroke-width="3"/>
+
+        <rect x="185" y="115" width="330" height="120"
+              fill="#ffffff" stroke="#078DAD" stroke-width="2"/>
+
+        <rect x="125" y="55" width="450" height="60"
+              fill="#9ba9b5" stroke="#102D50" stroke-width="2"/>
+
+        <rect x="125" y="235" width="450" height="40"
+              fill="#9ba9b5" stroke="#102D50" stroke-width="2"/>
+
+        <rect x="125" y="115" width="60" height="120"
+              fill="#9ba9b5" stroke="#102D50" stroke-width="2"/>
+
+        <rect x="515" y="115" width="60" height="120"
+              fill="#9ba9b5" stroke="#102D50" stroke-width="2"/>
+
+        <text x="350" y="90" font-size="17" text-anchor="middle"
+              fill="#102D50">تختهٔ سقف</text>
+
+        <text x="350" y="175" font-size="17" text-anchor="middle"
+              fill="#078DAD">مسیر عبور آب</text>
+
+        <text x="155" y="180" font-size="14" text-anchor="middle"
+              fill="#102D50">دیوار</text>
+
+        <text x="545" y="180" font-size="14" text-anchor="middle"
+              fill="#102D50">دیوار</text>
+
+        <text x="350" y="260" font-size="16" text-anchor="middle"
+              fill="#102D50">تختهٔ کف</text>
+
+      </svg>
+      <p>شکل ۱ ـ مقطع تشریحی یک پلچک صندوقی یک‌خانه.</p>
+    </div>
+
+    <div class="guide-note">
+      این شکل برای تشریح اجزا است؛ ضخامت‌ها و ابعاد واقعی باید مطابق نقشه‌های
+      منظورشدهٔ پروژه تعیین شوند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبهٔ حجم کانکریت بدنهٔ پلچک</h2>
+
+    <p>
+      برای یک پلچک صندوقی یک‌خانه با ضخامت مساوی در تختهٔ سقف، تختهٔ کف و
+      دیوارهای جانبی، می‌توان حجم کانکریت را از تفاضل حجم مقطع خارجی و
+      فضای خالی داخلی محاسبه کرد.
+    </p>
+
+    <div class="formula">
+      V = [(B + 2t) × (H + 2t) − (B × H)] × L
+    </div>
+
+    <table class="guide-table">
+      <tr>
+        <th>علامه</th>
+        <th>تشریح</th>
+        <th>واحد</th>
+      </tr>
+      <tr>
+        <td>B</td>
+        <td>عرض خالص داخلی پلچک</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>H</td>
+        <td>ارتفاع خالص داخلی پلچک</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>t</td>
+        <td>ضخامت دیوارها و تخته‌ها</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>L</td>
+        <td>طول پلچک</td>
+        <td>متر</td>
+      </tr>
+      <tr>
+        <td>V</td>
+        <td>حجم کانکریت</td>
+        <td>متر مکعب</td>
+      </tr>
+    </table>
+
+    <div class="guide-diagram">
+      <svg viewBox="0 0 650 300" role="img"
+           aria-label="ابعاد داخلی و خارجی پلچک">
+
+        <rect x="120" y="35" width="410" height="220"
+              fill="#b8c5ce" stroke="#102D50" stroke-width="3"/>
+
+        <rect x="175" y="90" width="300" height="110"
+              fill="#ffffff" stroke="#078DAD" stroke-width="2"/>
+
+        <line x1="175" y1="75" x2="475" y2="75"
+              stroke="#078DAD" stroke-width="2"/>
+        <text x="325" y="65" text-anchor="middle"
+              font-size="16" fill="#078DAD">B</text>
+
+        <line x1="490" y1="90" x2="490" y2="200"
+              stroke="#078DAD" stroke-width="2"/>
+        <text x="510" y="150" font-size="16"
+              fill="#078DAD">H</text>
+
+        <text x="325" y="145" text-anchor="middle"
+              font-size="17" fill="#078DAD">فضای خالی</text>
+
+        <text x="325" y="25" text-anchor="middle"
+              font-size="15" fill="#102D50">عرض خارجی = B + 2t</text>
+
+        <text x="325" y="285" text-anchor="middle"
+              font-size="15" fill="#102D50">ضخامت اجزا = t</text>
+
+      </svg>
+      <p>شکل ۲ ـ تفاوت ابعاد خارجی و داخلی مقطع پلچک.</p>
+    </div>
+
+    <h3>مثال عددی</h3>
+
+    <p>فرض کنید ابعاد یک پلچک چنین باشد:</p>
+
+    <ul>
+      <li>عرض داخلی B = 2 متر؛</li>
+      <li>ارتفاع داخلی H = 1.5 متر؛</li>
+      <li>ضخامت اجزا t = 0.25 متر؛</li>
+      <li>طول پلچک L = 10 متر.</li>
+    </ul>
+
+    <div class="formula">
+      عرض خارجی = 2 + 2(0.25) = 2.5 m
+      <br>
+      ارتفاع خارجی = 1.5 + 2(0.25) = 2 m
+      <br>
+      مساحت خارجی = 2.5 × 2 = 5 m²
+      <br>
+      مساحت داخلی = 2 × 1.5 = 3 m²
+      <br>
+      حجم کانکریت = (5 − 3) × 10 = 20 m³
+    </div>
+
+    <p>
+      بنابراین حجم تقریبی کانکریت بدنهٔ یک پلچک صندوقی مطابق فرض‌های بالا
+      برابر با <strong>۲۰ متر مکعب</strong> است.
+    </p>
+
+    <div class="guide-note">
+      این روش زمانی مناسب است که ضخامت تختهٔ سقف، تختهٔ کف و دیوارها مساوی
+      باشد و مقطع خارجی و داخلی مستطیلی باشد. اگر ضخامت‌ها متفاوت باشند،
+      حجم هر جزء باید جداگانه از روی نقشه محاسبه شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبهٔ بستر پلچک</h2>
+
+    <p>
+      اگر در زیر پلچک کانکریت نظافت یا بستر کانکریتی اجرا شود، حجم آن از
+      رابطهٔ زیر به‌دست می‌آید:
+    </p>
+
+    <div class="formula">
+      Vb = L × W × tb
+    </div>
+
+    <p>
+      در این رابطه، W عرض بستر و tb ضخامت آن است.
+    </p>
+
+    <h3>مثال</h3>
+
+    <p>اگر طول بستر ۱۰ متر، عرض آن ۳ متر و ضخامت آن ۰٫۱ متر باشد:</p>
+
+    <div class="formula">
+      Vb = 10 × 3 × 0.1 = 3 m³
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبهٔ خاک‌برداری</h2>
+
+    <p>
+      برای خاک‌برداری محل پلچک، ابعاد گودبرداری باید فضای کاری لازم،
+      ضخامت بستر و عمق ساختمان را در نظر بگیرد.
+    </p>
+
+    <div class="formula">
+      Ve = Le × We × De
+    </div>
+
+    <p>
+      در این رابطه:
+    </p>
+
+    <ul>
+      <li>Le = طول گودبرداری؛</li>
+      <li>We = عرض گودبرداری؛</li>
+      <li>De = عمق گودبرداری.</li>
+    </ul>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر طول گودبرداری ۱۲ متر، عرض آن ۳٫۵ متر و عمق آن ۲ متر باشد:
+    </p>
+
+    <div class="formula">
+      Ve = 12 × 3.5 × 2 = 84 m³
+    </div>
+
+    <div class="guide-note">
+      این فرمول برای گودبرداری با دیواره‌های عمودی و مقطع مستطیلی است.
+      در صورت شیب‌دار بودن دیواره‌های گود، حجم باید با درنظرگرفتن مقطع
+      واقعی محاسبه شود. فضای کاری و شیب دیواره‌ها باید مطابق شرایط زمین
+      و اصول مصونیت تعیین گردد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبهٔ خاک‌پرکنی اطراف پلچک</h2>
+
+    <p>
+      حجم خاک‌پرکنی را می‌توان با کم‌کردن حجم ساختمان و سایر اجزای اشغال‌کننده
+      از حجم گودبرداری به‌صورت تقریبی محاسبه کرد.
+    </p>
+
+    <div class="formula">
+      Vbackfill = Ve − Vstructure − Vother
+    </div>
+
+    <p>
+      در این رابطه، Vother حجم بستر، کانکریت نظافت یا سایر اجزایی است که
+      فضای گودبرداری را اشغال می‌کنند و در Vstructure حساب نشده‌اند.
+    </p>
+
+    <div class="guide-note">
+      برای تهیهٔ بل احجام، خاک‌پرکنی باید مطابق حدود واقعی اجرا و روش اندازه‌گیری
+      قرارداد محاسبه شود. حجم خاک سست‌شده با حجم خاک متراکم‌شده یکسان نیست.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبهٔ دیوارهای سر و دیوارهای بالی</h2>
+
+    <p>
+      دیوارهای سر و دیوارهای بالی معمولاً در دو انتهای پلچک اجرا می‌شوند.
+      شکل آن‌ها ممکن است مستطیلی، ذوزنقه‌ای یا دارای ضخامت متغیر باشد.
+      بنابراین حجم هر دیوار باید بر اساس مقطع واقعی آن محاسبه شود.
+    </p>
+
+    <div class="formula">
+      V = A × T
+    </div>
+
+    <p>
+      اگر مساحت مقطع دیوار A و ضخامت یا طول آن در جهت عمود بر مقطع T باشد،
+      حجم از حاصل‌ضرب این دو به‌دست می‌آید.
+    </p>
+
+    <p>
+      برای دیوار مستطیلی:
+    </p>
+
+    <div class="formula">
+      V = L × H × T
+    </div>
+
+    <p>
+      برای دیوار ذوزنقه‌ای:
+    </p>
+
+    <div class="formula">
+      A = [(B + T) ÷ 2] × H
+    </div>
+
+    <div class="guide-note">
+      فضای باز دهانهٔ پلچک نباید به‌عنوان کانکریت حساب شود. دیوارهای انتهایی
+      باید طوری اندازه‌گیری شوند که دهانهٔ عبور آب مسدود یا در محاسبه با کانکریت
+      پُر فرض نشود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. نکات مهم اجرایی و محاسباتی</h2>
+
+    <ul>
+      <li>ابعاد داخلی و خارجی را با نقشه‌های منظورشده مقایسه کنید.</li>
+      <li>ضخامت تختهٔ سقف، کف و دیوارها را جداگانه بررسی کنید.</li>
+      <li>دهانهٔ عبور آب را از حجم کانکریت کم کنید.</li>
+      <li>کانکریت نظافت و بستر را جدا از بدنه اندازه‌گیری کنید.</li>
+      <li>دیوارهای بالی و دیوارهای سر را جداگانه محاسبه کنید.</li>
+      <li>از دوباره‌شماری محل اتصال تخته‌ها و دیوارها جلوگیری کنید.</li>
+      <li>حجم خاک‌برداری و خاک‌پرکنی را مطابق مقطع واقعی زمین محاسبه کنید.</li>
+      <li>در محاسبهٔ سیخ گول، طول خم‌ها، قلاب‌ها و وصله‌ها را مطابق نقشه در نظر بگیرید.</li>
+      <li>مصونیت گودبرداری و جلوگیری از ورود ناگهانی آب به محل کار ضروری است.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. معیارها و اسناد تخنیکی</h2>
+
+    <p>
+      برای طراحی و اجرای پلچک باید اسناد قراردادی، نقشه‌های منظورشده،
+      مشخصات تخنیکی پروژه و معیارهای مورد قبول ادارهٔ مسئول بررسی شوند.
+    </p>
+
+    <ul>
+      <li>نقشه‌های ساختمانی و جزئیات سیخ‌بندی پلچک؛</li>
+      <li>مشخصات تخنیکی کانکریت و مواد ساختمانی پروژه؛</li>
+      <li>معیارهای سرک‌سازی و ساختمان‌های عبور آب که در قرارداد ذکر شده‌اند؛</li>
+      <li>معیارهای AASHTO یا ASTM، در صورتی که در اسناد پروژه ارجاع شده باشند.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. محدودیت‌های محاسبه</h2>
+
+    <p>
+      این صفحه برای آموزش محاسبهٔ احجام و تهیهٔ برآورد ابتدایی است و جایگزین
+      طراحی انجنیری پلچک نمی‌شود. ظرفیت عبور آب، جریان سیلاب، ارتفاع آب،
+      فرسایش، شستگی زیر ساختمان، فشار خاک، بار ترافیکی، مقاومت کانکریت،
+      سیخ‌بندی و پایداری ساختمان باید توسط انجینر مسئول و بر اساس بررسی‌های
+      تخنیکی و نقشه‌های منظورشده تعیین شوند.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+</body>
+</html>

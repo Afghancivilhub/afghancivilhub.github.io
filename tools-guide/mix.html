@@ -1,0 +1,555 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبه تناسب مخلوط کانکریت و مقدار سمنت، ریگ و جغل همراه با فرمول و مثال عملی.">
+  <title>آموزش تناسب مخلوط کانکریت | AfghanCivil</title>
+
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      background: #fff;
+      border: 1px solid #e1e7ed;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      background: #f2f5f8;
+      border-right: 4px solid #078DAD;
+      padding: 15px;
+      margin: 15px 0;
+      font-size: 1.12rem;
+      font-weight: bold;
+      overflow-x: auto;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce3e9;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-diagram {
+      background: #f8fafc;
+      border: 1px solid #e1e7ed;
+      border-radius: 10px;
+      padding: 12px;
+      margin: 18px 0;
+      text-align: center;
+    }
+
+    .guide-diagram svg {
+      width: 100%;
+      max-width: 650px;
+      height: auto;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      background: #102D50;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+    .guide-back:hover {
+      background: #078DAD;
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">
+    ← بازگشت به ابزارهای محاسباتی
+  </a>
+
+  <header class="guide-section">
+    <h1>آموزش محاسبهٔ تناسب مخلوط کانکریت</h1>
+
+    <p>
+      کانکریت از ترکیب سمنت، ریگ، جغل و آب تهیه می‌شود.
+      مقدار هر یک از این مواد بر اساس طرح مخلوط، مقاومت مورد نیاز،
+      کیفیت مواد و شرایط اجرایی تعیین می‌گردد.
+    </p>
+
+    <p>
+      در این درس، روش ابتدایی برآورد مقدار مواد بر اساس نسبت حجمی
+      مخلوط تشریح می‌شود. این روش برای آشنایی با محاسبات و برآورد
+      ابتدایی مواد است و جایگزین طرح مخلوط تأییدشده نمی‌باشد.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. اجزای اصلی کانکریت</h2>
+
+    <ul>
+      <li><strong>سمنت:</strong> مادهٔ چسباننده که با آب واکنش نموده و مواد را به هم پیوند می‌دهد.</li>
+      <li><strong>ریگ:</strong> مواد سنگی ریزدانه که فضای میان جغل را پر می‌کند.</li>
+      <li><strong>جغل:</strong> مواد سنگی درشت‌دانه که بخش عمدهٔ حجم کانکریت را تشکیل می‌دهد.</li>
+      <li><strong>آب:</strong> برای واکنش سمنت و کارپذیری مخلوط استفاده می‌شود.</li>
+    </ul>
+
+    <div class="guide-diagram">
+      <h3>نمای تشریحی اجزای مخلوط کانکریت</h3>
+
+      <svg viewBox="0 0 620 260" role="img"
+           aria-label="نمای تشریحی سمنت، ریگ، جغل و آب">
+
+        <rect x="20" y="35" width="135" height="150"
+              rx="10" fill="#e8e8e8" stroke="#87939e" stroke-width="2"/>
+        <rect x="170" y="35" width="135" height="150"
+              rx="10" fill="#f0d7a5" stroke="#b28a42" stroke-width="2"/>
+        <rect x="320" y="35" width="135" height="150"
+              rx="10" fill="#d4dbe1" stroke="#82909c" stroke-width="2"/>
+        <rect x="470" y="35" width="130" height="150"
+              rx="10" fill="#d9eff8" stroke="#4b9bbd" stroke-width="2"/>
+
+        <g fill="#102D50" font-size="18" text-anchor="middle" font-weight="bold">
+          <text x="87" y="215">سمنت</text>
+          <text x="237" y="215">ریگ</text>
+          <text x="387" y="215">جغل</text>
+          <text x="535" y="215">آب</text>
+        </g>
+
+        <g fill="#ffffff" font-size="14" text-anchor="middle">
+          <text x="87" y="112">پودر</text>
+          <text x="237" y="112">ریزدانه</text>
+          <text x="387" y="112">درشت‌دانه</text>
+          <text x="535" y="112">مایع</text>
+        </g>
+      </svg>
+
+      <p>
+        <small>
+          شکل برای تشریح اجزای مخلوط است؛ اندازه و مقدار واقعی مواد
+          مطابق طرح مخلوط تعیین می‌شود.
+        </small>
+      </p>
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. مفهوم نسبت مخلوط کانکریت</h2>
+
+    <p>
+      نسبت مخلوط نشان می‌دهد که مواد خشک به چه اندازه با یکدیگر
+      ترکیب می‌شوند. برای نمونه، نسبت ۱:۲:۴ به این معنا است:
+    </p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>ماده</th>
+          <th>قسمت حجمی</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>سمنت</td>
+          <td>۱</td>
+        </tr>
+        <tr>
+          <td>ریگ</td>
+          <td>۲</td>
+        </tr>
+        <tr>
+          <td>جغل</td>
+          <td>۴</td>
+        </tr>
+        <tr>
+          <td><strong>مجموع</strong></td>
+          <td><strong>۷ قسمت</strong></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="formula">
+      1 : 2 : 4
+    </div>
+
+    <div class="guide-note">
+      نسبت ۱:۲:۴ در این درس صرفاً برای تشریح روش محاسبه استفاده شده است.
+      این نسبت به‌تنهایی مقاومت مشخصی را تضمین نمی‌کند و نباید بدون
+      طرح مخلوط تأییدشده برای اعضای سازه‌ای انتخاب گردد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. تبدیل حجم تر به حجم خشک مواد</h2>
+
+    <p>
+      حجم مواد خشک مورد نیاز معمولاً از حجم کانکریت آماده‌شده بیشتر است؛
+      زیرا ریگ و سمنت در فضای خالی میان دانه‌های جغل قرار می‌گیرند.
+      برای برآورد ابتدایی، از یک ضریب تبدیل استفاده می‌شود.
+    </p>
+
+    <div class="formula">
+      V<sub>dry</sub> = V<sub>wet</sub> × F
+    </div>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>علامت</th>
+          <th>تشریح</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>V<sub>wet</sub></td>
+          <td>حجم کانکریت آماده‌شده، بر حسب متر مکعب</td>
+        </tr>
+        <tr>
+          <td>V<sub>dry</sub></td>
+          <td>حجم مجموعی مواد خشک برای برآورد</td>
+        </tr>
+        <tr>
+          <td>F</td>
+          <td>ضریب تبدیل حجم تر به حجم خشک</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      در مثال‌های ابتدایی، ضریب ۱٫۵۴ استفاده می‌شود؛ اما این ضریب
+      مقدار تقریبی است و با توجه به دانه‌بندی، تراکم و مشخصات مواد
+      می‌تواند تغییر کند.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبهٔ مقدار هر ماده</h2>
+
+    <p>
+      ابتدا قسمت‌های نسبت مخلوط با هم جمع می‌شوند. سپس حجم خشک
+      بر اساس سهم هر ماده تقسیم می‌گردد.
+    </p>
+
+    <div class="formula">
+      R = C + S + G
+    </div>
+
+    <div class="formula">
+      V<sub>cement</sub> = V<sub>dry</sub> × C ÷ R
+    </div>
+
+    <div class="formula">
+      V<sub>sand</sub> = V<sub>dry</sub> × S ÷ R
+    </div>
+
+    <div class="formula">
+      V<sub>gravel</sub> = V<sub>dry</sub> × G ÷ R
+    </div>
+
+    <p>در این روابط:</p>
+
+    <ul>
+      <li>C: قسمت سمنت در نسبت مخلوط.</li>
+      <li>S: قسمت ریگ در نسبت مخلوط.</li>
+      <li>G: قسمت جغل در نسبت مخلوط.</li>
+      <li>R: مجموع قسمت‌های نسبت مخلوط.</li>
+    </ul>
+
+    <div class="guide-note">
+      حجم‌های محاسبه‌شده، حجم برآوردی مواد خشک هستند. برای تهیهٔ واقعی
+      مواد باید رطوبت ریگ، جذب آب جغل، تراکم مواد و شرایط اندازه‌گیری
+      نیز در نظر گرفته شوند.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. تبدیل حجم سمنت به وزن و تعداد بوجی</h2>
+
+    <p>
+      برای برآورد ابتدایی، می‌توان از چگالی حجمی تقریبی سمنت
+      به اندازهٔ ۱۴۴۰ کیلوگرام در متر مکعب استفاده کرد.
+    </p>
+
+    <div class="formula">
+      W<sub>cement</sub> = V<sub>cement</sub> × 1440
+    </div>
+
+    <p>
+      اگر وزن هر بوجی سمنت ۵۰ کیلوگرام باشد:
+    </p>
+
+    <div class="formula">
+      N<sub>bags</sub> = W<sub>cement</sub> ÷ 50
+    </div>
+
+    <div class="guide-note">
+      وزن بوجی در بازار ممکن است متفاوت باشد. هنگام برآورد خرید،
+      وزن درج‌شده روی بوجی واقعی را بررسی کنید. چگالی ۱۴۴۰ نیز
+      یک مقدار تقریبی برای محاسبهٔ ابتدایی است.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. مثال عملی: تهیهٔ یک متر مکعب کانکریت</h2>
+
+    <p>
+      فرض کنید می‌خواهیم مقدار مواد خشک مورد نیاز برای یک متر مکعب
+      کانکریت را با نسبت حجمی ۱:۲:۴ برآورد کنیم.
+    </p>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>مشخصات</th>
+          <th>مقدار</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>حجم کانکریت تر</td>
+          <td>۱ متر مکعب</td>
+        </tr>
+        <tr>
+          <td>نسبت سمنت</td>
+          <td>۱</td>
+        </tr>
+        <tr>
+          <td>نسبت ریگ</td>
+          <td>۲</td>
+        </tr>
+        <tr>
+          <td>نسبت جغل</td>
+          <td>۴</td>
+        </tr>
+        <tr>
+          <td>ضریب حجم خشک</td>
+          <td>۱٫۵۴</td>
+        </tr>
+      </tbody>
+    </table>
+
+    **گام اول: محاسبهٔ حجم خشک**
+
+    <div class="formula">
+      V<sub>dry</sub> = 1 × 1.54 = 1.54 m³
+    </div>
+
+    **گام دوم: مجموع قسمت‌های نسبت**
+
+    <div class="formula">
+      R = 1 + 2 + 4 = 7
+    </div>
+
+    **گام سوم: حجم سمنت**
+
+    <div class="formula">
+      V<sub>cement</sub> = 1.54 × 1 ÷ 7
+    </div>
+
+    <div class="formula">
+      V<sub>cement</sub> = 0.22 m³
+    </div>
+
+    **گام چهارم: وزن سمنت**
+
+    <div class="formula">
+      W<sub>cement</sub> = 0.22 × 1440 = 316.8 kg
+    </div>
+
+    **گام پنجم: تعداد بوجی سمنت ۵۰ کیلوگرامی**
+
+    <div class="formula">
+      N<sub>bags</sub> = 316.8 ÷ 50 = 6.336
+    </div>
+
+    برای تهیهٔ مواد، مقدار سمنت را به بالا گرد می‌کنیم:
+
+    <p><strong>تقریباً ۷ بوجی سمنت ۵۰ کیلوگرامی.</strong></p>
+
+    **گام ششم: حجم ریگ**
+
+    <div class="formula">
+      V<sub>sand</sub> = 1.54 × 2 ÷ 7
+    </div>
+
+    <div class="formula">
+      V<sub>sand</sub> = 0.44 m³
+    </div>
+
+    **گام هفتم: حجم جغل**
+
+    <div class="formula">
+      V<sub>gravel</sub> = 1.54 × 4 ÷ 7
+    </div>
+
+    <div class="formula">
+      V<sub>gravel</sub> = 0.88 m³
+    </div>
+
+    **نتیجهٔ نهایی مثال**
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>مواد</th>
+          <th>مقدار محاسبه‌شده</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>سمنت</td>
+          <td>۳۱۶٫۸ کیلوگرام</td>
+        </tr>
+        <tr>
+          <td>بوجی سمنت ۵۰ کیلوگرامی</td>
+          <td>حدود ۷ بوجی برای تهیه</td>
+        </tr>
+        <tr>
+          <td>ریگ</td>
+          <td>۰٫۴۴ متر مکعب</td>
+        </tr>
+        <tr>
+          <td>جغل</td>
+          <td>۰٫۸۸ متر مکعب</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="guide-note">
+      این نتیجه برآورد ابتدایی بر اساس نسبت حجمی و ضریب فرضی ۱٫۵۴ است.
+      گرد کردن سمنت به ۷ بوجی برای تهیه، به معنای تغییر نسبت دقیق
+      محاسبه‌شده نیست؛ مقدار واقعی مصرف باید در زمان ساخت کنترول شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. نقش آب در مخلوط کانکریت</h2>
+
+    <p>
+      مقدار آب باید بر اساس نسبت آب به سمنت، رطوبت ریگ و جغل،
+      جذب آب مواد و کارپذیری مورد نیاز تعیین گردد.
+    </p>
+
+    <div class="formula">
+      W/C = Weight of Water ÷ Weight of Cement
+    </div>
+
+    <p>
+      برای نمونه، اگر وزن سمنت ۳۰۰ کیلوگرام و نسبت آب به سمنت
+      ۰٫۵ باشد:
+    </p>
+
+    <div class="formula">
+      W<sub>water</sub> = 300 × 0.5 = 150 kg
+    </div>
+
+    <p>
+      با فرض چگالی آب نزدیک به ۱۰۰۰ کیلوگرام در متر مکعب،
+      این مقدار تقریباً برابر ۱۵۰ لیتر آب است.
+    </p>
+
+    <div class="guide-note">
+      نسبت آب به سمنت نباید به شکل خودسرانه انتخاب شود.
+      آب اضافی می‌تواند مقاومت و دوام کانکریت را کاهش دهد.
+      مقدار نهایی آب باید مطابق طرح مخلوط و شرایط واقعی مواد تنظیم گردد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. نکات مهم در تهیه و اجرای کانکریت</h2>
+
+    <ul>
+      <li>ریگ و جغل باید از مواد نامناسب و آلودگی پاک باشند.</li>
+      <li>دانه‌بندی مواد سنگی باید مطابق مشخصات پروژه باشد.</li>
+      <li>مقدار آب باید کنترول شود و به مخلوط آب اضافی افزوده نشود.</li>
+      <li>اندازه‌گیری مواد باید با وسایل مناسب و روش یکسان انجام شود.</li>
+      <li>اختلاط باید تا رسیدن به مخلوط یکنواخت ادامه یابد.</li>
+      <li>کانکریت پس از ریختن باید به‌درستی متراکم و مراقبت شود.</li>
+      <li>نمونه‌گیری و آزمایش مقاومت باید مطابق مشخصات پروژه انجام گردد.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. مراجع و معیارهای تخنیکی</h2>
+
+    <p>
+      برای طرح و کنترول کیفیت مخلوط کانکریت، اسناد زیر باید
+      مطابق قرارداد و مشخصات پروژه بررسی شوند:
+    </p>
+
+    <ul>
+      <li>طرح مخلوط تأییدشدهٔ کانکریت (Concrete Mix Design).</li>
+      <li>مشخصات تخنیکی سمنت، ریگ و جغل.</li>
+      <li>معیارهای آزمایش مواد و کانکریت که در قرارداد مشخص شده‌اند.</li>
+      <li>استانداردهای ACI یا ASTM، در صورتی که در اسناد پروژه مرجع قرار گرفته باشند.</li>
+    </ul>
+
+    <p>
+      نسبت حجمی ساده، جایگزین طرح مخلوط لابراتواری و تأیید انجینر
+      مسئول نمی‌باشد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. محدودیت‌های محاسبه</h2>
+
+    <p>
+      این روش برای برآورد ابتدایی مقدار مواد بر اساس نسبت حجمی است.
+      در آن تغییرات رطوبت، جذب آب، دانه‌بندی، تراکم و مقدار واقعی
+      هوای موجود در کانکریت به‌صورت کامل محاسبه نمی‌شود.
+    </p>
+
+    <p>
+      برای تهداب‌ها، ستون‌ها، پای‌ها، گادرها، سلب‌ها و سایر اعضای سازه‌ای،
+      طرح مخلوط باید بر اساس مقاومت مورد نیاز، دوام، شرایط محیطی و
+      مشخصات تخنیکی پروژه تهیه و تأیید شود.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    ← بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+</body>
+</html>

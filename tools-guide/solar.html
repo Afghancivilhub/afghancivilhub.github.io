@@ -1,0 +1,746 @@
+
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش محاسبه مصرف برق، ظرفیت بطری‌های ذخیره برق، صفحات آفتابی، انورتر و کنترولر شارژ در سیستم سولری ساختمان.">
+  <title>آموزش محاسبه سیستم برق آفتابی | AfghanCivil</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .guide-container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 2;
+    }
+
+    .guide-section {
+      margin: 25px 0;
+      padding: 22px;
+      background: #fff;
+      border: 1px solid #e1e6eb;
+      border-radius: 12px;
+    }
+
+    .guide-section h2 {
+      color: #102D50;
+      margin-top: 0;
+    }
+
+    .formula {
+      direction: ltr;
+      text-align: center;
+      padding: 15px;
+      margin: 15px 0;
+      background: #F2F5F8;
+      border-right: 4px solid #078DAD;
+      border-radius: 7px;
+      font-size: 18px;
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .guide-table th,
+    .guide-table td {
+      border: 1px solid #dce2e8;
+      padding: 9px;
+      text-align: center;
+    }
+
+    .guide-table th {
+      background: #102D50;
+      color: white;
+    }
+
+    .guide-table tr:nth-child(even) {
+      background: #F2F5F8;
+    }
+
+    .guide-note {
+      background: #fff8e8;
+      border-right: 4px solid #D5A33B;
+      padding: 14px;
+      margin: 18px 0;
+      border-radius: 7px;
+    }
+
+    .guide-diagram {
+      width: 100%;
+      max-width: 700px;
+      margin: 20px auto;
+      display: block;
+    }
+
+    .guide-container input,
+    .guide-container select {
+      display: block;
+      width: 100%;
+      max-width: 380px;
+      padding: 11px;
+      margin: 8px 0 15px;
+      border: 1px solid #b9c5d0;
+      border-radius: 6px;
+      font-size: 16px;
+      background: white;
+    }
+
+    .guide-container button {
+      cursor: pointer;
+      padding: 11px 22px;
+      border: none;
+      border-radius: 6px;
+    }
+
+    .guide-result {
+      margin-top: 15px;
+      padding: 14px;
+      background: #eaf5f8;
+      border-right: 4px solid #078DAD;
+      border-radius: 6px;
+      font-weight: bold;
+      min-height: 25px;
+    }
+
+    .guide-back {
+      display: inline-block;
+      margin: 20px 0;
+      padding: 10px 18px;
+      background: #102D50;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .guide-back:hover {
+      background: #078DAD;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      .guide-container {
+        padding: 10px;
+      }
+
+      .guide-section {
+        padding: 14px;
+      }
+
+      .guide-table {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="guide-container">
+
+  <a class="guide-back" href="../tools.html">
+    بازگشت به ابزارهای محاسباتی
+  </a>
+
+  <header class="guide-section">
+    <h1>آموزش محاسبه و طراحی ابتدایی سیستم برق آفتابی</h1>
+
+    <p>
+      سیستم برق آفتابی انرژی نور خورشید را توسط صفحات آفتابی
+      به انرژی برق تبدیل می‌کند. این انرژی می‌تواند به صورت مستقیم
+      برای مصرف وسایل برقی استفاده شود یا در بطری‌های ذخیرهٔ برق
+      ذخیره گردد.
+    </p>
+
+    <p>
+      اجزای اصلی یک سیستم آفتابی مستقل شامل صفحات آفتابی،
+      کنترولر شارژ، بطری‌های ذخیرهٔ برق، انورتر، کیبل‌ها
+      و تجهیزات حفاظتی است.
+    </p>
+  </header>
+
+  <section class="guide-section">
+    <h2>۱. اجزای اصلی سیستم برق آفتابی</h2>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>جزء سیستم</th>
+          <th>وظیفه</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>صفحات آفتابی</td>
+          <td>تبدیل نور خورشید به انرژی برق مستقیم (DC)</td>
+        </tr>
+        <tr>
+          <td>کنترولر شارژ</td>
+          <td>تنظیم شارژ بطری‌ها و محافظت از آن‌ها</td>
+        </tr>
+        <tr>
+          <td>بطری ذخیرهٔ برق</td>
+          <td>ذخیرهٔ انرژی برای استفاده در شب یا هنگام نبود آفتاب</td>
+        </tr>
+        <tr>
+          <td>انورتر</td>
+          <td>تبدیل برق مستقیم DC به برق متناوب AC</td>
+        </tr>
+        <tr>
+          <td>تجهیزات حفاظتی</td>
+          <td>محافظت مدارها در برابر اضافه‌بار و اتصال کوتاه</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <svg class="guide-diagram"
+         viewBox="0 0 700 300"
+         xmlns="http://www.w3.org/2000/svg"
+         role="img"
+         aria-label="نمودار اجزای اصلی سیستم برق آفتابی">
+
+      <rect x="260" y="15" width="180" height="55"
+            rx="8" fill="#D5A33B"/>
+      <text x="350" y="48" fill="#102D50"
+            font-size="17" text-anchor="middle">صفحات آفتابی</text>
+
+      <path d="M350 70 V105"
+            stroke="#078DAD" stroke-width="4"/>
+
+      <rect x="260" y="105" width="180" height="55"
+            rx="8" fill="#078DAD"/>
+      <text x="350" y="138" fill="white"
+            font-size="17" text-anchor="middle">کنترولر شارژ</text>
+
+      <path d="M350 160 V195"
+            stroke="#078DAD" stroke-width="4"/>
+
+      <rect x="70" y="195" width="180" height="65"
+            rx="8" fill="#102D50"/>
+      <text x="160" y="222" fill="white"
+            font-size="16" text-anchor="middle">بطری ذخیرهٔ برق</text>
+      <text x="160" y="244" fill="white"
+            font-size="13" text-anchor="middle">DC</text>
+
+      <rect x="450" y="195" width="180" height="65"
+            rx="8" fill="#102D50"/>
+      <text x="540" y="222" fill="white"
+            font-size="16" text-anchor="middle">انورتر</text>
+      <text x="540" y="244" fill="white"
+            font-size="13" text-anchor="middle">DC به AC</text>
+
+      <path d="M350 195 H160"
+            stroke="#078DAD" stroke-width="4" fill="none"/>
+      <path d="M250 227 H450"
+            stroke="#078DAD" stroke-width="4" fill="none"/>
+
+      <text x="350" y="285" fill="#102D50"
+            font-size="14" text-anchor="middle">نمودار ساده و آموزشی</text>
+    </svg>
+
+    <div class="guide-note">
+      شکل بالا مسیر سادهٔ اجزای سیستم را نشان می‌دهد.
+      اتصال واقعی سیستم باید مطابق نقشه، مشخصات سازنده و
+      تجهیزات حفاظتی مناسب انجام شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۲. محاسبه مصرف روزانه برق</h2>
+
+    <p>
+      نخست باید مشخص شود که هر وسیله چند وات توان دارد و در شبانه‌روز
+      چند ساعت کار می‌کند. حاصل ضرب توان در زمان کار، انرژی مصرفی
+      بر حسب وات‌ساعت است.
+    </p>
+
+    <div class="formula">
+      E = P × t
+    </div>
+
+    <p>
+      برای چند وسیله:
+    </p>
+
+    <div class="formula">
+      Etotal = Σ(P × t × N)
+    </div>
+
+    <h3>مثال محاسبه مصرف روزانه یک خانه</h3>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>وسیله</th>
+          <th>تعداد</th>
+          <th>توان هر وسیله</th>
+          <th>ساعت کار روزانه</th>
+          <th>انرژی روزانه</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>چراغ LED</td>
+          <td>۶</td>
+          <td>۱۰ وات</td>
+          <td>۵ ساعت</td>
+          <td>۳۰۰ Wh</td>
+        </tr>
+        <tr>
+          <td>پنکه</td>
+          <td>۲</td>
+          <td>۷۵ وات</td>
+          <td>۸ ساعت</td>
+          <td>۱۲۰۰ Wh</td>
+        </tr>
+        <tr>
+          <td>تلویزیون</td>
+          <td>۱</td>
+          <td>۱۰۰ وات</td>
+          <td>۴ ساعت</td>
+          <td>۴۰۰ Wh</td>
+        </tr>
+        <tr>
+          <td>یخچال</td>
+          <td>۱</td>
+          <td>۱۵۰ وات</td>
+          <td>۸ ساعت کار معادل</td>
+          <td>۱۲۰۰ Wh</td>
+        </tr>
+        <tr>
+          <th colspan="4">مجموع مصرف روزانه</th>
+          <th>۳۱۰۰ Wh</th>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="formula">
+      3100 Wh = 3.1 kWh
+    </div>
+
+    <div class="guide-note">
+      برای یخچال، زمان کار کمپرسور ممکن است در طول شبانه‌روز
+      متغیر باشد. بهتر است مصرف واقعی آن از لوحه مشخصات،
+      اندازه‌گیری یا اطلاعات سازنده به دست آید.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۳. محاسبه ظرفیت بطری‌های ذخیرهٔ برق</h2>
+
+    <p>
+      ظرفیت بطری‌ها باید بر اساس مصرف انرژی، تعداد روزهای ذخیره،
+      ولتاژ سیستم و عمق مجاز تخلیه تعیین شود.
+    </p>
+
+    <div class="formula">
+      Battery Ah = (E × D) ÷ (V × DoD × η)
+    </div>
+
+    <p>در این رابطه:</p>
+
+    <ul>
+      <li>E = مصرف روزانه بر حسب Wh</li>
+      <li>D = تعداد روزهای ذخیره</li>
+      <li>V = ولتاژ سیستم بطری‌ها</li>
+      <li>DoD = عمق مجاز تخلیه به صورت عدد اعشاری</li>
+      <li>η = بازده فرضی سیستم ذخیره و تبدیل</li>
+    </ul>
+
+    <h3>مثال</h3>
+
+    <p>
+      مصرف روزانه ۳۱۰۰ وات‌ساعت، یک روز ذخیره،
+      سیستم ۲۴ ولت، عمق تخلیه ۸۰ فیصد و بازده ۹۰ فیصد:
+    </p>
+
+    <div class="formula">
+      Ah = 3100 ÷ (24 × 0.8 × 0.9)
+    </div>
+
+    <div class="formula">
+      Ah ≈ 179.4 Ah
+    </div>
+
+    <p>
+      ظرفیت محاسبه‌شده تقریباً ۱۸۰ امپیرساعت در ولتاژ ۲۴ ولت است.
+    </p>
+
+    <div class="guide-note">
+      عمق تخلیه مجاز و بازده به نوع بطری، درجه حرارت،
+      عمر بطری و مشخصات سازنده بستگی دارد. برای بطری‌های سربی
+      و لیتیومی نباید یک مقدار یکسان فرض کرد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۴. محاسبه ظرفیت صفحات آفتابی</h2>
+
+    <p>
+      ظرفیت صفحات آفتابی به مصرف روزانه، ساعات آفتاب مؤثر،
+      بازده کلی سیستم و شرایط نصب بستگی دارد.
+    </p>
+
+    <div class="formula">
+      Ppv = Eday ÷ (Hsun × ηsystem)
+    </div>
+
+    <p>که در آن:</p>
+
+    <ul>
+      <li>Ppv = ظرفیت لازم صفحات آفتابی بر حسب وات</li>
+      <li>Eday = مصرف روزانه بر حسب Wh</li>
+      <li>Hsun = ساعات آفتاب مؤثر در روز</li>
+      <li>ηsystem = بازده کلی فرضی سیستم</li>
+    </ul>
+
+    <h3>مثال</h3>
+
+    <p>
+      مصرف روزانه ۳۱۰۰ وات‌ساعت، آفتاب مؤثر ۵ ساعت
+      و بازده فرضی سیستم ۷۵ فیصد:
+    </p>
+
+    <div class="formula">
+      Ppv = 3100 ÷ (5 × 0.75)
+    </div>
+
+    <div class="formula">
+      Ppv ≈ 826.7 W
+    </div>
+
+    <p>
+      بنابراین ظرفیت ابتدایی صفحات آفتابی حدود ۸۲۷ وات است.
+      برای جبران شرایط واقعی، ظرفیت نهایی باید با بررسی اقلیم،
+      سایه، زاویه نصب و نیاز شارژ بطری‌ها تعیین شود.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۵. محاسبه تعداد صفحات آفتابی</h2>
+
+    <p>
+      اگر ظرفیت هر صفحه معلوم باشد، تعداد صفحات از تقسیم ظرفیت
+      کل مورد نیاز بر ظرفیت یک صفحه محاسبه می‌شود.
+    </p>
+
+    <div class="formula">
+      N = Ppv ÷ Ppanel
+    </div>
+
+    <h3>مثال</h3>
+
+    <p>
+      ظرفیت مورد نیاز ۸۲۷ وات و ظرفیت هر صفحه ۴۵۰ وات باشد:
+    </p>
+
+    <div class="formula">
+      N = 827 ÷ 450 = 1.84
+    </div>
+
+    <p>
+      تعداد صفحات باید به عدد صحیح بالاتر گرد شود؛ بنابراین
+      در این مثال حداقل ۲ صفحه آفتابی ۴۵۰ واتی لازم است.
+    </p>
+
+    <div class="guide-note">
+      تعداد صفحات به تنهایی کافی نیست. ولتاژ کاری، جریان،
+      محدوده MPPT کنترولر یا انورتر، ولتاژ مدار باز صفحات
+      و شرایط اتصال سری و موازی باید بررسی شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۶. محاسبه ظرفیت انورتر</h2>
+
+    <p>
+      انورتر باید توان هم‌زمان وسایل برقی را تحمل کند.
+      علاوه بر توان عادی، جریان شروع وسایلی مانند یخچال،
+      پمپ آب و کمپرسور نیز اهمیت دارد.
+    </p>
+
+    <div class="formula">
+      Inverter Power ≥ Simultaneous Load
+    </div>
+
+    <h3>مثال</h3>
+
+    <p>
+      اگر مجموع بار هم‌زمان وسایل ۱۸۰۰ وات باشد،
+      ظرفیت انورتر نباید کمتر از این مقدار انتخاب شود.
+      برای انتخاب نهایی باید ظرفیت پیوسته، توان لحظه‌ای،
+      ضریب توان و شرایط دمایی دستگاه بررسی گردد.
+    </p>
+
+    <div class="guide-note">
+      ظرفیت اضافی انورتر نباید به صورت یک فیصد ثابت و بدون بررسی
+      انتخاب شود. توان شروع وسایل موتوری ممکن است چند برابر توان
+      عادی آن‌ها باشد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۷. محاسبه جریان کنترولر شارژ</h2>
+
+    <p>
+      برای برآورد ابتدایی جریان سمت بطری کنترولر شارژ:
+    </p>
+
+    <div class="formula">
+      Icontroller ≈ Ppv ÷ Vbattery
+    </div>
+
+    <p>
+      اگر ظرفیت صفحات آفتابی ۹۰۰ وات و ولتاژ بطری‌ها ۲۴ ولت باشد:
+    </p>
+
+    <div class="formula">
+      I = 900 ÷ 24 = 37.5 A
+    </div>
+
+    <p>
+      این مقدار جریان ابتدایی سمت بطری است.
+      انتخاب نهایی کنترولر باید بر اساس جریان و ولتاژ مجاز،
+      نوع کنترولر، حداکثر ولتاژ ورودی صفحات و مشخصات سازنده باشد.
+    </p>
+  </section>
+
+  <section class="guide-section">
+    <h2>۸. اتصال سری و موازی بطری‌ها</h2>
+
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>نوع اتصال</th>
+          <th>ولتاژ</th>
+          <th>ظرفیت امپیرساعت</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>سری</td>
+          <td>جمع می‌شود</td>
+          <td>ثابت می‌ماند</td>
+        </tr>
+        <tr>
+          <td>موازی</td>
+          <td>ثابت می‌ماند</td>
+          <td>جمع می‌شود</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      مثال: دو بطری ۱۲ ولت و ۱۰۰ امپیرساعت:
+    </p>
+
+    <div class="formula">
+      اتصال سری: 24 V × 100 Ah
+    </div>
+
+    <div class="formula">
+      اتصال موازی: 12 V × 200 Ah
+    </div>
+
+    <div class="guide-note">
+      بطری‌هایی که به صورت سری یا موازی وصل می‌شوند باید
+      از نظر نوع، ظرفیت، ولتاژ، عمر و وضعیت شارژ با یکدیگر
+      سازگار باشند. اتصال اشتباه می‌تواند سبب آسیب و خطر شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۹. ماشین‌حساب ابتدایی سیستم برق آفتابی</h2>
+
+    <p>
+      با واردکردن مصرف روزانه، ساعات آفتاب مؤثر، ولتاژ بطری،
+      عمق تخلیه و بازده سیستم می‌توانید یک برآورد ابتدایی
+      از ظرفیت بطری و صفحات آفتابی به دست آورید.
+    </p>
+
+    <label for="solar-energy">مصرف روزانه (وات‌ساعت):</label>
+    <input type="number" id="solar-energy"
+           min="1" step="1" value="3100">
+
+    <label for="solar-sun-hours">ساعات آفتاب مؤثر در روز:</label>
+    <input type="number" id="solar-sun-hours"
+           min="0.1" step="0.1" value="5">
+
+    <label for="solar-battery-voltage">ولتاژ سیستم بطری (ولت):</label>
+    <select id="solar-battery-voltage">
+      <option value="12">۱۲ ولت</option>
+      <option value="24" selected>۲۴ ولت</option>
+      <option value="48">۴۸ ولت</option>
+    </select>
+
+    <label for="solar-dod">عمق تخلیه مجاز (فیصد):</label>
+    <input type="number" id="solar-dod"
+           min="1" max="100" step="1" value="80">
+
+    <label for="solar-efficiency">بازده فرضی سیستم (فیصد):</label>
+    <input type="number" id="solar-efficiency"
+           min="1" max="100" step="1" value="75">
+
+    <label for="solar-days">تعداد روزهای ذخیره:</label>
+    <input type="number" id="solar-days"
+           min="1" step="1" value="1">
+
+    <button type="button" class="btn btn-primary"
+            onclick="calculateSolarGuide()">
+      محاسبه ظرفیت سیستم
+    </button>
+
+    <div class="guide-result" id="solar-guide-result"
+         aria-live="polite">
+      نتیجه محاسبه در این بخش نمایش داده می‌شود.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۰. نکات مهم در نصب و اجرای سیستم برق آفتابی</h2>
+
+    <ul>
+      <li>جهت و زاویه نصب صفحات باید با موقعیت جغرافیایی محل تطبیق داده شود.</li>
+      <li>از ایجاد سایه روی صفحات تا حد امکان جلوگیری شود.</li>
+      <li>ظرفیت صفحات با مصرف روزانه و نیاز شارژ بطری‌ها هماهنگ باشد.</li>
+      <li>انورتر با ولتاژ سیستم و بارهای برقی سازگار باشد.</li>
+      <li>نوع و ظرفیت بطری‌ها مطابق مشخصات سازنده انتخاب شود.</li>
+      <li>کیبل‌ها بر اساس جریان، طول مسیر و افت ولتاژ انتخاب شوند.</li>
+      <li>برای مدارهای DC و AC تجهیزات حفاظتی مناسب نصب شود.</li>
+      <li>اتصالات بطری‌ها و صفحات باید محکم و مطابق نقشه باشد.</li>
+      <li>سیستم ارت و حفاظت در برابر صاعقه مطابق شرایط پروژه بررسی شود.</li>
+      <li>صفحات و تجهیزات به صورت دوره‌ای پاک‌کاری و بررسی شوند.</li>
+    </ul>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۱. معیارها و مراجع تخنیکی</h2>
+
+    <ul>
+      <li>IEC 62548: طراحی و نصب آرایه‌های صفحات آفتابی.</li>
+      <li>IEC 62446-1: مستندسازی، آزمایش و بازرسی سیستم‌های فوتوولتائیک.</li>
+      <li>IEC 62109: ایمنی تجهیزات تبدیل برق در سیستم‌های فوتوولتائیک.</li>
+      <li>IEC 62619: الزامات ایمنی بطری‌های لیتیومی صنعتی.</li>
+      <li>دستورالعمل سازندگان صفحات، بطری‌ها، انورترها و کنترولرها.</li>
+    </ul>
+
+    <div class="guide-note">
+      شماره و نسخه معیارها باید هنگام طراحی واقعی بررسی شود.
+      مشخصات سازنده و مقررات قابل تطبیق با محل پروژه نیز باید رعایت گردد.
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>۱۲. محدودیت محاسبات</h2>
+
+    <p>
+      محاسبات این صفحه برای آموزش و برآورد ابتدایی است.
+      طراحی نهایی سیستم برق آفتابی باید با بررسی دقیق مصرف،
+      شرایط اقلیمی، تابش خورشید، سایه، دمای محیط، ولتاژ و جریان
+      تجهیزات، افت ولتاژ، حفاظت و مشخصات سازنده انجام شود.
+    </p>
+
+    <p>
+      ظرفیت واقعی بطری‌ها و صفحات ممکن است با توجه به عمر تجهیزات،
+      درجه حرارت، نوع بطری، عمق تخلیه و شرایط بهره‌برداری متفاوت باشد.
+      پیش از نصب، طرح باید توسط متخصص واجد صلاحیت بررسی گردد.
+    </p>
+  </section>
+
+  <a class="guide-back" href="../tools.html">
+    بازگشت به ابزارهای محاسباتی
+  </a>
+
+</main>
+
+<script>
+function calculateSolarGuide() {
+  const energy = Number(
+    document.getElementById("solar-energy").value
+  );
+
+  const sunHours = Number(
+    document.getElementById("solar-sun-hours").value
+  );
+
+  const voltage = Number(
+    document.getElementById("solar-battery-voltage").value
+  );
+
+  const dod = Number(
+    document.getElementById("solar-dod").value
+  ) / 100;
+
+  const efficiency = Number(
+    document.getElementById("solar-efficiency").value
+  ) / 100;
+
+  const days = Number(
+    document.getElementById("solar-days").value
+  );
+
+  const result = document.getElementById("solar-guide-result");
+
+  if (!result) return;
+
+  const values = [
+    energy, sunHours, voltage, dod, efficiency, days
+  ];
+
+  if (
+    !values.every(Number.isFinite) ||
+    energy <= 0 ||
+    sunHours <= 0 ||
+    voltage <= 0 ||
+    dod <= 0 || dod > 1 ||
+    efficiency <= 0 || efficiency > 1 ||
+    days <= 0
+  ) {
+    result.textContent =
+      "لطفاً تمام مقادیر را به شکل معتبر وارد کنید.";
+    return;
+  }
+
+  if (
+    energy > 1000000 ||
+    sunHours > 24 ||
+    days > 30
+  ) {
+    result.textContent =
+      "یکی از مقادیر واردشده بسیار بزرگ است؛ لطفاً آن را بررسی کنید.";
+    return;
+  }
+
+  const batteryAh =
+    (energy * days) / (voltage * dod * efficiency);
+
+  const pvWatts =
+    energy / (sunHours * efficiency);
+
+  const pvKw = pvWatts / 1000;
+
+  result.innerHTML =
+    "ظرفیت ابتدایی بطری‌ها: " +
+    batteryAh.toLocaleString("en-US", {
+      maximumFractionDigits: 1
+    }) +
+    " امپیرساعت در " + voltage + " ولت" +
+    "<br>ظرفیت ابتدایی صفحات آفتابی: " +
+    pvWatts.toLocaleString("en-US", {
+      maximumFractionDigits: 1
+    }) +
+    " وات (" + pvKw.toFixed(2) + " کیلووات)" +
+    "<br>تعداد صفحات ۴۵۰ واتی: " +
+    Math.ceil(pvWatts / 450) +
+    " صفحه";
+}
+</script>
+
+</body>
+</html>
