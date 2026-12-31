@@ -3,87 +3,87 @@
 
   <!-- Main Dari pages -->
   <url>
-    <loc>https://afghancivilhub.github.io/</loc>
+    <loc>https://afghancivil.com/</loc>
   </url>
   <url>
-    <loc>https://afghancivilhub.github.io/about.html</loc>
+    <loc>https://afghancivil.com/about.html</loc>
   </url>
   <url>
-    <loc>https://afghancivilhub.github.io/contact.html</loc>
+    <loc>https://afghancivil.com/contact.html</loc>
   </url>
   <url>
-    <loc>https://afghancivilhub.github.io/projects.html</loc>
+    <loc>https://afghancivil.com/projects.html</loc>
   </url>
   <url>
-    <loc>https://afghancivilhub.github.io/tools.html</loc>
+    <loc>https://afghancivil.com/tools.html</loc>
   </url>
   <url>
-    <loc>https://afghancivilhub.github.io/engineering-library.html</loc>
+    <loc>https://afghancivil.com/engineering-library.html</loc>
   </url>
 
   <!-- Dari topics -->
-  <url><loc>https://afghancivilhub.github.io/topics/construction.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/topics/execution.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/topics/quantity-surveying.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/topics/supervision.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/topics/structures.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/topics/software.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/topics/standards.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/topics/library.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/topics/afghan-engineering.html</loc></url>
+  <url><loc>https://afghancivil.com/topics/construction.html</loc></url>
+  <url><loc>https://afghancivil.com/topics/execution.html</loc></url>
+  <url><loc>https://afghancivil.com/topics/quantity-surveying.html</loc></url>
+  <url><loc>https://afghancivil.com/topics/supervision.html</loc></url>
+  <url><loc>https://afghancivil.com/topics/structures.html</loc></url>
+  <url><loc>https://afghancivil.com/topics/software.html</loc></url>
+  <url><loc>https://afghancivil.com/topics/standards.html</loc></url>
+  <url><loc>https://afghancivil.com/topics/library.html</loc></url>
+  <url><loc>https://afghancivil.com/topics/afghan-engineering.html</loc></url>
 
   <!-- English pages -->
-  <url><loc>https://afghancivilhub.github.io/en/</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/about.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/contact.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/projects.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/engineering-library.html</loc></url>
+  <url><loc>https://afghancivil.com/en/</loc></url>
+  <url><loc>https://afghancivil.com/en/about.html</loc></url>
+  <url><loc>https://afghancivil.com/en/contact.html</loc></url>
+  <url><loc>https://afghancivil.com/en/projects.html</loc></url>
+  <url><loc>https://afghancivil.com/en/engineering-library.html</loc></url>
 
   <!-- English topics -->
-  <url><loc>https://afghancivilhub.github.io/en/topics/construction.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/topics/execution.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/topics/quantity-surveying.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/topics/supervision.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/topics/structures.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/topics/software.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/topics/standards.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/topics/library.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/en/topics/afghan-engineering.html</loc></url>
+  <url><loc>https://afghancivil.com/en/topics/construction.html</loc></url>
+  <url><loc>https://afghancivil.com/en/topics/execution.html</loc></url>
+  <url><loc>https://afghancivil.com/en/topics/quantity-surveying.html</loc></url>
+  <url><loc>https://afghancivil.com/en/topics/supervision.html</loc></url>
+  <url><loc>https://afghancivil.com/en/topics/structures.html</loc></url>
+  <url><loc>https://afghancivil.com/en/topics/software.html</loc></url>
+  <url><loc>https://afghancivil.com/en/topics/standards.html</loc></url>
+  <url><loc>https://afghancivil.com/en/topics/library.html</loc></url>
+  <url><loc>https://afghancivil.com/en/topics/afghan-engineering.html</loc></url>
 
   <!-- Arabic pages -->
-  <url><loc>https://afghancivilhub.github.io/ar/</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/about.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/contact.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/projects.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/engineering-library.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/</loc></url>
+  <url><loc>https://afghancivil.com/ar/about.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/contact.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/projects.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/engineering-library.html</loc></url>
 
   <!-- Arabic topics -->
-  <url><loc>https://afghancivilhub.github.io/ar/topics/construction.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/topics/execution.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/topics/quantity-surveying.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/topics/supervision.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/topics/structures.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/topics/software.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/topics/standards.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/topics/library.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/ar/topics/afghan-engineering.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/topics/construction.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/topics/execution.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/topics/quantity-surveying.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/topics/supervision.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/topics/structures.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/topics/software.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/topics/standards.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/topics/library.html</loc></url>
+  <url><loc>https://afghancivil.com/ar/topics/afghan-engineering.html</loc></url>
 
   <!-- Construction project organization lessons -->
-  <url><loc>https://afghancivilhub.github.io/project-organization/index.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/principles.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/project-preparation.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/site-organization.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/staff-organization.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/labor-productivity.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/equipment-productivity.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/project-scheduling.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/cpm-gantt.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/resource-management.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/productivity-cost.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/construction-sequence.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/project-control.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/quality-safety-risk.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/project-reporting.html</loc></url>
-  <url><loc>https://afghancivilhub.github.io/project-organization/project-handover.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/index.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/principles.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/project-preparation.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/site-organization.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/staff-organization.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/labor-productivity.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/equipment-productivity.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/project-scheduling.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/cpm-gantt.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/resource-management.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/productivity-cost.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/construction-sequence.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/project-control.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/quality-safety-risk.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/project-reporting.html</loc></url>
+  <url><loc>https://afghancivil.com/project-organization/project-handover.html</loc></url>
 
 </urlset>
