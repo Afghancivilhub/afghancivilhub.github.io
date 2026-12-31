@@ -4,163 +4,221 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AfghanCivil، دانشنامه انجنیری ساختمانی افغانستان؛ اهداف، مأموریت، چشم‌انداز و اصول نشر معلومات تخنیکی.">
-  <title>درباره ما | AfghanCivil</title>
+
+  <meta name="description" content="معرفی AfghanCivil و بنیان‌گذار آن، دیپلوم انجنیر غلام حسین پاکدل امینی؛ فارغ‌التحصیل انجنیری ساختمانی از پوهنتون پولی‌تخنیک کابل، با تجربه در مدیریت، نظارت و کنترول کیفیت پروژه‌های ساختمانی افغانستان.">
+
+  <meta name="author" content="AfghanCivil">
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://afghancivil.com/about.html">
+
+  <title>دیپلوم انجنیر غلام حسین پاکدل امینی | بنیان‌گذار AfghanCivil</title>
+
   <link rel="stylesheet" href="assets/style.css">
+
+  <!-- Structured Data: Website Organization and Founder -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://afghancivil.com/#organization",
+        "name": "AfghanCivil",
+        "url": "https://afghancivil.com/",
+        "description": "دانشنامه انجنیری ساختمانی افغانستان؛ مرجعی برای آموزش، منابع علمی و ابزارهای محاسباتی انجنیری.",
+        "founder": {
+          "@id": "https://afghancivil.com/about.html#founder"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://afghancivil.com/about.html#founder",
+        "name": "غلام حسین پاکدل امینی",
+        "alternateName": [
+          "دیپلوم انجنیر غلام حسین پاکدل امینی",
+          "غلام حسین پاکدل",
+          "غلام حسین پاکدل امینی",
+          "Ghulam Hussain Pakdel Amini",
+          "Diploma Engineer Ghulam Hussain Pakdel Amini"
+        ],
+        "honorificPrefix": "دیپلوم انجنیر",
+        "jobTitle": "بنیان‌گذار AfghanCivil",
+        "description": "فارغ‌التحصیل رشته انجنیری ساختمانی از پوهنتون پولی‌تخنیک کابل، با تجربه کاری در مدیریت پروژه‌های ساختمانی، نظارت بر اجراات، کنترول کیفیت و پروژه‌های زیربنایی در افغانستان.",
+        "image": "https://afghancivil.com/assets/founder-ghulam-hussain.png",
+        "url": "https://afghancivil.com/about.html",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "پوهنتون پولی‌تخنیک کابل"
+        },
+        "worksFor": {
+          "@id": "https://afghancivil.com/#organization"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
+
 <body>
 
 <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
 
 <!-- Header -->
-  <header class="site-header">
-    <div class="container">
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
 
-      <div class="header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-text">AfghanCivil</span>
+        <span class="logo-subtitle">
+          دانشنامه انجنیری ساختمانی افغانستان
+        </span>
+      </a>
 
-        <a class="logo" href="index.html">
-          <span class="logo-text">AfghanCivil</span>
-          <span class="logo-subtitle">
-            دانشنامه انجنیری ساختمانی افغانستان
-          </span>
-        </a>
+      <nav class="main-nav" aria-label="منوی اصلی">
 
-        <nav class="main-nav" aria-label="منوی اصلی">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="index.html#topics">موضوعات انجنیری</a>
+        <a href="project-organization/index.html">تکنالوژی و سازماندهی پروژه</a>
+        <a href="tools.html">ابزارهای محاسباتی</a>
+        <a href="projects.html">پروژه‌ها</a>
+        <a href="engineering-library.html">کتابخانه انجنیری</a>
+        <a href="about.html" aria-current="page">درباره ما</a>
+        <a href="contact.html">ارتباط با ما</a>
 
-          <a href="index.html">صفحه اصلی</a>
-          <a href="#topics">موضوعات انجنیری</a>
-          <a href="#project-organization">تکنالوژی و سازماندهی پروژه</a>
-          <a href="#tools">ابزارهای محاسباتی</a>
-          <a href="projects.html">پروژه‌ها</a>
-          
-<a href="engineering-library.html">کتابخانه انجنیری</a>
+        <div class="language-selector">
+          <label for="language-select">زبان:</label>
 
-          <a href="about.html">درباره ما</a>
-          <a href="contact.html">ارتباط با ما</a>
+          <select
+            id="language-select"
+            aria-label="انتخاب زبان"
+            onchange="if(this.value) window.location.href=this.value;">
 
-          
-<div class="language-selector">
+            <option value="index.html" selected>دری</option>
 
-  <label for="language-select">زبان:</label>
+            <option value="en/index.html" lang="en" dir="ltr">
+              English
+            </option>
 
-  <select id="language-select"
-          aria-label="انتخاب زبان"
-          onchange="if(this.value) window.location.href=this.value;">
+            <option value="ar/index.html" lang="ar" dir="rtl">
+              العربية
+            </option>
 
-    <option value="index.html" selected>دری</option>
+          </select>
+        </div>
 
-    <option value="en/index.html" lang="en" dir="ltr">
-      English
-    </option>
-
-    <option value="ar/index.html" lang="ar" dir="rtl">
-      العربية
-    </option>
-
-  </select>
-
-</div>
-
-
-        </nav>
-
-      </div>
+      </nav>
     </div>
-  </header>
+  </div>
+</header>
 
 <main id="main">
 
+  <!-- Hero -->
   <section class="hero">
-
     <div class="container">
-      <h1 style="direction: rtl; text-align: right;"> درباره افغان سیول
-</h1>
+
+      <h1 style="direction: rtl; text-align: right;">
+        درباره AfghanCivil
+      </h1>
+
       <p>
         دانشنامه انجنیری ساختمانی افغانستان؛
         مرجعی برای یادگیری، تبادل دانش فنی و توسعه تجربه عملی.
       </p>
+
     </div>
   </section>
+
+  <!-- Contents -->
   <section class="section section-light">
-  <div class="container" style="direction: rtl; text-align: right;">
+    <div class="container" style="direction: rtl; text-align: right;">
 
-    <h2>فهرست بخش‌های درباره ما</h2>
-    <p>
-      برای مطالعه هر موضوع، عنوان مورد نظر خود را انتخاب کنید.
-    </p>
+      <h2>فهرست بخش‌های درباره ما</h2>
 
-    <div class="content-grid">
+      <p>
+        برای مطالعه هر موضوع، عنوان مورد نظر خود را انتخاب کنید.
+      </p>
 
-      <div class="content-card">
-        <h3>۱. AfghanCivil چیست؟</h3>
-        <a href="#about-intro" class="btn btn-primary">انتخاب و مطالعه</a>
+      <div class="content-grid">
+
+        <div class="content-card">
+          <h3>۱. AfghanCivil چیست؟</h3>
+          <a href="#about-intro" class="btn btn-primary">انتخاب و مطالعه</a>
+        </div>
+
+        <div class="content-card">
+          <h3>۲. مأموریت ما</h3>
+          <a href="#mission" class="btn btn-primary">انتخاب و مطالعه</a>
+        </div>
+
+        <div class="content-card">
+          <h3>۳. چشم‌انداز</h3>
+          <a href="#vision" class="btn btn-primary">انتخاب و مطالعه</a>
+        </div>
+
+        <div class="content-card">
+          <h3>۴. بخش‌های اصلی وب‌سایت</h3>
+          <a href="#website-sections" class="btn btn-primary">انتخاب و مطالعه</a>
+        </div>
+
+        <div class="content-card">
+          <h3>۵. اصول کاری و ارزش‌های ما</h3>
+          <a href="#values" class="btn btn-primary">انتخاب و مطالعه</a>
+        </div>
+
+        <div class="content-card">
+          <h3>۶. زبان‌های وب‌سایت</h3>
+          <a href="#languages" class="btn btn-primary">انتخاب و مطالعه</a>
+        </div>
+
+        <div class="content-card">
+          <h3>۷. مسئولیت و محدودیت معلومات</h3>
+          <a href="#disclaimer" class="btn btn-primary">انتخاب و مطالعه</a>
+        </div>
+
+        <div class="content-card">
+          <h3>۸. همکاری و مشارکت</h3>
+          <a href="#cooperation" class="btn btn-primary">انتخاب و مطالعه</a>
+        </div>
+
+        <div class="content-card">
+          <h3>۹. بنیان‌گذار AfghanCivil</h3>
+          <a href="#founder" class="btn btn-primary">انتخاب و مطالعه</a>
+        </div>
+
       </div>
-
-      <div class="content-card">
-        <h3>۲. مأموریت ما</h3>
-        <a href="#mission" class="btn btn-primary">انتخاب و مطالعه</a>
-      </div>
-
-      <div class="content-card">
-        <h3>۳. چشم‌انداز</h3>
-        <a href="#vision" class="btn btn-primary">انتخاب و مطالعه</a>
-      </div>
-
-      <div class="content-card">
-        <h3>۴. بخش‌های اصلی وب‌سایت</h3>
-        <a href="#website-sections" class="btn btn-primary">انتخاب و مطالعه</a>
-      </div>
-
-      <div class="content-card">
-        <h3>۵. اصول کاری و ارزش‌های ما</h3>
-        <a href="#values" class="btn btn-primary">انتخاب و مطالعه</a>
-      </div>
-
-      <div class="content-card">
-        <h3>۶. زبان‌های وب‌سایت</h3>
-        <a href="#languages" class="btn btn-primary">انتخاب و مطالعه</a>
-      </div>
-
-      <div class="content-card">
-        <h3>۷. مسئولیت و محدودیت معلومات</h3>
-        <a href="#disclaimer" class="btn btn-primary">انتخاب و مطالعه</a>
-      </div>
-
-      <div class="content-card">
-        <h3>۸. همکاری و مشارکت</h3>
-        <a href="#cooperation" class="btn btn-primary">انتخاب و مطالعه</a>
-      </div>
-
-      <div class="content-card">
-        <h3>۹. بنیان‌گذار AfghanCivil</h3>
-        <a href="#founder" class="btn btn-primary">انتخاب و مطالعه</a>
-      </div>
-
     </div>
-  </div>
-</section>
+  </section>
 
+  <!-- About -->
   <section class="section">
     <div class="container">
 
       <h2 id="about-intro">۱. AfghanCivil چیست؟</h2>
+
       <p>
         AfghanCivil یک پروژه آموزشی و معلوماتی در زمینه انجنیری
         ساختمانی است که با هدف گردآوری و ارائه معلومات تخنیکی،
         منابع آموزشی، ابزارهای محاسباتی و مطالب تخصصی ایجاد شده است.
       </p>
+
       <p>
         این وب‌سایت موضوعات مختلف انجنیری ملکی را پوشش می‌دهد؛
         از جمله ساختمان‌کاری، تحلیل سازه، متره و برآورد،
         نظارت و کنترول کیفیت، نرم‌افزارهای انجنیری و معیارهای ساختمانی.
       </p>
 
+      <!-- Mission -->
       <h2 id="mission">۲. مأموریت ما</h2>
+
       <p>
         مأموریت AfghanCivil فراهم‌کردن یک محیط آموزشی قابل دسترس
         برای محصلان، فارغان، انجینران، تخنیکران و علاقه‌مندان
         انجنیری ساختمانی افغانستان است.
       </p>
+
       <ul>
         <li>ارائه معلومات فنی به زبان دری و انگلیسی.</li>
         <li>معرفی منابع علمی و مراجع معتبر انجنیری.</li>
@@ -169,7 +227,9 @@
         <li>توجه به شرایط و نیازهای انجنیری افغانستان.</li>
       </ul>
 
-     <h2 id="vision">۳. چشم‌انداز</h2>
+      <!-- Vision -->
+      <h2 id="vision">۳. چشم‌انداز</h2>
+
       <p>
         چشم‌انداز AfghanCivil تبدیل‌شدن به یک مرجع آموزشی منظم
         و قابل اعتماد در زمینه انجنیری ساختمانی افغانستان است؛
@@ -177,6 +237,7 @@
         نسل امروز و آینده انجینران قرار دهد.
       </p>
 
+      <!-- Website Sections -->
       <h2 id="website-sections">۴. بخش‌های اصلی وب‌سایت</h2>
 
       <div class="cards-grid">
@@ -219,7 +280,8 @@
 
       </div>
 
-     <h2 id="values">۵. اصول کاری و ارزش‌های ما</h2>
+      <!-- Values -->
+      <h2 id="values">۵. اصول کاری و ارزش‌های ما</h2>
 
       <div class="cards-grid">
 
@@ -257,15 +319,19 @@
 
       </div>
 
+      <!-- Languages -->
       <h2 id="languages">۶. زبان‌های وب‌سایت</h2>
-<p>
-  AfghanCivil به سه زبان دری، انگلیسی و عربی توسعه می‌یابد.
-  زبان دری برای دسترسی آسان‌تر کاربران افغانستان و زبان‌های
-  انگلیسی و عربی برای استفاده از منابع بین‌المللی و اصطلاحات
-  تخصصی انجنیری در نظر گرفته شده است.
+
+      <p>
+        AfghanCivil به سه زبان دری، انگلیسی و عربی توسعه می‌یابد.
+        زبان دری برای دسترسی آسان‌تر کاربران افغانستان و زبان‌های
+        انگلیسی و عربی برای استفاده از منابع بین‌المللی و اصطلاحات
+        تخصصی انجنیری در نظر گرفته شده است.
       </p>
 
+      <!-- Disclaimer -->
       <h2 id="disclaimer">۷. مسئولیت و محدودیت معلومات</h2>
+
       <div class="notice">
         مطالب، مثال‌ها و ابزارهای محاسباتی AfghanCivil
         برای آموزش و آشنایی با مفاهیم انجنیری تهیه می‌شوند.
@@ -275,7 +341,9 @@
         انجینر مسئول انجام شود.
       </div>
 
-     <h2 id="cooperation">۸. همکاری و مشارکت</h2>
+      <!-- Cooperation -->
+      <h2 id="cooperation">۸. همکاری و مشارکت</h2>
+
       <p>
         توسعه دانشنامه انجنیری با مشارکت متخصصان، انجینران،
         استادان و علاقه‌مندان این رشته می‌تواند غنی‌تر شود.
@@ -285,37 +353,46 @@
 
       <p>
         برای ارائه پیشنهاد یا ارسال معلومات، می‌توانید از
-<a href="contact.html">صفحه تماس با ما</a>
-استفاده کنید.
+        <a href="contact.html">صفحه تماس با ما</a>
+        استفاده کنید.
       </p>
-       
+
+      <!-- Founder -->
       <h2 id="founder">۹. بنیان‌گذار AfghanCivil</h2>
 
       <div class="topic-card">
+
         <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;">
 
           <div style="flex: 0 1 240px; max-width: 100%;">
+
             <img
               src="assets/founder-ghulam-hussain.png"
               alt="دیپلوم انجنیر غلام حسین پاکدل امینی، بنیان‌گذار AfghanCivil"
               style="display: block; width: 100%; height: auto; border-radius: 8px;"
+              loading="lazy"
             >
+
           </div>
 
           <div style="flex: 1 1 300px;">
+
             <h3>دیپلوم انجنیر غلام حسین پاکدل امینی</h3>
 
             <p>
-              فارغ‌التحصیل رشتهٔ انجنیری ساختمانی 
-              از پوهنتون پولی‌تخنیک کابل، با تجربهٔ کاری در بخش‌های
-              مدیریت پروژه‌های ساختمانی، نظارت بر اجراات،
-              کنترول کیفیت و پروژه‌های زیربنایی در افغانستان.
+              فارغ‌التحصیل رشته انجنیری ساختمانی از پوهنتون
+              پولی‌تخنیک کابل، با تجربه کاری در بخش‌های مدیریت
+              پروژه‌های ساختمانی، نظارت بر اجراات، کنترول کیفیت
+              و پروژه‌های زیربنایی در افغانستان.
             </p>
 
             <p>
-              در جریان فعالیت‌های مسلکی، در پروژه‌های ساختمانی عام المنفعه
-              مکاتب، کلینیک‌ها، شفاخانه ها، تعمیرات رهایشی، تعمیرات اداری، سرک‌ها  (اسفالت، دی بی اس تی، کانکریتی و جغل اندازی) و تأسیسات زیربنایی (بندهای آبگردان، آبیاری، کانال های آبرسانی، پل و پلچک ها) در
-              بخش‌های مختلف افغانستان سهم داشته است.
+              در جریان فعالیت‌های مسلکی، در پروژه‌های ساختمانی
+              عام‌المنفعه شامل مکاتب، کلینیک‌ها، شفاخانه‌ها،
+              تعمیرات رهایشی و اداری، سرک‌ها (اسفالت، دی‌بی‌اس‌تی،
+              کانکریتی و جغل‌اندازی) و تأسیسات زیربنایی شامل
+              بندهای آبگردان، سیستم‌های آبیاری، کانال‌های آبرسانی،
+              پل‌ها و پلچک‌ها در بخش‌های مختلف افغانستان سهم داشته است.
             </p>
 
             <p>
@@ -324,11 +401,12 @@
               محصلان، انجینران، تخنیکران و سایر علاقه‌مندان بتوانند
               به معلومات علمی و کاربردی این رشته دسترسی داشته باشند.
             </p>
-          </div>
 
+          </div>
         </div>
       </div>
 
+      <!-- Navigation -->
       <div class="section">
         <a class="btn" href="index.html">بازگشت به صفحه اصلی</a>
         <a class="btn" href="contact.html">تماس با ما</a>
@@ -339,14 +417,18 @@
 
 </main>
 
+<!-- Footer -->
 <footer class="site-footer">
   <div class="container">
+
     <p>AfghanCivil | دانشنامه انجنیری ساختمانی افغانستان</p>
     <p>دانش فنی، تجربه عملی، ساخت‌وساز معیاری</p>
     <p>© <span id="year"></span> AfghanCivil</p>
-  </div>
 
+  </div>
 </footer>
+
 <script src="assets/app.js"></script>
+
 </body>
 </html>
